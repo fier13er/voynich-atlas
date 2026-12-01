@@ -1,0 +1,2 @@
+name,author,B_words,B_pairs,B_window,fake_window,B_shuffled_pairs,verdict
+Naive word-frequency match (Latin),example,0.878,0.244,0.929,0.86,0.234,no connected text beyond what meaningless text gives

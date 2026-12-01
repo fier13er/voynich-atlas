@@ -155,3 +155,73 @@ p.center { text-align: center; }
 .toc li.sub { margin-bottom: 0.8mm; font-size: 10.6pt; }
 .toc .opener { padding-top: 0; }
 .sumtab td:first-child { font-weight: 600; }
+
+/* ---- expanded reading page (قراءة موسّعة) ---- */
+.deep { margin-top: 2.6mm; }
+.deep h3 { font-family: 'Noto Kufi Arabic'; font-weight: 700; color: var(--sc); font-size: 12pt; margin: 0 0 2mm; padding-bottom: 1.2mm; border-bottom: 0.4mm solid #e0d2b2; }
+.deep > p { font-size: 10.4pt; line-height: 1.75; margin: 0 0 1.8mm; text-align: justify; }
+.deep h4 { font-family: 'Noto Kufi Arabic'; font-weight: 700; color: var(--sc); font-size: 9.6pt; margin: 3mm 0 1.4mm; }
+.c55 { flex: 0 0 54%; min-width: 0; } .c45 { flex: 1; min-width: 0; }
+.dmap { background: #fffdf7; border: 0.3mm solid #e0d2b2; border-radius: 1.5mm; padding: 2mm 2.6mm; height: 100%; }
+.dmap h4, .dctx h4 { margin-top: 0; }
+.dmap .cap { font-size: 7.8pt; color: #8a7254; margin: 1mm 0 0; line-height: 1.45; }
+.dctx { background: #f6efe0; border-radius: 1.5mm; padding: 2.2mm 3mm; height: 100%; border-right: 1mm solid var(--sc); }
+.dctx p { font-size: 9.6pt; line-height: 1.62; margin: 0 0 1.4mm; }
+.dctx .dw { background: #fbe9e1; border: 0.3mm solid #d8a48f; color: #7a2e17; border-radius: 1mm; padding: 1.2mm 2mm; font-size: 8.8pt; }
+ul.ben, ol.oq { margin: 0; padding: 0 5mm 0 0; }
+ul.ben li, ol.oq li { font-size: 9.8pt; line-height: 1.62; margin-bottom: 1.2mm; }
+ul.ben li::marker { color: var(--sc); }
+ol.oq li::marker { color: var(--sc); font-weight: 700; }
+/* ---- a part's own contents (used only to keep each image facing its analysis) ---- */
+.pnote { page: atlas; break-before: page; width: 188mm; height: 273.5mm; overflow: hidden; padding: 14mm 10mm 0; border-top: 2mm solid; box-sizing: border-box; }
+.pnote h3 { font-family: 'Noto Kufi Arabic'; font-size: 14pt; color: #4a3a28; margin: 0 0 6mm; text-align: center; }
+ol.pcl { columns: 2; column-gap: 8mm; list-style: none; padding: 0; margin: 0; font-size: 9pt; }
+ol.pcl li { display: flex; gap: 2mm; align-items: baseline; break-inside: avoid; padding: 0.7mm 0; border-bottom: 0.2mm dotted #cdbb96; }
+ol.pcl .pcf { flex: 0 0 13mm; } ol.pcl .pct { flex: 1; } ol.pcl .pcp { flex: 0 0 9mm; text-align: left; color: #8a7254; }
+table.anat { width: 100%; border-collapse: collapse; font-size: 8.6pt; margin-bottom: 1mm; }
+table.anat th { background: var(--sc); color: #fff; font-weight: 700; padding: 1mm 1.4mm; text-align: right; }
+table.anat td { padding: 0.9mm 1.4mm; border-bottom: 0.2mm solid #e0d2b2; }
+table.anat tr:nth-child(even) td { background: #fbf7ee; }
+.twc, .cmpn { background: #fffdf7; border: 0.3mm solid #e0d2b2; border-radius: 1.5mm; padding: 2mm 2.6mm; height: 100%; }
+.twc h4, .cmpn h4 { margin-top: 0; }
+.twc .cap { font-size: 7.8pt; color: #8a7254; margin: 1mm 0 0; }
+.cmpn p { font-size: 9.4pt; line-height: 1.6; margin: 0; }
+.deep .dmap { height: auto; margin: 1.6mm 0 0; }
+.deep .cmpn { height: auto; margin-top: 2mm; }
+.deep .row2 { align-items: stretch; }
+.pagedec { background: #fffdf7; border: 0.3mm solid #e0d2b2; border-right: 1mm solid #7b2437; border-radius: 1.5mm; padding: 2.4mm 3.2mm; margin: 2mm 0; break-inside: avoid; }
+.pagedec .pdh { font-family: 'Noto Kufi Arabic'; font-weight: 700; font-size: 9pt; color: #7b2437; margin-bottom: 1.4mm; }
+.pagedec .eva-l { font-family: 'EB Garamond', monospace; font-size: 9.4pt; color: #6b5a44; margin: 0 0 1.2mm; text-align: left; line-height: 1.5; }
+.pagedec .dec-l { font-family: 'EB Garamond', serif; font-size: 10.4pt; color: #2b2118; margin: 0; text-align: left; line-height: 1.5; font-style: italic; }
+.pagedec .pdf { font-size: 8.4pt; color: #8a7254; margin-top: 1.4mm; }
+table.slots { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 2mm 0 0.6mm; }
+table.slots td { border: 0.25mm solid #e0d2b2; text-align: center; vertical-align: top; padding: 1mm 0.4mm; font-size: 7.6pt; background: #fffdf7; }
+table.slots td b { color: #7b2437; font-size: 8.4pt; }
+p.ben1 { background: #f6efe0; border-right: 1mm solid #b08a45; padding: 1.6mm 3mm; border-radius: 1mm; font-size: 10pt; line-height: 1.65; }
+/* back cover: a larger panel and larger text */
+.back .bk-in { width: 168mm; padding: 22mm 16mm; }
+.back .bk-t { font-size: 36pt; }
+.back .bk-s { font-size: 16pt; }
+.back .bk-in p { font-size: 14.5pt; line-height: 1.75; margin: 0 0 3.5mm; }
+.back .bk-a { font-size: 16pt !important; }
+.pnote.blank { border-top: 0; display: flex; align-items: center; justify-content: center; }
+.pnote.blank .orn { color: #cdbb96; font-size: 22pt; }
+.stg { display: inline-block; font-size: 7.4pt; font-weight: 700; padding: 0.2mm 1.6mm; border-radius: 1.2mm; color: #fff; margin-left: 1mm; }
+.stg.st3 { background: #3f6a37; } .stg.st2 { background: #b08a45; } .stg.st1 { background: #9c9282; }
+table.evt td { vertical-align: top; } table.evt td:first-child { width: 22mm; } table.evt td:last-child { width: 14mm; text-align: center; }
+p.evv { font-size: 9.4pt; margin: 1mm 0 0; color: #3b2f22; font-weight: 700; }
+.sn.evs ul { list-style: none; padding: 0; margin: 0; } .sn.evs li { font-size: 8.6pt; margin-bottom: 0.8mm; }
+table.gl1 td:nth-child(2) { font-family: monospace; font-size: 8.2pt; }
+.mpage { background: #fffdf7; border: 0.3mm solid #e0d2b2; border-radius: 1.5mm; padding: 2mm 2.6mm; margin: 2mm 0; }
+.mpage .ml { display: flex; flex-wrap: wrap; gap: 1.2mm; align-items: flex-start; margin-bottom: 1.6mm; direction: ltr; }
+.mpage .ml > b { font-size: 8pt; color: #8a7254; width: 4mm; }
+.mw { display: inline-flex; flex-direction: column; align-items: center; border: 0.45mm solid; border-radius: 1.2mm; padding: 0.4mm 1.2mm; background: #fff; }
+.mw .eva { font-size: 8.4pt; } .mw i { font-style: normal; font-family: monospace; font-size: 6.8pt; color: #5a4a36; }
+.fk { color: #fff; font-size: 8pt; padding: 0.2mm 1.6mm; border-radius: 1mm; margin: 0 0.6mm; }
+.cc .an { font-family: monospace; font-size: 7pt; color: #8a7254; }
+.toc li { margin-bottom: 1mm; font-size: 11.9pt; }
+.toc li.sub { margin-bottom: 0.5mm; font-size: 10.2pt; }
+.frontis { break-before: page; height: 260mm; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.frontis img { max-height: 228mm; max-width: 165mm; box-shadow: 0 1mm 4mm rgba(60, 40, 20, 0.35); border: 0.4mm solid #b08a45; }
+.frontis p { font-size: 9.6pt; color: #6b5a44; margin-top: 5mm; text-align: center; max-width: 140mm; }
+.frontis { height: 236mm; } .frontis img { max-height: 205mm; }

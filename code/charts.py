@@ -261,7 +261,7 @@ def stat_tiles(items):
 def _load(name):
     p = os.path.join(OUT, name)
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
-T6 = _load('tests5.json'); WM = _load('world_map.json'); LAB = _load('lab.json')
+T6 = _load('tests5.json'); WM = _load('world_map.json'); LAB = _load('lab.json'); T7_ = _load('tests6.json')
 ANC, GEN, UND = '#3f6a37', '#c47a1c', '#6b4c8a'
 def _shape(kind, x, y, c, r=3.2):
     if kind == 'sq':
@@ -367,4 +367,28 @@ def fig_kindi():
         out.append(f'<rect x="{x + bw / 2:.1f}" y="{Y(a[i]):.1f}" width="{bw / 2 - 2.5:.1f}" height="{H - B - Y(a[i]):.1f}" rx="1.5" fill="{REAL}"/>')
         out.append(f'<text x="{x + bw / 4 + 1:.1f}" y="{H - B + 13}" font-size="10" font-family="Fairfax EVA HD" fill="{INK}" text-anchor="middle">{K["voynich_rank"][i][0]}</text>')
         out.append(tx(x + 3 * bw / 4 - 1, H - B + 26, K['arabic_rank'][i][0], 10, 'middle'))
+    return svg(W, H, ''.join(out))
+
+def fig_slots():
+    """Share of word tokens that follow one fixed order of twelve slots, against mean word length (in runs of glyphs/letters)."""
+    S = T7_['slots']
+    pts = [t for t in S['texts']]
+    W, H, L, B, T = 620, 360, 52, 46, 34
+    x0, x1, y0, y1 = 2.0, 7.0, 0.1, 1.0
+    X = lambda v: L + (W - L - 14) * (min(max(v, x0), x1) - x0) / (x1 - x0)
+    Y = lambda v: H - B - (H - B - T) * (min(max(v, y0), y1) - y0) / (y1 - y0)
+    out = [tx(W - 4, 16, 'كم كلمة تتبع ترتيباً واحداً ثابتاً من اثنتي عشرة خانة؟', 12.5, weight='bold')]
+    for k in range(6):
+        v = x0 + k; xx = X(v)
+        out.append(f'<line x1="{xx:.1f}" y1="{T}" x2="{xx:.1f}" y2="{H - B}" stroke="{GRID}"/>' + tx(xx, H - B + 13, str(int(v)), 9, 'middle', MUTE, ar=False))
+    for v in (0.2, 0.4, 0.6, 0.8, 1.0):
+        yy = Y(v); out.append(f'<line x1="{L}" y1="{yy:.1f}" x2="{W - 14}" y2="{yy:.1f}" stroke="{GRID}"/>' + tx(L - 5, yy + 3, f'{100 * v:.0f}%', 9, 'end', MUTE, ar=False))
+    for t in pts:
+        c = REAL if t['group'] == 'living' else ANC if t['group'] == 'ancient' else GEN
+        out.append(_shape('dot' if t['group'] == 'living' else 'tri' if t['group'] == 'generated' else 'sq', X(t['wl_runs']), Y(t['coverage']), c, 3.4))
+    vw = S['voynich'].get('wl_runs', 4.0)
+    out.append(_shape('star', X(vw), Y(S['voynich']['coverage']), VOY, 4.2))
+    out.append(tx(X(vw) - 9, Y(S['voynich']['coverage']) - 6, 'فوينيتش', 10.5, 'end', INK, weight='bold'))
+    out.append(tx((L + W) / 2, H - 12, 'متوسط طول الكلمة (بالحروف، بعد دمج الحرف المكرر)', 10, 'middle', MUTE))
+    out.append(legend([('لغات حية', REAL), ('نصوص مولّدة', GEN), ('فوينيتش', VOY)], W, H - 4))
     return svg(W, H, ''.join(out))

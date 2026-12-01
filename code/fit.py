@@ -25,6 +25,12 @@ for rnd in range(12):
             else:
                 lev[f] = lev.get(f, 0) + 1
             continue
+        if f.endswith('#c'):                    # expanded reading page: drop the detail strip, then trim
+            if lev.get('E-' + f, 0) == 0:
+                lev['E-' + f] = 1
+            else:
+                lev['C-' + f[:-2]] = lev.get('C-' + f[:-2], 0) + 1
+            continue
         if f.endswith('#b'):                    # second analysis page: shrink the filler, then trim
             base = f[:-2]
             if lev.get('X-' + base, 0) < 2:

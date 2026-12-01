@@ -13,3 +13,4 @@
 - Linear A (signs as units): https://github.com/mwenge/lineara.xyz ; Etruscan: https://github.com/GianlucaVico/Larth-Etruscan-NLP
 - Naibbe cipher (Greshko 2025), reference implementation and sample ciphertext: https://github.com/greshko/naibbe-cipher
 - Second transcription: Friedman First Study Group readings (`;F`) are in the same interlinear file from github.com/mzattera/v4j.
+- Zandbergen–Landini transliteration ZL3b-n.txt (IVTFF 2.0, version 3b, 2025): original at https://www.voynich.nu/transcr.html ; the copy used here came from the mirror https://github.com/d2kx/voynich-research (data/ZL3b-n.txt)

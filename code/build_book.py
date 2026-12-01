@@ -706,23 +706,24 @@ def meaning(p, f):
                                 f'كتب الناسخ هنا فقرة واحدة ({L[0]} أسطر)، وهذا حجم مدخل مختصر في كتاب أعشاب.',
                                 f'نص الصفحة متصل في فقرة واحدة طولها {Wc[0]} كلمة، بلا فاصل ظاهر بين الوصف والمنفعة.'], 's1'))
         elif n == 2:
-            a, b = L
-            if a > b:
-                out.append(pick(f, [f'الفقرة الأولى أطول ({a} أسطر مقابل {b})، فقد تحمل الاسم والوصف المفصّل، وتأتي المنافع مختصرة في الثانية.',
-                                    f'يغلب الجزء الأول على الصفحة ({a} أسطر، والثاني {b})، وهذا يناسب مدخلاً يطيل في وصف النبتة ثم يختصر منافعها.',
-                                    (f'فقرتان، الأولى منهما ضعف الثانية تقريباً أو أكثر ({a} أسطر للأولى و{b} للثانية)، فالوصف على الأرجح أطول من ذكر الاستعمال.' if a >= 1.8 * b else
-                                     f'فقرتان متقاربتان في الطول، والأولى أطول قليلاً ({a} أسطر للأولى و{b} للثانية)، فلعل الوصف فيها يزيد قليلاً على ذكر الاستعمال.')], 'p2a'))
-            elif b > a:
-                out.append(pick(f, [f'الفقرة الثانية أطول ({b} أسطر مقابل {a})، فإن كان الترتيب اسماً ثم منافع، فالمنافع هنا هي الجزء الأطول.',
-                                    f'تقصر الفقرة الأولى ({a} أسطر) وتطول الثانية ({b})، كأن المدخل يذكر الاسم باختصار ثم يفصّل الاستعمال.',
-                                    f'الجزء الثاني من النص هو الأطول ({b} أسطر مقابل {a})، وفي كتب الأعشاب يطول عادة ذكر المنافع والوصفات.'], 'p2b'))
+            a, b = Wc                                    # compared by words, as in the paragraph table (lines in brackets)
+            la, lb = L
+            if a > 1.12 * b:
+                out.append(pick(f, [f'الفقرة الأولى أطول ({a} كلمة في {la} أسطر، مقابل {b} كلمة في {lb})، فقد تحمل الاسم والوصف المفصّل، وتأتي المنافع مختصرة في الثانية.',
+                                    f'يغلب الجزء الأول على الصفحة ({a} كلمة، والثاني {b})، وهذا يناسب مدخلاً يطيل في وصف النبتة ثم يختصر منافعها.',
+                                    (f'فقرتان، الأولى منهما ضعف الثانية تقريباً أو أكثر ({a} كلمة مقابل {b})، فالوصف على الأرجح أطول من ذكر الاستعمال.' if a >= 1.8 * b else
+                                     f'فقرتان، والأولى أطول قليلاً ({a} كلمة مقابل {b})، فلعل الوصف فيها يزيد قليلاً على ذكر الاستعمال.')], 'p2a'))
+            elif b > 1.12 * a:
+                out.append(pick(f, [f'الفقرة الثانية أطول ({b} كلمة في {lb} أسطر، مقابل {a} كلمة في {la})، فإن كان الترتيب اسماً ثم منافع، فالمنافع هنا هي الجزء الأطول.',
+                                    f'تقصر الفقرة الأولى ({a} كلمة) وتطول الثانية ({b} كلمة)، كأن المدخل يذكر الاسم باختصار ثم يفصّل الاستعمال.',
+                                    f'الجزء الثاني من النص هو الأطول ({b} كلمة مقابل {a})، وفي كتب الأعشاب يطول عادة ذكر المنافع والوصفات.'], 'p2b'))
             else:
-                out.append(f'فقرتان متساويتان تقريباً ({a} أسطر لكل منهما)، ربما وصف ثم منافع بالقدر نفسه.')
+                out.append(f'فقرتان متقاربتان في الطول ({a} كلمة و{b} كلمة)، ربما وصف ثم منافع بالقدر نفسه تقريباً.')
         elif n >= 3:
-            k = max(range(n), key=lambda i: L[i])
-            out.append(pick(f, [f'النص {n} فقرات أطولها الفقرة {k + 1} ({L[k]} أسطر)، فهو مدخل مفصّل قد يذكر أكثر من منفعة أو طريقة تحضير.',
-                                f'قسّم الناسخ النص إلى {n} فقرات مجموعها {sum(L)} سطراً، وأطولها رقم {k + 1}، وهذا تقسيم يناسب مدخلاً متعدد الأجزاء: وصف، ثم منافع، ثم تحضير.',
-                                f'{n} فقرات في صفحة واحدة: هذا أكثر من المعتاد في قسم النباتات، فقد تجمع الصفحة أكثر من استعمال للنبتة، وأطول الفقرات رقم {k + 1} ({L[k]} أسطر).'], 'p3'))
+            k = max(range(n), key=lambda i: Wc[i])
+            out.append(pick(f, [f'النص {n} فقرات أطولها الفقرة {k + 1} ({Wc[k]} كلمة)، فهو مدخل مفصّل قد يذكر أكثر من منفعة أو طريقة تحضير.',
+                                f'قسّم الناسخ النص إلى {n} فقرات مجموعها {sum(Wc)} كلمة في {sum(L)} سطراً، وأطولها رقم {k + 1}، وهذا تقسيم يناسب مدخلاً متعدد الأجزاء: وصف، ثم منافع، ثم تحضير.',
+                                f'{n} فقرات في صفحة واحدة: هذا أكثر من المعتاد في قسم النباتات، فقد تجمع الصفحة أكثر من استعمال للنبتة، وأطول الفقرات رقم {k + 1} ({Wc[k]} كلمة).'], 'p3'))
         fw = pfw.get(f)
         if fw:
             gal = fw[:1] in ('p', 'f', 't', 'k') or fw[:3] in ('cth', 'ckh', 'cph', 'cfh')
@@ -828,12 +829,11 @@ def plant_card3(f):
         if hu:
             rows.append(('ما قيل عنها قديماً', E(hu)))
         body = ''.join(f'<div class="sr"><b>{k}</b><span>{v}</span></div>' for k, v in rows)
-        return (f'<div class="spec"><div class="sp-h">بطاقة النبتة {tox}</div><div class="sp-n">{E(ar)}</div><div class="sp-l">{E(lat)}</div>{body}'
-                '<div class="sp-f">اقتراح مبدئي غير مؤكد (بيترسن، هولم، أونيل، إيثيل فوينيتش). الاستعمالات تاريخية، وليست وصفة علاجية.</div></div>')
+        return (f'<div class="spec"><div class="sp-h">بطاقة النبتة {tox}</div><div class="sp-n">{E(ar)}</div><div class="sp-l">{E(lat)}</div>{body}</div>')
     if f in DP.LOOK:
         return (f'<div class="spec"><div class="sp-h">بطاقة النبتة</div><div class="sp-n">نبتة لم تُعرَّف</div>'
                 f'<div class="sr"><b>يشبه في شكله</b><span>{E(DP.LOOK[f])}</span></div>'
-                '<div class="sp-f">ملاحظة شكلية منّا بعد النظر إلى الرسم، وليست تعريفاً.</div></div>')
+                '</div>')
     return ''
 
 def section_card(f, I):
@@ -1053,8 +1053,7 @@ def distinct_box(f, I, lv=0):
             f'<div class="dcol"><h5>نسبة الكلمات الفريدة</h5>{ratio_html}'
             f'<h5>كلمات لا تظهر إلا في هذا القسم</h5><p>{sec_html}</p>'
             f'<h5>رموز نادرة في الصفحة</h5><p>{rare_html}</p>'
-            f'<h5>كلمات تتكرر هنا أكثر من المعتاد</h5><p>{over_html}</p></div></div>'
-            '<p class="dwarn">الكلمة الفريدة ليست بالضرورة اسماً. الكلمات الفريدة شائعة في كل الأقسام، حتى التي بلا نباتات.</p></div>')
+            f'<h5>كلمات تتكرر هنا أكثر من المعتاد</h5><p>{over_html}</p></div></div></div>')
 
 # ---------------------------------------------------------------- deeper reading of every page
 FOL_ORDER = [p['folio'] for p in meta]
@@ -1105,9 +1104,11 @@ def side_notes(p, f, I, seen, what, lev=0):
     out = (f'<div class="sn"><h4>ما نراه في الصورة</h4><p>{E(seen)}</p></div>'
            f'<div class="sn"><h4>ماذا في الصفحة</h4><p>{E(what)}</p></div>')
     if lev < 1:
-        out += f'<div class="sn fact"><h4>من كتب عصرها</h4><p>{E(SIDE_FACT.get(I, ""))}</p></div>'
+        out += f'<div class="sn fact"><h4>من كتب عصرها</h4><p>{E(side_fact(f, I))}</p></div>'
     if nums:
         out += f'<div class="sn nums"><h4>الصفحة بالأرقام</h4><ul>{"".join(nums)}</ul></div>'
+    if lev < 2:
+        out += evidence_html(p, f, I, compact=True)
     return out
 def deep_pars(p, f, I):
     out = []
@@ -1136,6 +1137,7 @@ def deep_pars(p, f, I):
 
 DEFAULT_T = {'S': 'صفحة وصفات', 'B': 'صفحة من القسم البيولوجي', 'P': 'صفحة صيدلة', 'A': 'مخطط فلكي', 'C': 'مخطط كوني', 'H': 'نبتة', 'T': 'صفحة نص'}
 VCOUNT = Counter(PV.V.get(F2P.get(q['folio'], (None,))[0], '') for q in meta if not DP.PANEL.get(q['folio']))
+exec(open(os.path.join(HERE, 'deep_page.py'), encoding='utf-8').read())
 def folio_page(p):
     f = p['folio']; I = p['meta'].get('I', 'T')
     lev = LEV.get(f, 0)
@@ -1157,7 +1159,7 @@ def folio_page(p):
         seen = 'هذا اللوح جزء من صفحة مطوية، وصورتها في صفحة سابقة. ' + seen
     if pg in PV.APPROX and f not in DP.PANEL:
         seen += ' (مطابقة الصورة بهذه الصفحة تقريبية)'
-    what = SECT_DESC.get(I, '') + (' ' + note if note else '')
+    what = what_specific(p, f, I, note)
     if f == 'f116v':
         what = 'آخر صفحة في المخطوطة، شبه فارغة إلا من أسطر قليلة في أعلاها.'
     fl = function_line(p, f)
@@ -1174,9 +1176,9 @@ def folio_page(p):
     if letters:
         wl = svg_wl(f, col) if lev < 7 else ''
         fp_ = svg_finger(f, col)
-        infog = (f'<div class="row3"><div class="ig"><h4>الحروف: الصفحة مقابل المخطوطة</h4>{letters}<p class="cap">الشريط: نسبة الحرف في الصفحة. الخط الداكن: نسبته في المخطوطة كلها.</p></div>'
-                 + (f'<div class="ig"><h4>طول الكلمات (بالحروف)</h4>{wl}<p class="cap">الأعمدة: الصفحة. الخط الداكن: المخطوطة كلها.</p></div>' if wl else '')
-                 + (f'<div class="ig"><h4>بصمة الكتابة</h4>{fp_}<p class="cap">نسبة الكلمات التي تبدأ أو تنتهي بهذه المقاطع. العلامة الداكنة: متوسط اللغة A، والزرقاء: اللغة B.</p></div>' if fp_ else '')
+        infog = (f'<div class="row3"><div class="ig"><h4>الحروف: الصفحة مقابل المخطوطة</h4>{letters}</div>'
+                 + (f'<div class="ig"><h4>طول الكلمات (بالحروف)</h4>{wl}</div>' if wl else '')
+                 + (f'<div class="ig"><h4>بصمة الكتابة</h4>{fp_}</div>' if fp_ else '')
                  + '</div>' + f'<ul class="ln3">{letters_notes(f)}</ul>')
     def make_bottom(lv, parts=False):
         global BUDGET
@@ -1198,7 +1200,7 @@ def folio_page(p):
         rest = f'<div class="row2 b">{f"<div class=c50>{ptab}</div>" if ptab else ""}{f"<div class=c50>{wbox}</div>" if wbox else ""}</div>{lines}{thumbs}'
         return (ig, rest) if parts else ig + rest
     top = (f'<div class="row2"><div class="c60"><div class="mean"><h3>قراءة مرجّحة للصفحة</h3>{mean_html}'
-           '<p class="cav">قراءة منطقية مبنية على الرسم وبنية النص وكتب عصرها، وليست ترجمة.</p></div></div>'
+           '</div></div>'
            f'<div class="c40">{card}</div></div>')
     bottom = make_bottom(lev)
     corners = '<i class="k1"></i><i class="k2"></i><i class="k3"></i><i class="k4"></i>'
@@ -1231,7 +1233,10 @@ def folio_page(p):
             zoom2 = zoom_grid(f, pg, small=lv2 >= 1) if not letters and lv2 < 3 else ''
             strip1 = detail_strip(f, pg, FREE.get(f, 0) - 16) if (STRIPS and not LEV.get('E-' + f, 0)) else ''
             B = (f'<section class="fp pb s{I}" data-f="{E(f)}">{corners}{band(f, I, "التحليل: " + E(title_ar))}{top}{dbox}{strip1}</section>'
-                 f'<section class="fp pb s{I}" data-f="{E(f)}#b">{corners}{band(f, I, "التحليل، تتمة: " + E(title_ar))}{make_bottom(lv2)}{zoom2}{filler}</section>')
+                 f'<section class="fp pb s{I}" data-f="{E(f)}#b">{corners}{band(f, I, "التحليل، تتمة: " + E(title_ar))}{make_bottom(lv2)}{zoom2}{filler}</section>'
+                 + deep_page(p, f, I, title_ar, LEV.get('C-' + f, 0)))
+            if LIGHT:
+                B = f'<section class="fp pb s{I}" data-f="{E(f)}">{corners}{band(f, I, "التحليل: " + E(title_ar))}{top}{dbox}{strip1}</section>'
         else:
             B = f'<section class="fp pb s{I}" data-f="{E(f)}">{corners}{band(f, I, "التحليل: " + E(title_ar))}{top}{dbox}{bottom}{zoom}{filler}</section>'
         return A + B
@@ -1278,22 +1283,54 @@ def part_page(k):
 part_at = {f: k for k, (f, *_) in enumerate(PARTS)}
 ONLY = os.environ.get('ONLY')
 atlas = []
+LIGHT = os.environ.get('LIGHT') == '1'          # the shorter print edition: image and first analysis page only
+_TOCF = os.path.join(OUT, 'toc_pages_light.json' if LIGHT else 'toc_pages.json')
+PG = json.load(open(_TOCF)) if len(sys.argv) > 3 and os.path.exists(_TOCF) else {}
+PAGE0 = PG.get('part-f1r', 0)            # page number of the first part page (known after the first pass)
+npg = 0; prev = None; cur_part = 0; _used_pc = set()
+def _pages(h):
+    return h.count('<section class="fp') + h.count('<section class="part"') + h.count('<section class="pnote"')
+def part_contents(k):
+    f0, I0, a0, b0, *_ = PARTS[k]
+    lo, hi = part_idx[k], part_idx[k + 1]
+    items = ''.join(f'<li><span class="pcf">{ev(q["folio"])}</span><span class="pct">{E(title_of(q)[0] or ("برج " + DP.ZOD[q["folio"]][0] if q["folio"] in DP.ZOD else DEFAULT_T.get(q["meta"].get("I", "T"), "")))}</span>'
+                    f'<span class="pcp">{PG.get(q["folio"], "")}</span></li>' for q in meta[lo:hi])
+    return (f'<section class="pnote" style="border-color:{SC[I0]}"><h3>{a0}: {b0}، صفحة صفحة</h3><ol class="pcl">{items}</ol></section>')
 for p in meta:
     if ONLY and p['folio'] not in ONLY.split(','):
         continue
-    if p['folio'] in part_at:
-        atlas.append(part_page(part_at[p['folio']]))
-    atlas.append(folio_page(p))
+    f_ = p['folio']
+    if f_ in part_at:
+        cur_part = part_at[f_]
+        h = part_page(cur_part); atlas.append(h); npg += _pages(h); prev = None
+    unit = folio_page(p)
+    is_img = 'class="fp pa' in unit
+    if is_img and (PAGE0 + npg) % 2 == 1:
+        if prev is not None and not prev[3] and not LIGHT:
+            pp_, pf_, pI_, pt_ = prev[:4] if False else (prev[0], prev[1], prev[2], prev[4])
+            h = deep_page(pp_, pf_, pI_, pt_, LEV.get('C-' + pf_, 0))
+        elif cur_part not in _used_pc:
+            h = part_contents(cur_part); _used_pc.add(cur_part)
+        else:
+            h = '<section class="pnote blank"><div class="orn">✦</div></section>'
+        atlas.append(h); npg += _pages(h); prev = None
+    atlas.append(unit); npg += _pages(unit)
+    I_ = p['meta'].get('I', 'T')
+    t_ = title_of(p)[0] or (('برج ' + DP.ZOD[f_][0]) if f_ in DP.ZOD else DEFAULT_T.get(I_, ''))
+    prev = (p, f_, I_, 'class="fp pc' in unit, t_)
+print('atlas pages', npg, 'first part page', PAGE0)
 
 exec(open(os.path.join(HERE, 'chapters.py'), encoding='utf-8').read())
 css = open(os.path.join(HERE, 'style_base.css'), encoding='utf-8').read() + open(os.path.join(HERE, 'style_book.css'), encoding='utf-8').read()
 doc = f'''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>مخطوطة فوينيتش: أطلس مصوّر وتحليل شامل</title>
 <style>{css}</style></head><body>{FRONT}{CHAPTERS_BEFORE}<div class="atlas">{"".join(atlas)}</div>{CHAPTERS_AFTER}{BACK}
-<script>window.addEventListener('load',()=>{{document.querySelectorAll('section.fp').forEach(e=>{{if(e.scrollHeight>e.clientHeight+2)e.setAttribute('data-of','1')}})}});</script>
+<script>window.addEventListener('load',()=>{{document.querySelectorAll('section.fp').forEach(e=>{{if(e.scrollHeight>e.clientHeight+2)e.setAttribute('data-of','1');
+let b=e.getBoundingClientRect().top+18;for(const c of e.children){{if(c.tagName==='I')continue;const r=c.getBoundingClientRect();if(r.height>0)b=Math.max(b,r.bottom)}}
+e.setAttribute('data-free',((e.getBoundingClientRect().bottom-b)/3.7795).toFixed(1))}})}});</script>
 </body></html>'''
 exec(open(os.path.join(HERE, 'arabic_agree.py'), encoding='utf-8').read())
 doc = fix_counts(doc)
 exec(open(os.path.join(HERE, 'sentence_lines.py'), encoding='utf-8').read())
 doc, _nbr, _ndot = sentence_lines(doc)
-open(os.path.join(OUT, 'voynich_book.html'), 'w', encoding='utf-8').write(doc)
+open(os.path.join(OUT, 'voynich_book_light.html' if LIGHT else 'voynich_book.html'), 'w', encoding='utf-8').write(doc)
 print('ok', len(atlas), 'atlas sections; toc known:', len(PG), 'figures:', FIGN[0])

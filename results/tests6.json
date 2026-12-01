@@ -1,0 +1,1819 @@
+{
+ "forms": {
+  "letters": {
+   "rigid_share": 0.03648784556136091,
+   "mi_bits": 0.2377474846676613,
+   "n_symbols": 36
+  },
+  "forms": {
+   "rigid_share": 0.588827973606103,
+   "mi_bits": 0.9589164553636761,
+   "n_symbols": 117
+  },
+  "voynich": {
+   "rigid_share": 0.5446697204558779,
+   "mi_bits": 0.7266274327529894,
+   "n_symbols": 27
+  },
+  "n_forms": 117,
+  "n_forms_99": 90,
+  "n_forms_95": 69,
+  "n_letters": 36,
+  "n_voynich_99": 19,
+  "n_voynich_95": 14,
+  "n_voynich": 27
+ },
+ "stateful_cipher": {
+  "voynich": {
+   "h1": 3.860650352836452,
+   "h2": 2.2384949356580846,
+   "wl": 4.527666376053473,
+   "ttr10k": 0.2968,
+   "top10": 0.12656204591688464,
+   "within": 0.18033693526243894,
+   "across": 0.0011350306815972946,
+   "start_kl": 0.9364937487260684,
+   "pf_ratio": 16.666666666666668,
+   "m_end": 0.16419723099344183,
+   "m_else": 0.009276070379295547,
+   "order_info": 0.045196366207963655,
+   "rigid_share": 0.5446697204558779
+  },
+  "stateful cipher": {
+   "h1": 3.863898025495483,
+   "h2": 2.2423592754330777,
+   "wl": 4.54794266976941,
+   "ttr10k": 0.2812,
+   "top10": 0.12396869050137507,
+   "within": 0.19832990295106756,
+   "across": -0.00028533615662574424,
+   "start_kl": 0.9990389892895412,
+   "pf_ratio": 18.324775856247893,
+   "m_end": 0.1581487168238649,
+   "m_else": 0.007847971855549208,
+   "order_info": 0.05293073484747559,
+   "rigid_share": 0.553448215474064
+  },
+  "without joining table": {
+   "h1": 3.859455481713401,
+   "h2": 2.234739703140433,
+   "wl": 4.492595726676539,
+   "ttr10k": 0.2749,
+   "top10": 0.13155807065792258,
+   "within": 0.0052350398036796406,
+   "across": -0.0025098194107610397,
+   "start_kl": 0.0036187723300378327,
+   "pf_ratio": 18.625702951106625,
+   "m_end": 0.1581487168238649,
+   "m_else": 0.007847971855549208,
+   "order_info": 0.044136765043067516,
+   "rigid_share": 0.5626082279865015
+  },
+  "without line conventions": {
+   "h1": 3.786940001955207,
+   "h2": 2.149838233084731,
+   "wl": 4.524883647133488,
+   "ttr10k": 0.2369,
+   "top10": 0.1340437909879416,
+   "within": 0.20770928182657816,
+   "across": 0.20355778636097832,
+   "start_kl": 0.004244403143981355,
+   "pf_ratio": NaN,
+   "m_end": 0.0,
+   "m_else": 0.0,
+   "order_info": 0.048260320596699914,
+   "rigid_share": 0.5507460498930027
+  },
+  "decryption_check": {
+   "letters": 56838,
+   "recovered_share": 0.9866723080177703,
+   "homophones": 5672,
+   "tokens": 373
+  },
+  "sample": [
+   "daiin ychef qoteody lsheey ofain s okaiin shod chor okaiin otaism",
+   "tcheey qoeedeody qokedy qoteey okedy qol lshey dy dal dchey qotoy",
+   "ytchdy lkeal aral chodal shedam lols chocthy dorsheoy shekody ycheey lky taiin chosar",
+   "ytair chor odar shedy dody qotaim"
+  ]
+ },
+ "leaf_order": {
+  "current": {
+   "score": 38.01636920746501,
+   "I": 26,
+   "L": 30,
+   "H": 33
+  },
+  "proposed": {
+   "score": 42.39097822573476,
+   "I": 31,
+   "L": 17,
+   "H": 26
+  },
+  "random_mean": {
+   "score": 37.17862161290887,
+   "I": 32.306666666666665,
+   "L": 33.01,
+   "H": 37.07333333333333
+  },
+  "random_p_score_ge_current": 0.03333333333333333,
+  "quire_order": [
+   "G",
+   "B",
+   "E",
+   "A",
+   "C",
+   "D",
+   "K",
+   "J",
+   "I",
+   "L",
+   "F",
+   "S",
+   "O",
+   "H",
+   "N",
+   "Q",
+   "M",
+   "T"
+  ],
+  "n_pages": 227,
+  "n_quires": 18,
+  "moved_bifolios": [
+   {
+    "quire": "A",
+    "leaves": [
+     "f4r",
+     "f5r"
+    ],
+    "from": 4,
+    "to": 1
+   },
+   {
+    "quire": "A",
+    "leaves": [
+     "f1r",
+     "f8r"
+    ],
+    "from": 1,
+    "to": 4
+   },
+   {
+    "quire": "B",
+    "leaves": [
+     "f10r",
+     "f15r"
+    ],
+    "from": 2,
+    "to": 1
+   },
+   {
+    "quire": "B",
+    "leaves": [
+     "f9r",
+     "f16r"
+    ],
+    "from": 1,
+    "to": 2
+   },
+   {
+    "quire": "B",
+    "leaves": [
+     "f13r"
+    ],
+    "from": 4,
+    "to": 3
+   },
+   {
+    "quire": "B",
+    "leaves": [
+     "f11r",
+     "f14r"
+    ],
+    "from": 3,
+    "to": 4
+   },
+   {
+    "quire": "D",
+    "leaves": [
+     "f27r",
+     "f30r"
+    ],
+    "from": 3,
+    "to": 2
+   },
+   {
+    "quire": "D",
+    "leaves": [
+     "f28r",
+     "f29r"
+    ],
+    "from": 4,
+    "to": 3
+   },
+   {
+    "quire": "D",
+    "leaves": [
+     "f26r",
+     "f31r"
+    ],
+    "from": 2,
+    "to": 4
+   },
+   {
+    "quire": "E",
+    "leaves": [
+     "f35r",
+     "f38r"
+    ],
+    "from": 3,
+    "to": 1
+   },
+   {
+    "quire": "E",
+    "leaves": [
+     "f36r",
+     "f37r"
+    ],
+    "from": 4,
+    "to": 2
+   },
+   {
+    "quire": "E",
+    "leaves": [
+     "f33r",
+     "f40r"
+    ],
+    "from": 1,
+    "to": 3
+   },
+   {
+    "quire": "E",
+    "leaves": [
+     "f34r",
+     "f39r"
+    ],
+    "from": 2,
+    "to": 4
+   },
+   {
+    "quire": "F",
+    "leaves": [
+     "f42r",
+     "f47r"
+    ],
+    "from": 2,
+    "to": 1
+   },
+   {
+    "quire": "F",
+    "leaves": [
+     "f44r",
+     "f45r"
+    ],
+    "from": 4,
+    "to": 2
+   },
+   {
+    "quire": "F",
+    "leaves": [
+     "f41r",
+     "f48r"
+    ],
+    "from": 1,
+    "to": 3
+   },
+   {
+    "quire": "F",
+    "leaves": [
+     "f43r",
+     "f46r"
+    ],
+    "from": 3,
+    "to": 4
+   },
+   {
+    "quire": "G",
+    "leaves": [
+     "f51r",
+     "f54r"
+    ],
+    "from": 3,
+    "to": 2
+   },
+   {
+    "quire": "G",
+    "leaves": [
+     "f52r",
+     "f53r"
+    ],
+    "from": 4,
+    "to": 3
+   },
+   {
+    "quire": "G",
+    "leaves": [
+     "f50r",
+     "f55r"
+    ],
+    "from": 2,
+    "to": 4
+   },
+   {
+    "quire": "M",
+    "leaves": [
+     "f79r",
+     "f80r"
+    ],
+    "from": 5,
+    "to": 1
+   },
+   {
+    "quire": "M",
+    "leaves": [
+     "f77r",
+     "f82r"
+    ],
+    "from": 3,
+    "to": 2
+   },
+   {
+    "quire": "M",
+    "leaves": [
+     "f76r",
+     "f83r"
+    ],
+    "from": 2,
+    "to": 3
+   },
+   {
+    "quire": "M",
+    "leaves": [
+     "f75r",
+     "f84r"
+    ],
+    "from": 1,
+    "to": 4
+   },
+   {
+    "quire": "M",
+    "leaves": [
+     "f78r",
+     "f81r"
+    ],
+    "from": 4,
+    "to": 5
+   },
+   {
+    "quire": "Q",
+    "leaves": [
+     "f94r",
+     "f95r1"
+    ],
+    "from": 2,
+    "to": 1
+   },
+   {
+    "quire": "Q",
+    "leaves": [
+     "f93r",
+     "f96r"
+    ],
+    "from": 1,
+    "to": 2
+   },
+   {
+    "quire": "S",
+    "leaves": [
+     "f100r",
+     "f101r"
+    ],
+    "from": 2,
+    "to": 1
+   },
+   {
+    "quire": "S",
+    "leaves": [
+     "f99r",
+     "f102r1"
+    ],
+    "from": 1,
+    "to": 2
+   },
+   {
+    "quire": "T",
+    "leaves": [
+     "f106r",
+     "f113r"
+    ],
+    "from": 4,
+    "to": 2
+   },
+   {
+    "quire": "T",
+    "leaves": [
+     "f104r",
+     "f115r"
+    ],
+    "from": 2,
+    "to": 3
+   },
+   {
+    "quire": "T",
+    "leaves": [
+     "f105r",
+     "f114r"
+    ],
+    "from": 3,
+    "to": 4
+   }
+  ],
+  "flipped": [
+   {
+    "quire": "A",
+    "leaves": [
+     "f2r",
+     "f7r"
+    ]
+   },
+   {
+    "quire": "A",
+    "leaves": [
+     "f3r",
+     "f6r"
+    ]
+   },
+   {
+    "quire": "A",
+    "leaves": [
+     "f1r",
+     "f8r"
+    ]
+   },
+   {
+    "quire": "B",
+    "leaves": [
+     "f9r",
+     "f16r"
+    ]
+   },
+   {
+    "quire": "B",
+    "leaves": [
+     "f13r"
+    ]
+   },
+   {
+    "quire": "B",
+    "leaves": [
+     "f11r",
+     "f14r"
+    ]
+   },
+   {
+    "quire": "C",
+    "leaves": [
+     "f17r",
+     "f24r"
+    ]
+   },
+   {
+    "quire": "D",
+    "leaves": [
+     "f25r",
+     "f32r"
+    ]
+   },
+   {
+    "quire": "D",
+    "leaves": [
+     "f26r",
+     "f31r"
+    ]
+   },
+   {
+    "quire": "E",
+    "leaves": [
+     "f35r",
+     "f38r"
+    ]
+   },
+   {
+    "quire": "E",
+    "leaves": [
+     "f36r",
+     "f37r"
+    ]
+   },
+   {
+    "quire": "E",
+    "leaves": [
+     "f33r",
+     "f40r"
+    ]
+   },
+   {
+    "quire": "F",
+    "leaves": [
+     "f42r",
+     "f47r"
+    ]
+   },
+   {
+    "quire": "F",
+    "leaves": [
+     "f43r",
+     "f46r"
+    ]
+   },
+   {
+    "quire": "G",
+    "leaves": [
+     "f49r",
+     "f56r"
+    ]
+   },
+   {
+    "quire": "G",
+    "leaves": [
+     "f52r",
+     "f53r"
+    ]
+   },
+   {
+    "quire": "G",
+    "leaves": [
+     "f50r",
+     "f55r"
+    ]
+   },
+   {
+    "quire": "H",
+    "leaves": [
+     "f58r",
+     "f65r"
+    ]
+   },
+   {
+    "quire": "I",
+    "leaves": [
+     "f67r1",
+     "f68r1"
+    ]
+   },
+   {
+    "quire": "K",
+    "leaves": [
+     "f71r",
+     "f72r1"
+    ]
+   },
+   {
+    "quire": "M",
+    "leaves": [
+     "f79r",
+     "f80r"
+    ]
+   },
+   {
+    "quire": "M",
+    "leaves": [
+     "f77r",
+     "f82r"
+    ]
+   },
+   {
+    "quire": "M",
+    "leaves": [
+     "f75r",
+     "f84r"
+    ]
+   },
+   {
+    "quire": "O",
+    "leaves": [
+     "f88r",
+     "f89r1"
+    ]
+   },
+   {
+    "quire": "S",
+    "leaves": [
+     "f99r",
+     "f102r1"
+    ]
+   },
+   {
+    "quire": "T",
+    "leaves": [
+     "f106r",
+     "f113r"
+    ]
+   },
+   {
+    "quire": "T",
+    "leaves": [
+     "f104r",
+     "f115r"
+    ]
+   },
+   {
+    "quire": "T",
+    "leaves": [
+     "f108r",
+     "f111r"
+    ]
+   }
+  ]
+ },
+ "drawing_position": {
+  "plants": {
+   "pages": 128,
+   "obs": 0.007379280275677577,
+   "null_mean": 0.003129879621634651,
+   "null_95": 0.004325649681828311,
+   "ratio": 2.357688207773173,
+   "p": 0.0033222591362126247
+  },
+  "recipes (no drawing)": {
+   "pages": 25,
+   "obs": 0.005041264711977708,
+   "null_mean": 0.0024793414918284047,
+   "null_95": 0.003392534930326532,
+   "ratio": 2.033307928170878,
+   "p": 0.0033222591362126247
+  },
+  "biological": {
+   "pages": 19,
+   "obs": 0.013501758396588785,
+   "null_mean": 0.004143997936359503,
+   "null_95": 0.005757892299737279,
+   "ratio": 3.2581479537246256,
+   "p": 0.0033222591362126247
+  },
+  "touching_drawing": {
+   "near_words": 1222,
+   "other_words": 3133,
+   "obs": 0.03217150894316532,
+   "null_mean": 0.004929160102292022,
+   "null_95": 0.00658314817413002,
+   "p": 0.0033222591362126247,
+   "near_top_end": [
+    [
+     "y",
+     461
+    ],
+    [
+     "n",
+     199
+    ],
+    [
+     "l",
+     171
+    ],
+    [
+     "r",
+     137
+    ],
+    [
+     "s",
+     73
+    ]
+   ],
+   "far_top_end": [
+    [
+     "y",
+     1095
+    ],
+    [
+     "r",
+     546
+    ],
+    [
+     "n",
+     481
+    ],
+    [
+     "l",
+     461
+    ],
+    [
+     "o",
+     172
+    ]
+   ]
+  }
+ },
+ "drawing_break": {
+  "end: drawing vs line": 0.06456311068144094,
+  "end: drawing vs middle": 0.04565554089603142,
+  "end: line vs middle": 0.0930642275351644,
+  "start: drawing vs line": 0.17206765955054615,
+  "start: drawing vs middle": 0.11193584123233559,
+  "start: line vs middle": 0.15325956474318914,
+  "n": {
+   "seg_end": 645,
+   "line_end": 1608,
+   "seg_start": 645,
+   "line_start": 1608
+  },
+  "m_share": {
+   "before drawing": 0.024806201550387597,
+   "line end": 0.12189054726368159,
+   "middle": 0.016341743119266054
+  }
+ },
+ "slots": {
+  "texts": [
+   {
+    "name": "Latin",
+    "group": "ancient",
+    "coverage": 0.27231069711538464,
+    "shuffled": 0.2457158462483785,
+    "wl_runs": 5.2052,
+    "n_symbols": 23
+   },
+   {
+    "name": "Italian",
+    "group": "living",
+    "coverage": 0.3857621555084456,
+    "shuffled": 0.3642034041653452,
+    "wl_runs": 4.200466666666666,
+    "n_symbols": 29
+   },
+   {
+    "name": "German",
+    "group": "living",
+    "coverage": 0.34093573127030374,
+    "shuffled": 0.17617081995617387,
+    "wl_runs": 4.380766666666666,
+    "n_symbols": 30
+   },
+   {
+    "name": "French",
+    "group": "living",
+    "coverage": 0.47113618910887783,
+    "shuffled": 0.34848627303497554,
+    "wl_runs": 3.8711333333333333,
+    "n_symbols": 38
+   },
+   {
+    "name": "Spanish",
+    "group": "living",
+    "coverage": 0.4476557482337829,
+    "shuffled": 0.37418053454362077,
+    "wl_runs": 4.095833333333333,
+    "n_symbols": 31
+   },
+   {
+    "name": "English",
+    "group": "living",
+    "coverage": 0.49166666666666664,
+    "shuffled": 0.22801847371893555,
+    "wl_runs": 3.8603666666666667,
+    "n_symbols": 26
+   },
+   {
+    "name": "Arabic",
+    "group": "living",
+    "coverage": 0.4566239316239316,
+    "shuffled": 0.25484420005236974,
+    "wl_runs": 4.0669,
+    "n_symbols": 36
+   },
+   {
+    "name": "Fake: self-citation",
+    "group": "generated",
+    "coverage": 0.3701449385627877,
+    "shuffled": 0.28223889931207,
+    "wl_runs": 4.029466666666667,
+    "n_symbols": 22
+   },
+   {
+    "name": "Fake: Markov gibberish",
+    "group": "generated",
+    "coverage": 0.599157690730871,
+    "shuffled": 0.20165334802976026,
+    "wl_runs": 4.267633333333333,
+    "n_symbols": 22
+   },
+   {
+    "name": "Naibbe cipher",
+    "group": "generated",
+    "coverage": 0.5634662045060659,
+    "shuffled": 0.1477484678923528,
+    "wl_runs": 4.442733333333333,
+    "n_symbols": 23
+   },
+   {
+    "name": "Bimin",
+    "group": "living",
+    "coverage": 0.35996666666666666,
+    "shuffled": 0.24806930693069307,
+    "wl_runs": 4.4146,
+    "n_symbols": 17
+   },
+   {
+    "name": "Turkish",
+    "group": "living",
+    "coverage": 0.23202997842461864,
+    "shuffled": 0.23020670099246324,
+    "wl_runs": 5.5781,
+    "n_symbols": 30
+   },
+   {
+    "name": "Kein",
+    "group": "living",
+    "coverage": 0.30266666666666664,
+    "shuffled": 0.2558105180224542,
+    "wl_runs": 4.511866666666666,
+    "n_symbols": 22
+   },
+   {
+    "name": "Waimaha",
+    "group": "living",
+    "coverage": 0.45194849203659776,
+    "shuffled": 0.250569591413093,
+    "wl_runs": 4.366033333333333,
+    "n_symbols": 37
+   },
+   {
+    "name": "Koti",
+    "group": "living",
+    "coverage": 0.2438034341547525,
+    "shuffled": 0.2329364152852362,
+    "wl_runs": 5.622233333333333,
+    "n_symbols": 24
+   },
+   {
+    "name": "Waris",
+    "group": "living",
+    "coverage": 0.31155594661973895,
+    "shuffled": 0.19401069518716577,
+    "wl_runs": 5.8543666666666665,
+    "n_symbols": 21
+   },
+   {
+    "name": "Baruga",
+    "group": "living",
+    "coverage": 0.22183333333333333,
+    "shuffled": 0.17040514693096853,
+    "wl_runs": 5.078733333333333,
+    "n_symbols": 29
+   },
+   {
+    "name": "Yélî Dnye",
+    "group": "living",
+    "coverage": 0.6566666666666666,
+    "shuffled": 0.4356310864999045,
+    "wl_runs": 2.9808,
+    "n_symbols": 31
+   },
+   {
+    "name": "Spanish",
+    "group": "living",
+    "coverage": 0.48749280709474324,
+    "shuffled": 0.4186851211072664,
+    "wl_runs": 3.9557,
+    "n_symbols": 36
+   },
+   {
+    "name": "Kwanga",
+    "group": "living",
+    "coverage": 0.39743333333333336,
+    "shuffled": 0.2954300107952501,
+    "wl_runs": 4.2452,
+    "n_symbols": 23
+   },
+   {
+    "name": "Manobo, Matigsalug",
+    "group": "living",
+    "coverage": 0.45753333333333335,
+    "shuffled": 0.33661325086683536,
+    "wl_runs": 4.3385,
+    "n_symbols": 18
+   },
+   {
+    "name": "Tuma-Irumu",
+    "group": "living",
+    "coverage": 0.21053706350827037,
+    "shuffled": 0.1595861312868302,
+    "wl_runs": 5.279566666666667,
+    "n_symbols": 24
+   },
+   {
+    "name": "Cofán",
+    "group": "living",
+    "coverage": 0.4598333333333333,
+    "shuffled": 0.2461022802295465,
+    "wl_runs": 4.3996,
+    "n_symbols": 31
+   },
+   {
+    "name": "Zapotec, Tabaa",
+    "group": "living",
+    "coverage": 0.4856,
+    "shuffled": 0.2973611827402441,
+    "wl_runs": 3.8792666666666666,
+    "n_symbols": 30
+   },
+   {
+    "name": "Chin, Matu",
+    "group": "living",
+    "coverage": 0.491,
+    "shuffled": 0.33537075042384223,
+    "wl_runs": 3.7481,
+    "n_symbols": 24
+   },
+   {
+    "name": "Zapotec, Chichicapan",
+    "group": "living",
+    "coverage": 0.4508,
+    "shuffled": 0.20238914561006785,
+    "wl_runs": 4.549966666666666,
+    "n_symbols": 29
+   },
+   {
+    "name": "Chinantec, Lalana",
+    "group": "living",
+    "coverage": 0.8944,
+    "shuffled": 0.4427333333333333,
+    "wl_runs": 2.3877333333333333,
+    "n_symbols": 37
+   },
+   {
+    "name": "Folopa",
+    "group": "living",
+    "coverage": 0.3353253206204257,
+    "shuffled": 0.24725244682596095,
+    "wl_runs": 4.665666666666667,
+    "n_symbols": 25
+   },
+   {
+    "name": "Saramaccan",
+    "group": "living",
+    "coverage": 0.6857,
+    "shuffled": 0.3924114367919439,
+    "wl_runs": 2.8540666666666668,
+    "n_symbols": 24
+   },
+   {
+    "name": "gaq",
+    "group": "living",
+    "coverage": 0.32589952477936185,
+    "shuffled": 0.2128955223880597,
+    "wl_runs": 4.749533333333333,
+    "n_symbols": 50
+   },
+   {
+    "name": "Kankanaey",
+    "group": "living",
+    "coverage": 0.44000803912373554,
+    "shuffled": 0.30284444444444447,
+    "wl_runs": 3.9670666666666667,
+    "n_symbols": 25
+   },
+   {
+    "name": "Awakateko",
+    "group": "living",
+    "coverage": 0.5351666666666667,
+    "shuffled": 0.43157370104248866,
+    "wl_runs": 3.2477666666666667,
+    "n_symbols": 31
+   },
+   {
+    "name": "Kewapi, West",
+    "group": "living",
+    "coverage": 0.2885957846690831,
+    "shuffled": 0.2211407876867361,
+    "wl_runs": 4.174166666666666,
+    "n_symbols": 23
+   },
+   {
+    "name": "Suau",
+    "group": "living",
+    "coverage": 0.3878666666666667,
+    "shuffled": 0.33544212102187665,
+    "wl_runs": 4.3796333333333335,
+    "n_symbols": 24
+   },
+   {
+    "name": "dso",
+    "group": "living",
+    "coverage": 0.4546463525375845,
+    "shuffled": 0.20596165368484123,
+    "wl_runs": 4.095,
+    "n_symbols": 30
+   },
+   {
+    "name": "Makonde",
+    "group": "living",
+    "coverage": 0.22063098955529234,
+    "shuffled": 0.19013338979462205,
+    "wl_runs": 5.9599,
+    "n_symbols": 40
+   },
+   {
+    "name": "Gourmanchéma",
+    "group": "living",
+    "coverage": 0.6193,
+    "shuffled": 0.37763206125524373,
+    "wl_runs": 3.410066666666667,
+    "n_symbols": 24
+   },
+   {
+    "name": "Haruai",
+    "group": "living",
+    "coverage": 0.3372,
+    "shuffled": 0.20002748888990698,
+    "wl_runs": 4.0903,
+    "n_symbols": 27
+   },
+   {
+    "name": "tdx",
+    "group": "living",
+    "coverage": 0.5273054399209766,
+    "shuffled": 0.44463274100614925,
+    "wl_runs": 4.017533333333334,
+    "n_symbols": 27
+   },
+   {
+    "name": "Quechua, Huaylas Ancash",
+    "group": "living",
+    "coverage": 0.12406251309339256,
+    "shuffled": 0.16017173051519154,
+    "wl_runs": 7.8217,
+    "n_symbols": 30
+   },
+   {
+    "name": "Inga",
+    "group": "living",
+    "coverage": 0.3333333333333333,
+    "shuffled": 0.18624206100724572,
+    "wl_runs": 4.137566666666666,
+    "n_symbols": 29
+   },
+   {
+    "name": "Chamorro",
+    "group": "living",
+    "coverage": 0.4091884476026313,
+    "shuffled": 0.41787639983409375,
+    "wl_runs": 4.6979,
+    "n_symbols": 31
+   },
+   {
+    "name": "Kenyang",
+    "group": "living",
+    "coverage": 0.42088723966168556,
+    "shuffled": 0.2355295728656449,
+    "wl_runs": 4.138566666666667,
+    "n_symbols": 43
+   },
+   {
+    "name": "Zigula",
+    "group": "living",
+    "coverage": 0.2612186537615486,
+    "shuffled": 0.17520962449872401,
+    "wl_runs": 5.630366666666666,
+    "n_symbols": 23
+   },
+   {
+    "name": "Kube",
+    "group": "living",
+    "coverage": 0.22364016736401673,
+    "shuffled": 0.14807731712314734,
+    "wl_runs": 5.5437,
+    "n_symbols": 27
+   },
+   {
+    "name": "Mbuko",
+    "group": "living",
+    "coverage": 0.4524666666666667,
+    "shuffled": 0.3455056179775281,
+    "wl_runs": 3.4273333333333333,
+    "n_symbols": 37
+   },
+   {
+    "name": "Gwich’in",
+    "group": "living",
+    "coverage": 0.5036666666666667,
+    "shuffled": 0.43206824681304834,
+    "wl_runs": 3.9566666666666666,
+    "n_symbols": 32
+   },
+   {
+    "name": "Chipaya",
+    "group": "living",
+    "coverage": 0.16180978762696213,
+    "shuffled": 0.1362643364281813,
+    "wl_runs": 6.832466666666667,
+    "n_symbols": 31
+   },
+   {
+    "name": "Bedamuni",
+    "group": "living",
+    "coverage": 0.40286666666666665,
+    "shuffled": 0.31407662505380973,
+    "wl_runs": 3.918266666666667,
+    "n_symbols": 18
+   },
+   {
+    "name": "Paumarí",
+    "group": "living",
+    "coverage": 0.28065863021078863,
+    "shuffled": 0.2282829307895271,
+    "wl_runs": 5.1802,
+    "n_symbols": 31
+   },
+   {
+    "name": "Chiquitano",
+    "group": "living",
+    "coverage": 0.14891938250428816,
+    "shuffled": 0.12654924983692106,
+    "wl_runs": 6.351533333333333,
+    "n_symbols": 32
+   },
+   {
+    "name": "Popoloca, San Juan Atzingo",
+    "group": "living",
+    "coverage": 0.44903333333333334,
+    "shuffled": 0.24824815014455823,
+    "wl_runs": 4.895666666666667,
+    "n_symbols": 35
+   },
+   {
+    "name": "Mwani",
+    "group": "living",
+    "coverage": 0.2334211682037769,
+    "shuffled": 0.18549612795831222,
+    "wl_runs": 5.689,
+    "n_symbols": 33
+   },
+   {
+    "name": "Warlpiri",
+    "group": "living",
+    "coverage": 0.10534713970463419,
+    "shuffled": 0.04846982390152163,
+    "wl_runs": 6.7043333333333335,
+    "n_symbols": 15
+   },
+   {
+    "name": "Dombe",
+    "group": "living",
+    "coverage": 0.16376829726010259,
+    "shuffled": 0.10947876836385591,
+    "wl_runs": 6.673,
+    "n_symbols": 29
+   },
+   {
+    "name": "Mbula",
+    "group": "living",
+    "coverage": 0.386,
+    "shuffled": 0.26544143823424704,
+    "wl_runs": 3.9331,
+    "n_symbols": 21
+   },
+   {
+    "name": "Teribe",
+    "group": "living",
+    "coverage": 0.4886333333333333,
+    "shuffled": 0.26252053508566064,
+    "wl_runs": 3.9964666666666666,
+    "n_symbols": 40
+   },
+   {
+    "name": "Kapingamarangi",
+    "group": "living",
+    "coverage": 0.4856333333333333,
+    "shuffled": 0.32683831101956745,
+    "wl_runs": 3.6135333333333333,
+    "n_symbols": 25
+   },
+   {
+    "name": "Quechua, Southern Pastaza",
+    "group": "living",
+    "coverage": 0.10082125421034704,
+    "shuffled": 0.06602103509320004,
+    "wl_runs": 8.0919,
+    "n_symbols": 29
+   },
+   {
+    "name": "Mazatec, Huautla",
+    "group": "living",
+    "coverage": 0.777,
+    "shuffled": 0.2903346866364164,
+    "wl_runs": 2.9467,
+    "n_symbols": 32
+   },
+   {
+    "name": "Zapotec, Amatlán",
+    "group": "living",
+    "coverage": 0.566,
+    "shuffled": 0.2780207873510173,
+    "wl_runs": 3.2927666666666666,
+    "n_symbols": 31
+   },
+   {
+    "name": "Yawa",
+    "group": "living",
+    "coverage": 0.2627333333333333,
+    "shuffled": 0.18825182686902756,
+    "wl_runs": 4.9665333333333335,
+    "n_symbols": 23
+   },
+   {
+    "name": "Suena",
+    "group": "living",
+    "coverage": 0.27726666666666666,
+    "shuffled": 0.18435205537108917,
+    "wl_runs": 4.4065666666666665,
+    "n_symbols": 21
+   },
+   {
+    "name": "yom",
+    "group": "living",
+    "coverage": 0.29079165515335725,
+    "shuffled": 0.2146341463414634,
+    "wl_runs": 5.114833333333333,
+    "n_symbols": 22
+   },
+   {
+    "name": "Lingala",
+    "group": "living",
+    "coverage": 0.36306666666666665,
+    "shuffled": 0.25970478541787045,
+    "wl_runs": 4.6062,
+    "n_symbols": 24
+   },
+   {
+    "name": "Makaa",
+    "group": "living",
+    "coverage": 0.6521,
+    "shuffled": 0.37652042613874676,
+    "wl_runs": 3.2026,
+    "n_symbols": 41
+   },
+   {
+    "name": "Chinantec, Ozumacín",
+    "group": "living",
+    "coverage": 0.526,
+    "shuffled": 0.10613011994914598,
+    "wl_runs": 4.6445,
+    "n_symbols": 45
+   },
+   {
+    "name": "Bughotu",
+    "group": "living",
+    "coverage": 0.42846666666666666,
+    "shuffled": 0.2633258258258258,
+    "wl_runs": 4.424766666666667,
+    "n_symbols": 23
+   },
+   {
+    "name": "Inupiatun, Northwest Alaska",
+    "group": "living",
+    "coverage": 0.08234841933314116,
+    "shuffled": 0.08224993366940833,
+    "wl_runs": 9.545833333333333,
+    "n_symbols": 31
+   },
+   {
+    "name": "Rikou",
+    "group": "living",
+    "coverage": 0.4047,
+    "shuffled": 0.2707508216061347,
+    "wl_runs": 3.7041666666666666,
+    "n_symbols": 22
+   },
+   {
+    "name": "Cuiba",
+    "group": "living",
+    "coverage": 0.18505762804337447,
+    "shuffled": 0.10105148163321043,
+    "wl_runs": 6.297833333333333,
+    "n_symbols": 32
+   },
+   {
+    "name": "Guhu-Samane",
+    "group": "living",
+    "coverage": 0.22730698088648352,
+    "shuffled": 0.15924248143953693,
+    "wl_runs": 5.2221,
+    "n_symbols": 18
+   },
+   {
+    "name": "Tohono O’odham",
+    "group": "living",
+    "coverage": 0.6031666666666666,
+    "shuffled": 0.4635478703741734,
+    "wl_runs": 3.3313333333333333,
+    "n_symbols": 24
+   },
+   {
+    "name": "Pele-Ata",
+    "group": "living",
+    "coverage": 0.3933,
+    "shuffled": 0.25807251624423394,
+    "wl_runs": 4.660266666666667,
+    "n_symbols": 19
+   },
+   {
+    "name": "Totonac, Papantla",
+    "group": "living",
+    "coverage": 0.2861716670264048,
+    "shuffled": 0.2772394562565354,
+    "wl_runs": 6.661766666666667,
+    "n_symbols": 31
+   },
+   {
+    "name": "Kosraean",
+    "group": "living",
+    "coverage": 0.42996666666666666,
+    "shuffled": 0.2734209597741708,
+    "wl_runs": 3.8566,
+    "n_symbols": 24
+   },
+   {
+    "name": "Agta, Central Cagayan",
+    "group": "living",
+    "coverage": 0.4848,
+    "shuffled": 0.35824960928778743,
+    "wl_runs": 4.0436,
+    "n_symbols": 23
+   },
+   {
+    "name": "Guaraní, Eastern Bolivian",
+    "group": "living",
+    "coverage": 0.3692666666666667,
+    "shuffled": 0.16074613197088736,
+    "wl_runs": 4.705133333333333,
+    "n_symbols": 32
+   },
+   {
+    "name": "Sranan Tongo",
+    "group": "living",
+    "coverage": 0.5890666666666666,
+    "shuffled": 0.3481135599551737,
+    "wl_runs": 3.2328333333333332,
+    "n_symbols": 26
+   },
+   {
+    "name": "Ticuna",
+    "group": "living",
+    "coverage": 0.46734990651616926,
+    "shuffled": 0.3612797374897457,
+    "wl_runs": 5.0376,
+    "n_symbols": 42
+   },
+   {
+    "name": "Kuanua",
+    "group": "living",
+    "coverage": 0.5501,
+    "shuffled": 0.3816784962171437,
+    "wl_runs": 3.2946666666666666,
+    "n_symbols": 17
+   },
+   {
+    "name": "Korafe-Yegha",
+    "group": "living",
+    "coverage": 0.19817967301533795,
+    "shuffled": 0.1931778628611208,
+    "wl_runs": 5.086833333333334,
+    "n_symbols": 29
+   },
+   {
+    "name": "Bisã",
+    "group": "living",
+    "coverage": 0.6121666666666666,
+    "shuffled": 0.485049262143441,
+    "wl_runs": 3.217233333333333,
+    "n_symbols": 41
+   },
+   {
+    "name": "Zapotec, Coatecas Altas",
+    "group": "living",
+    "coverage": 0.5923,
+    "shuffled": 0.3521335665931391,
+    "wl_runs": 3.1121333333333334,
+    "n_symbols": 33
+   },
+   {
+    "name": "nag",
+    "group": "living",
+    "coverage": 0.3499333333333333,
+    "shuffled": 0.14485890049799824,
+    "wl_runs": 4.4114,
+    "n_symbols": 25
+   },
+   {
+    "name": "Suba",
+    "group": "living",
+    "coverage": 0.21567179919848134,
+    "shuffled": 0.20650257422949433,
+    "wl_runs": 5.436233333333333,
+    "n_symbols": 25
+   },
+   {
+    "name": "Ajyíninka Apurucayali",
+    "group": "living",
+    "coverage": 0.08274053173310018,
+    "shuffled": 0.08158946625911122,
+    "wl_runs": 9.0389,
+    "n_symbols": 31
+   },
+   {
+    "name": "Mussau-Emira",
+    "group": "living",
+    "coverage": 0.35486666666666666,
+    "shuffled": 0.2125483171490525,
+    "wl_runs": 4.541133333333334,
+    "n_symbols": 20
+   },
+   {
+    "name": "Mapudungun",
+    "group": "living",
+    "coverage": 0.38064986461153927,
+    "shuffled": 0.19313527246331727,
+    "wl_runs": 5.225433333333333,
+    "n_symbols": 25
+   },
+   {
+    "name": "bgg",
+    "group": "living",
+    "coverage": 0.5746333333333333,
+    "shuffled": 0.29092419522326063,
+    "wl_runs": 3.6539,
+    "n_symbols": 28
+   },
+   {
+    "name": "Apache, Western",
+    "group": "living",
+    "coverage": 0.455561394289718,
+    "shuffled": 0.3604822575550174,
+    "wl_runs": 4.183366666666666,
+    "n_symbols": 37
+   },
+   {
+    "name": "Telugu",
+    "group": "living",
+    "coverage": 0.26159254285488587,
+    "shuffled": 0.22413626246007937,
+    "wl_runs": 6.065333333333333,
+    "n_symbols": 58
+   },
+   {
+    "name": "Bargam",
+    "group": "living",
+    "coverage": 0.35506666666666664,
+    "shuffled": 0.25817106236135073,
+    "wl_runs": 4.318133333333333,
+    "n_symbols": 24
+   },
+   {
+    "name": "Kutu",
+    "group": "living",
+    "coverage": 0.21851198871650213,
+    "shuffled": 0.17613180724648247,
+    "wl_runs": 5.721666666666667,
+    "n_symbols": 23
+   },
+   {
+    "name": "Tsikimba",
+    "group": "living",
+    "coverage": 0.5342333333333333,
+    "shuffled": 0.47430195206325676,
+    "wl_runs": 3.3276,
+    "n_symbols": 27
+   },
+   {
+    "name": "Konkomba",
+    "group": "living",
+    "coverage": 0.5983333333333334,
+    "shuffled": 0.37418063351257996,
+    "wl_runs": 3.1593,
+    "n_symbols": 25
+   },
+   {
+    "name": "Achi",
+    "group": "living",
+    "coverage": 0.4358666666666667,
+    "shuffled": 0.30796423372842585,
+    "wl_runs": 4.5259,
+    "n_symbols": 33
+   },
+   {
+    "name": "Seimat",
+    "group": "living",
+    "coverage": 0.2875666666666667,
+    "shuffled": 0.22400075326020433,
+    "wl_runs": 4.366033333333333,
+    "n_symbols": 23
+   },
+   {
+    "name": "Patep",
+    "group": "living",
+    "coverage": 0.6132666666666666,
+    "shuffled": 0.32422847657134235,
+    "wl_runs": 3.2247,
+    "n_symbols": 26
+   },
+   {
+    "name": "Zapotec, Mitla",
+    "group": "living",
+    "coverage": 0.3550220201733201,
+    "shuffled": 0.2676669893514037,
+    "wl_runs": 4.9093333333333335,
+    "n_symbols": 36
+   },
+   {
+    "name": "Kâte",
+    "group": "living",
+    "coverage": 0.26709842715820936,
+    "shuffled": 0.24516344229486325,
+    "wl_runs": 5.222033333333333,
+    "n_symbols": 34
+   },
+   {
+    "name": "Chumburung",
+    "group": "living",
+    "coverage": 0.6751,
+    "shuffled": 0.4424755455229496,
+    "wl_runs": 2.9135333333333335,
+    "n_symbols": 25
+   },
+   {
+    "name": "Mansaka",
+    "group": "living",
+    "coverage": 0.20386666666666667,
+    "shuffled": 0.171336155639062,
+    "wl_runs": 4.826133333333333,
+    "n_symbols": 20
+   },
+   {
+    "name": "nlx",
+    "group": "living",
+    "coverage": 0.41553457410677896,
+    "shuffled": 0.2023822184409231,
+    "wl_runs": 4.143766666666667,
+    "n_symbols": 45
+   },
+   {
+    "name": "Xavánte",
+    "group": "living",
+    "coverage": 0.6175333333333334,
+    "shuffled": 0.39530340177750534,
+    "wl_runs": 3.2224666666666666,
+    "n_symbols": 25
+   },
+   {
+    "name": "Pitjantjatjara",
+    "group": "living",
+    "coverage": 0.08249544503677711,
+    "shuffled": 0.10644652783539368,
+    "wl_runs": 6.935133333333333,
+    "n_symbols": 26
+   },
+   {
+    "name": "Martu Wangka",
+    "group": "living",
+    "coverage": 0.06846510947837847,
+    "shuffled": 0.07732550720939135,
+    "wl_runs": 8.0974,
+    "n_symbols": 14
+   },
+   {
+    "name": "Motu, Hiri",
+    "group": "living",
+    "coverage": 0.2846,
+    "shuffled": 0.2004713646005185,
+    "wl_runs": 4.561,
+    "n_symbols": 20
+   },
+   {
+    "name": "Dawawa",
+    "group": "living",
+    "coverage": 0.3439,
+    "shuffled": 0.3042494200192384,
+    "wl_runs": 5.128033333333334,
+    "n_symbols": 26
+   },
+   {
+    "name": "Noone",
+    "group": "living",
+    "coverage": 0.6173,
+    "shuffled": 0.4104483523447402,
+    "wl_runs": 2.9764666666666666,
+    "n_symbols": 35
+   },
+   {
+    "name": "Italian",
+    "group": "living",
+    "coverage": 0.40255342205967015,
+    "shuffled": 0.3833274496948913,
+    "wl_runs": 4.071833333333333,
+    "n_symbols": 27
+   },
+   {
+    "name": "Yaminahua",
+    "group": "living",
+    "coverage": 0.27866457635573294,
+    "shuffled": 0.23508005822416303,
+    "wl_runs": 5.48,
+    "n_symbols": 35
+   },
+   {
+    "name": "Ashéninka, South Ucayali",
+    "group": "living",
+    "coverage": 0.11696493058342027,
+    "shuffled": 0.07826738234926975,
+    "wl_runs": 7.9966,
+    "n_symbols": 32
+   },
+   {
+    "name": "Zapotec, Quioquitani-Quierí",
+    "group": "living",
+    "coverage": 0.5430333333333334,
+    "shuffled": 0.25674038849759995,
+    "wl_runs": 3.6109666666666667,
+    "n_symbols": 33
+   },
+   {
+    "name": "Bola",
+    "group": "living",
+    "coverage": 0.4967,
+    "shuffled": 0.46949735671729464,
+    "wl_runs": 3.449666666666667,
+    "n_symbols": 18
+   },
+   {
+    "name": "Barai",
+    "group": "living",
+    "coverage": 0.3746328437917223,
+    "shuffled": 0.2502930832356389,
+    "wl_runs": 4.4536,
+    "n_symbols": 18
+   },
+   {
+    "name": "Takia",
+    "group": "living",
+    "coverage": 0.45053333333333334,
+    "shuffled": 0.2941254125412541,
+    "wl_runs": 3.792466666666667,
+    "n_symbols": 23
+   },
+   {
+    "name": "Mangseng",
+    "group": "living",
+    "coverage": 0.4876666666666667,
+    "shuffled": 0.39027755234539846,
+    "wl_runs": 3.5832333333333333,
+    "n_symbols": 21
+   },
+   {
+    "name": "Sharanahua",
+    "group": "living",
+    "coverage": 0.18214637348211354,
+    "shuffled": 0.13101567825494206,
+    "wl_runs": 6.278966666666666,
+    "n_symbols": 29
+   },
+   {
+    "name": "Zoque, Francisco León",
+    "group": "living",
+    "coverage": 0.4417592366890692,
+    "shuffled": 0.3898434322895486,
+    "wl_runs": 4.186533333333333,
+    "n_symbols": 34
+   },
+   {
+    "name": "Binumarien",
+    "group": "living",
+    "coverage": 0.13408792534506617,
+    "shuffled": 0.09838998211091235,
+    "wl_runs": 5.995266666666667,
+    "n_symbols": 23
+   },
+   {
+    "name": "Dobu",
+    "group": "living",
+    "coverage": 0.2317774827222279,
+    "shuffled": 0.16851311953352768,
+    "wl_runs": 5.933,
+    "n_symbols": 19
+   },
+   {
+    "name": "K’iche’",
+    "group": "living",
+    "coverage": 0.6089,
+    "shuffled": 0.42222396671507634,
+    "wl_runs": 3.1649,
+    "n_symbols": 32
+   },
+   {
+    "name": "Totonac, Upper Necaxa",
+    "group": "living",
+    "coverage": 0.4859361809893635,
+    "shuffled": 0.43536959019532745,
+    "wl_runs": 4.326466666666667,
+    "n_symbols": 35
+   }
+  ],
+  "voynich": {
+   "coverage": 0.6112573099415205,
+   "shuffled": 0.18302587307112195,
+   "slots": {
+    "p": 0,
+    "f": 0,
+    "s": 0,
+    "q": 1,
+    "sh": 1,
+    "ch": 1,
+    "x": 1,
+    "cfh": 2,
+    "cph": 2,
+    "cth": 2,
+    "o": 3,
+    "c": 4,
+    "t": 5,
+    "k": 5,
+    "ckh": 5,
+    "e": 6,
+    "d": 7,
+    "h": 7,
+    "a": 8,
+    "l": 9,
+    "i": 9,
+    "r": 10,
+    "m": 10,
+    "n": 10,
+    "z": 11,
+    "y": 11,
+    "g": 11
+   },
+   "wl_runs": 4.2260333333333335
+  },
+  "subsets": {
+   "section:T": {
+    "n": 2236,
+    "coverage_fixed": 0.5728980322003577,
+    "coverage_own": 0.5156529516994633
+   },
+   "section:H": {
+    "n": 11341,
+    "coverage_fixed": 0.5456157460767799,
+    "coverage_own": 0.5440198599166592
+   },
+   "section:S": {
+    "n": 11405,
+    "coverage_fixed": 0.5631740464708461,
+    "coverage_own": 0.5703638754932048
+   },
+   "section:B": {
+    "n": 6227,
+    "coverage_fixed": 0.6489481291151438,
+    "coverage_own": 0.6960012847277983
+   },
+   "section:P": {
+    "n": 2281,
+    "coverage_fixed": 0.45418676019289783,
+    "coverage_own": 0.4980271810609382
+   },
+   "hand:1": {
+    "n": 10348,
+    "coverage_fixed": 0.5176845767298028,
+    "coverage_own": 0.5389447236180904
+   },
+   "hand:2": {
+    "n": 10704,
+    "coverage_fixed": 0.6189275037369207,
+    "coverage_own": 0.577914798206278
+   },
+   "hand:5": {
+    "n": 874,
+    "coverage_fixed": 0.465675057208238,
+    "coverage_own": 0.41189931350114417
+   },
+   "hand:3": {
+    "n": 11551,
+    "coverage_fixed": 0.5693879317807982,
+    "coverage_own": 0.5764868842524457
+   }
+  },
+  "share_living_at_or_above": 0.09166666666666666,
+  "max_living": {
+   "name": "Chinantec, Lalana",
+   "group": "living",
+   "coverage": 0.8944,
+   "shuffled": 0.4427333333333333,
+   "wl_runs": 2.3877333333333333,
+   "n_symbols": 37
+  },
+  "comparable": {
+   "n": 91,
+   "max": 0.5273054399209766,
+   "n_at_or_above": 0,
+   "gain_median": 0.1033618812487962,
+   "gain_n_above": 2
+  }
+ }
+}

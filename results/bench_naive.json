@@ -1,0 +1,29 @@
+{
+ "name": "Naive word-frequency match (Latin)",
+ "author": "example",
+ "half_A": {
+  "known_words": 0.873,
+  "known_pairs": 0.23,
+  "best_100_window": 0.929,
+  "sample": "hac filiae ? percusserunt ? tetigerit ? sed ? israhel duae se ut david ? ? et et ? quam"
+ },
+ "half_B": {
+  "known_words": 0.878,
+  "known_pairs": 0.244,
+  "best_100_window": 0.929,
+  "sample": "? ostende oculi ? cum quia david et ? regis eos die in si ? qui eos nomen sedit sanctum"
+ },
+ "meaningless_imitation": {
+  "known_words": 0.793,
+  "known_pairs": 0.224,
+  "best_100_window": 0.86,
+  "sample": "facere ? ? per respondit ? venissent autem ? fuerat ergo et de ? tunc diem autem ? eo quoniam"
+ },
+ "half_B_shuffled": {
+  "known_words": 0.878,
+  "known_pairs": 0.234,
+  "best_100_window": 0.768,
+  "sample": "te ? tuum ventum illis eum omnibus pax viam ut sicut misit cunctis abierunt igni ? neque discipulus vivet audierunt"
+ },
+ "verdict": "no connected text beyond what meaningless text gives"
+}
