@@ -1,0 +1,39 @@
+# مخطوطة فوينيتش: أطلس مصوّر وتحليل شامل — حزمة إعادة الإنتاج
+# The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis — reproducibility package
+
+المؤلف / Author: الحسين بن علي المكي (Al-Hussain bin Ali Al-Makki), 2026
+
+## المحتوى / Contents
+- `code/` — كل برامج Python التي أخرجت أرقام الكتاب وأشكاله، وبرنامج بناء الكتاب نفسه.
+- `results/` — نتائج كل اختبار بصيغة JSON، والفهرس الكامل لكلمات المخطوطة `concordance_full.csv`.
+- `data_sources/SOURCES.md` — روابط البيانات المفتوحة المستعملة (لا نعيد توزيع النصوص ولا الصور).
+
+## التشغيل / How to run (Python 3.11+, matplotlib, Pillow)
+1. ضع ملف النسخ `Interlinear_ivtff_1.5.txt` في مجلد `data/` (من github.com/mzattera/v4j).
+2. ضع نصوص المقارنة في `data/` و`ext/` كما في SOURCES.md.
+3. شغّل بالترتيب (أرقام الأشكال كما في الكتاب):
+```
+python3 code/voynich_analysis.py data out      # Figure 9   (text fingerprint)
+python3 code/arabic_solver.py data out         # Figure 10  (Arabic substitution test)
+python3 code/all_languages.py data bibles out  # Figure 11  (100 languages)
+python3 code/hmm_run.py data bibles out        # Figure 12  (merged-glyph decoder)
+python3 code/best_fake.py data bibles out      # Figure 13  (best meaningless imitation)
+python3 code/null_hunt.py data out; python3 code/anagram_test.py data bibles out   # Figure 14
+python3 code/atlas.py data out                 # Figure 6   (glyph atlas)
+python3 code/deep_stats.py data out            # Figure 2   (section similarity) + per-page glyph statistics
+python3 -I code/tests4.py data out ext bibles C   # meaningless texts for Figure 15 (writes out/fake_texts.json)
+python3 -I code/tests3.py data out ext         # Figures 3, 4, 5, 15: same language/scribe, plant family,
+                                               # line-as-unit, list vs prose, intervals, concordance
+python3 -I code/tests4.py data out ext bibles A B C  # Latin manuscripts with original lines (Fig. 4),
+                                               # anagram robustness (Fig. 14), fake texts (Fig. 15)
+python3 code/assemble.py                       # assemble code/build_book.py
+python3 -I code/fit.py pass2                   # build the book HTML and fit every fixed page
+```
+4. اطبع `out/voynich_book.html` إلى PDF بمتصفح Chrome (headless) مع تفعيل الوصول للملفات المحلية، ثم شغّل `code/toc_scan.py` لتثبيت أرقام صفحات الفهرس وأعد البناء حتى تثبت.
+5. الملف `results/free_mm.json` قياس للمساحة الحرة في كل صفحة من الأطلس، يستعمله البناء لتكبير الصور وإضافة التفاصيل المكبّرة؛ انسخه إلى `out/`.
+
+## ملاحظات / Notes
+- كل أداة فك شفرة تُختبر أولاً على نص حقيقي نشفّره بأنفسنا، وكل نتيجة تُقارن بنص مزيف بلا معنى.
+- البذور العشوائية ثابتة في البرامج، فتعطي النتائج نفسها عند إعادة التشغيل.
+- لا يدّعي الكتاب ولا الحزمة ترجمة للمخطوطة.
+- الرخصة: MIT للبرامج (ملف LICENSE). البيانات والصور الأصلية لها رخص أصحابها، انظر data_sources/SOURCES.md.

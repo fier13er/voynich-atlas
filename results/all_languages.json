@@ -1,0 +1,4814 @@
+{
+ "meaning": {
+  "Voynich": {
+   "clustering": 0.40829905114790704,
+   "order_info": 0.142769520711295
+  },
+  "Voynich-like gibberish": {
+   "clustering": -0.009158756287348378,
+   "order_info": -0.004751046147260629
+  }
+ },
+ "languages": [
+  {
+   "language": "Achuar-NT",
+   "alphabet": 20,
+   "train_tokens": 137723,
+   "validation_rate": 0.929294708109536,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.22598232750517014,
+   "voynich_bpc": 2.7456681689759774,
+   "voynich_sample": "niaia inin in inina ain aini anta i nin ainai aini nin",
+   "voynich_top": [
+    [
+     "ain",
+     1091
+    ],
+    [
+     "aina",
+     563
+    ],
+    [
+     "in",
+     538
+    ],
+    [
+     "inin",
+     440
+    ],
+    [
+     "ai",
+     439
+    ],
+    [
+     "atai",
+     356
+    ],
+    [
+     "ainin",
+     354
+    ],
+    [
+     "inina",
+     283
+    ]
+   ],
+   "gibberish_rate": 0.1457936810049486,
+   "gibberish_bpc": 2.8486715029403364,
+   "clustering": 0.20644485319636086,
+   "order_info": 0.7499944844774642
+  },
+  {
+   "language": "Afrikaans",
+   "alphabet": 22,
+   "train_tokens": 637165,
+   "validation_rate": 0.9886951928156366,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.08432036097010716,
+   "voynich_bpc": 3.7497378868145863,
+   "voynich_sample": "yahsd skan at alaim wen wets btod s ket wenrs dets uat",
+   "voynich_top": [
+    [
+     "raim",
+     335
+    ],
+    [
+     "en",
+     210
+    ],
+    [
+     "hen",
+     167
+    ],
+    [
+     "hors",
+     165
+    ],
+    [
+     "wors",
+     161
+    ],
+    [
+     "et",
+     152
+    ],
+    [
+     "aim",
+     139
+    ],
+    [
+     "hos",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.13199467072706508,
+   "gibberish_bpc": 3.737369039414936,
+   "clustering": 0.28496879487341026,
+   "order_info": 1.0306240951666674
+  },
+  {
+   "language": "Aguaruna-NT",
+   "alphabet": 21,
+   "train_tokens": 117833,
+   "validation_rate": 0.8949266031419006,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.1942094378642602,
+   "voynich_bpc": 2.7832945655593018,
+   "voynich_sample": "nuaan anun un ununa ain aina nnin a nin ainna nina nun",
+   "voynich_top": [
+    [
+     "aina",
+     716
+    ],
+    [
+     "nuna",
+     601
+    ],
+    [
+     "ain",
+     571
+    ],
+    [
+     "nun",
+     416
+    ],
+    [
+     "in",
+     390
+    ],
+    [
+     "nin",
+     344
+    ],
+    [
+     "ainuna",
+     317
+    ],
+    [
+     "ainun",
+     258
+    ]
+   ],
+   "gibberish_rate": 0.1609250095165588,
+   "gibberish_bpc": 2.86134652031056,
+   "clustering": 0.19180247028425335,
+   "order_info": 0.4953083015846168
+  },
+  {
+   "language": "Akawaio-NT",
+   "alphabet": 16,
+   "train_tokens": 151652,
+   "validation_rate": 0.9721887550200803,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.2918781725888325,
+   "voynich_bpc": 2.9516186468378356,
+   "voynich_sample": "napan apan an apane pan pana pnan a pan panpa nana pan",
+   "voynich_top": [
+    [
+     "pan",
+     1086
+    ],
+    [
+     "papa",
+     663
+    ],
+    [
+     "an",
+     543
+    ],
+    [
+     "pane",
+     527
+    ],
+    [
+     "pa",
+     464
+    ],
+    [
+     "apan",
+     413
+    ],
+    [
+     "paa",
+     319
+    ],
+    [
+     "ppa",
+     303
+    ]
+   ],
+   "gibberish_rate": 0.19680243623905597,
+   "gibberish_bpc": 2.976980366404506,
+   "clustering": 0.14368553733104378,
+   "order_info": 1.1733665588798472
+  },
+  {
+   "language": "Albanian",
+   "alphabet": 24,
+   "train_tokens": 598949,
+   "validation_rate": 0.9652845927379784,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.10067681895093063,
+   "voynich_bpc": 3.673795678935134,
+   "voynich_sample": "codek esor oj oloni mar maje vjhk e saj marte kaje qoj",
+   "voynich_top": [
+    [
+     "toni",
+     335
+    ],
+    [
+     "ar",
+     210
+    ],
+    [
+     "dar",
+     167
+    ],
+    [
+     "dhte",
+     165
+    ],
+    [
+     "mhte",
+     161
+    ],
+    [
+     "aj",
+     152
+    ],
+    [
+     "oni",
+     139
+    ],
+    [
+     "dhe",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.18024362390559573,
+   "gibberish_bpc": 3.717111379084969,
+   "clustering": 0.2631362327157915,
+   "order_info": 0.9195667596284838
+  },
+  {
+   "language": "Amharic",
+   "alphabet": 120,
+   "train_tokens": 292153,
+   "validation_rate": 0.4316081330868762,
+   "validation_letters": 0.834011136832885,
+   "voynich_rate": 0.06871592404587329,
+   "voynich_bpc": 4.489977560648773,
+   "voynich_sample": "ሁሰአትይ ትመሰም ሰው ሰወሰማር እለም እለውት ስውንይ ት መለው እለምበት ይለውት ባሰው",
+   "voynich_top": [
+    [
+     "በሰማር",
+     335
+    ],
+    [
+     "ለም",
+     210
+    ],
+    [
+     "አለም",
+     167
+    ],
+    [
+     "አንበት",
+     165
+    ],
+    [
+     "እንበት",
+     161
+    ],
+    [
+     "ለው",
+     152
+    ],
+    [
+     "ሰማር",
+     139
+    ],
+    [
+     "አንት",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.13437381043014845,
+   "gibberish_bpc": 4.484508206715136,
+   "clustering": 0.4994631305080612,
+   "order_info": 0.37575541443535854
+  },
+  {
+   "language": "Amuzgo-NT",
+   "alphabet": 22,
+   "train_tokens": 158151,
+   "validation_rate": 0.9516444994329313,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.043053205489753714,
+   "voynich_bpc": 3.97304444954292,
+   "voynich_sample": "hejˈl ˈsei ea eyequ cti ctaˈ waol ˈ sta ctimˈ ltaˈ dea",
+   "voynich_top": [
+    [
+     "mequ",
+     335
+    ],
+    [
+     "ti",
+     210
+    ],
+    [
+     "jti",
+     167
+    ],
+    [
+     "jomˈ",
+     165
+    ],
+    [
+     "comˈ",
+     161
+    ],
+    [
+     "ta",
+     152
+    ],
+    [
+     "equ",
+     139
+    ],
+    [
+     "joˈ",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.03559192995812714,
+   "gibberish_bpc": 4.03269000888562,
+   "clustering": 0.15318629817773177,
+   "order_info": 0.841425345109845
+  },
+  {
+   "language": "Arabic",
+   "alphabet": 31,
+   "train_tokens": 348099,
+   "validation_rate": 0.9124296480015263,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.17174280879864637,
+   "voynich_bpc": 3.604193634729117,
+   "voynich_sample": "دوامب مكوت ون وقوسى عيت عينم حنلب م كين عيتهم بينم ثون",
+   "voynich_top": [
+    [
+     "هوسى",
+     335
+    ],
+    [
+     "يت",
+     210
+    ],
+    [
+     "ايت",
+     167
+    ],
+    [
+     "الهم",
+     165
+    ],
+    [
+     "علهم",
+     161
+    ],
+    [
+     "ين",
+     152
+    ],
+    [
+     "وسى",
+     139
+    ],
+    [
+     "الم",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.1771031594975257,
+   "gibberish_bpc": 3.6144520167053757,
+   "clustering": 0.5253620412832526,
+   "order_info": 0.395933582709338
+  },
+  {
+   "language": "Armenian-PART",
+   "alphabet": 37,
+   "train_tokens": 91346,
+   "validation_rate": 0.9106364892147487,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.038917089678511,
+   "voynich_bpc": 3.6875647810733803,
+   "voynich_sample": "ցոնիք իտոյ ու ոսոբը եայ եաւի մւրք ի տաւ եայկի քաւի դու",
+   "voynich_top": [
+    [
+     "կոբը",
+     335
+    ],
+    [
+     "այ",
+     210
+    ],
+    [
+     "նայ",
+     167
+    ],
+    [
+     "նրկի",
+     165
+    ],
+    [
+     "երկի",
+     161
+    ],
+    [
+     "աւ",
+     152
+    ],
+    [
+     "ոբը",
+     139
+    ],
+    [
+     "նրի",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.06223829463266083,
+   "gibberish_bpc": 3.720717170756744,
+   "clustering": 0.36192637742818273,
+   "order_info": 0.5007509927852998
+  },
+  {
+   "language": "Ashaninka-NT",
+   "alphabet": 17,
+   "train_tokens": 97395,
+   "validation_rate": 0.8358930844293594,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.04747132919721752,
+   "voynich_bpc": 2.9583583738444164,
+   "voynich_sample": "atiii iati ti tatsi iti itii aini i ati itiai itii ati",
+   "voynich_top": [
+    [
+     "iti",
+     764
+    ],
+    [
+     "ati",
+     604
+    ],
+    [
+     "atsi",
+     542
+    ],
+    [
+     "ti",
+     539
+    ],
+    [
+     "inai",
+     441
+    ],
+    [
+     "itati",
+     339
+    ],
+    [
+     "tati",
+     324
+    ],
+    [
+     "itatsi",
+     287
+    ]
+   ],
+   "gibberish_rate": 0.0806052531404644,
+   "gibberish_bpc": 2.956843205791487,
+   "clustering": 0.24218972151890994,
+   "order_info": 0.49037171000997604
+  },
+  {
+   "language": "Aukan-NT",
+   "alphabet": 19,
+   "train_tokens": 243931,
+   "validation_rate": 0.9967756119009233,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.1743748824967099,
+   "voynich_bpc": 2.6717144954344008,
+   "voynich_sample": "saaan asan an asani san sana mnan a san sanma nana san",
+   "voynich_top": [
+    [
+     "an",
+     562
+    ],
+    [
+     "man",
+     493
+    ],
+    [
+     "mani",
+     425
+    ],
+    [
+     "asan",
+     404
+    ],
+    [
+     "aan",
+     368
+    ],
+    [
+     "san",
+     329
+    ],
+    [
+     "masan",
+     284
+    ],
+    [
+     "sama",
+     271
+    ]
+   ],
+   "gibberish_rate": 0.2849257708412638,
+   "gibberish_bpc": 2.7006284130492992,
+   "clustering": 0.1399607579194493,
+   "order_info": 1.1741946240232508
+  },
+  {
+   "language": "Barasana-NT",
+   "alphabet": 20,
+   "train_tokens": 180271,
+   "validation_rate": 0.9462669132677893,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.1504042113179169,
+   "voynich_bpc": 3.0478588274077434,
+   "voynich_sample": "ariai aara ra rarua ina inaa iari a ana inaia inaa ira",
+   "voynich_top": [
+    [
+     "ina",
+     705
+    ],
+    [
+     "ira",
+     622
+    ],
+    [
+     "irua",
+     565
+    ],
+    [
+     "iria",
+     389
+    ],
+    [
+     "na",
+     367
+    ],
+    [
+     "ia",
+     351
+    ],
+    [
+     "inara",
+     265
+    ],
+    [
+     "inarua",
+     238
+    ]
+   ],
+   "gibberish_rate": 0.18795203654358583,
+   "gibberish_bpc": 3.108721727003694,
+   "clustering": 0.22052543210420064,
+   "order_info": 1.0748126562553337
+  },
+  {
+   "language": "Basque-NT",
+   "alphabet": 23,
+   "train_tokens": 105600,
+   "validation_rate": 0.9262861530586127,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.057153600300808426,
+   "voynich_bpc": 3.630617543228878,
+   "voynich_sample": "fehio iden ec elest gan gaci mcuo i dac ganri oaci kec",
+   "voynich_top": [
+    [
+     "rest",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "han",
+     167
+    ],
+    [
+     "huri",
+     165
+    ],
+    [
+     "guri",
+     161
+    ],
+    [
+     "ac",
+     152
+    ],
+    [
+     "est",
+     139
+    ],
+    [
+     "hui",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.07099352874000761,
+   "gibberish_bpc": 3.6033481296976744,
+   "clustering": 0.1822744479375117,
+   "order_info": 0.5426184709722848
+  },
+  {
+   "language": "Bulgarian",
+   "alphabet": 27,
+   "train_tokens": 513642,
+   "validation_rate": 0.9592795614722005,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.08573040045121263,
+   "voynich_bpc": 3.683218726455273,
+   "voynich_sample": "хериз ивет ед есемя кот коди бдаз и вод котни зоди чед",
+   "voynich_top": [
+    [
+     "немя",
+     335
+    ],
+    [
+     "от",
+     210
+    ],
+    [
+     "рот",
+     167
+    ],
+    [
+     "рани",
+     165
+    ],
+    [
+     "кани",
+     161
+    ],
+    [
+     "од",
+     152
+    ],
+    [
+     "емя",
+     139
+    ],
+    [
+     "раи",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.0896459840121812,
+   "gibberish_bpc": 3.7761526286079885,
+   "clustering": 0.2807060057116444,
+   "order_info": 0.7513273122081519
+  },
+  {
+   "language": "Burmese",
+   "alphabet": 32,
+   "train_tokens": 236874,
+   "validation_rate": 0.6708872720400643,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.36059409663470576,
+   "voynich_bpc": 3.6044211926659564,
+   "voynich_sample": "ဒပအကစ ကနပသ ပည ပဘပလင ယမသ ယမညက ဝညရစ က နမည ယမသတက စမညက ဖပည",
+   "voynich_top": [
+    [
+     "တပလင",
+     335
+    ],
+    [
+     "မသ",
+     210
+    ],
+    [
+     "အမသ",
+     167
+    ],
+    [
+     "အရတက",
+     165
+    ],
+    [
+     "ယရတက",
+     161
+    ],
+    [
+     "မည",
+     152
+    ],
+    [
+     "ပလင",
+     139
+    ],
+    [
+     "အရက",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.3274647887323944,
+   "gibberish_bpc": 3.660644143686223,
+   "clustering": 0.6746447842845346,
+   "order_info": 0.11777570937531034
+  },
+  {
+   "language": "Cabecar-NT",
+   "alphabet": 21,
+   "train_tokens": 158286,
+   "validation_rate": 0.9700138591407332,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.36820830983267533,
+   "voynich_bpc": 2.7744221965976896,
+   "voynich_sample": "takak akai ai atata kai kaia kiik a kai kaika kaia tai",
+   "voynich_top": [
+    [
+     "kai",
+     1058
+    ],
+    [
+     "ai",
+     529
+    ],
+    [
+     "kata",
+     508
+    ],
+    [
+     "ka",
+     440
+    ],
+    [
+     "kika",
+     416
+    ],
+    [
+     "kia",
+     286
+    ],
+    [
+     "akai",
+     229
+    ],
+    [
+     "kiai",
+     223
+    ]
+   ],
+   "gibberish_rate": 0.35325466311381803,
+   "gibberish_bpc": 2.817282310953643,
+   "clustering": 0.13841179636101694,
+   "order_info": 0.9579205664976128
+  },
+  {
+   "language": "Cakchiquel-NT",
+   "alphabet": 25,
+   "train_tokens": 250000,
+   "validation_rate": 0.984810727423757,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.040515134423763866,
+   "voynich_bpc": 3.7742039912543883,
+   "voynich_sample": "maret esan aj awaˈo xin xije kjut e sij xinye tije baj",
+   "voynich_top": [
+    [
+     "yaˈo",
+     335
+    ],
+    [
+     "in",
+     210
+    ],
+    [
+     "rin",
+     167
+    ],
+    [
+     "ruye",
+     165
+    ],
+    [
+     "xuye",
+     161
+    ],
+    [
+     "ij",
+     152
+    ],
+    [
+     "aˈo",
+     139
+    ],
+    [
+     "rue",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.038542063189950515,
+   "gibberish_bpc": 3.865259956475936,
+   "clustering": 0.1598136186704211,
+   "order_info": 1.131363197401656
+  },
+  {
+   "language": "Camsa-NT",
+   "alphabet": 21,
+   "train_tokens": 154233,
+   "validation_rate": 0.9321785354229677,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.1459860876104531,
+   "voynich_bpc": 3.073219014676673,
+   "voynich_sample": "nacac anas as amama cas casa csac a nas casna casa nas",
+   "voynich_top": [
+    [
+     "cas",
+     736
+    ],
+    [
+     "cana",
+     632
+    ],
+    [
+     "as",
+     530
+    ],
+    [
+     "nas",
+     434
+    ],
+    [
+     "nama",
+     372
+    ],
+    [
+     "ca",
+     323
+    ],
+    [
+     "caa",
+     298
+    ],
+    [
+     "canas",
+     296
+    ]
+   ],
+   "gibberish_rate": 0.15331176246669204,
+   "gibberish_bpc": 3.096638948377082,
+   "clustering": 0.1495286587507423,
+   "order_info": 0.8200901399314753
+  },
+  {
+   "language": "Cebuano",
+   "alphabet": 22,
+   "train_tokens": 685635,
+   "validation_rate": 0.9759381898454746,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.06091370558375635,
+   "voynich_bpc": 3.7887433077660653,
+   "voynich_sample": "vasod olag an atake hug huno cnid o lun hugmo duno ran",
+   "voynich_top": [
+    [
+     "make",
+     335
+    ],
+    [
+     "ug",
+     210
+    ],
+    [
+     "sug",
+     167
+    ],
+    [
+     "simo",
+     165
+    ],
+    [
+     "himo",
+     161
+    ],
+    [
+     "un",
+     152
+    ],
+    [
+     "ake",
+     139
+    ],
+    [
+     "sio",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.06623524933384088,
+   "gibberish_bpc": 3.8895291154411518,
+   "clustering": 0.25663623039180106,
+   "order_info": 1.2708261959396405
+  },
+  {
+   "language": "Chamorro-PART",
+   "alphabet": 21,
+   "train_tokens": 105504,
+   "validation_rate": 0.9241469504220663,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.3223350253807107,
+   "voynich_bpc": 2.606356622865265,
+   "voynich_sample": "naman anan an anana man mana nnan a nan manna nana nan",
+   "voynich_top": [
+    [
+     "mana",
+     768
+    ],
+    [
+     "nana",
+     716
+    ],
+    [
+     "nan",
+     673
+    ],
+    [
+     "man",
+     615
+    ],
+    [
+     "an",
+     523
+    ],
+    [
+     "anana",
+     493
+    ],
+    [
+     "manana",
+     488
+    ],
+    [
+     "anan",
+     417
+    ]
+   ],
+   "gibberish_rate": 0.3071945184621241,
+   "gibberish_bpc": 2.640157242851549,
+   "clustering": 0.10708438507938572,
+   "order_info": 0.807376984888591
+  },
+  {
+   "language": "Cherokee-NT",
+   "alphabet": 79,
+   "train_tokens": 92985,
+   "validation_rate": 0.7692062140881039,
+   "validation_letters": 0.9901682625999921,
+   "voynich_rate": 0.05179545027260763,
+   "voynich_bpc": 4.369057151069095,
+   "voynich_sample": "ꮕꮑꮎꮧꭹ ꮧꮅꮑꮫ ꮑꮓ ꮑꮵꮑꮄꭲ ꭰꭶꮫ ꭰꭶꮓꮧ ꭸꮓꮝꭹ ꮧ ꮅꭶꮓ ꭰꭶꮫꮩꮧ ꭹꭶꮓꮧ ꮣꮑꮓ",
+   "voynich_top": [
+    [
+     "ꮩꮑꮄꭲ",
+     335
+    ],
+    [
+     "ꭶꮫ",
+     210
+    ],
+    [
+     "ꮎꭶꮫ",
+     167
+    ],
+    [
+     "ꮎꮝꮩꮧ",
+     165
+    ],
+    [
+     "ꭰꮝꮩꮧ",
+     161
+    ],
+    [
+     "ꭶꮓ",
+     152
+    ],
+    [
+     "ꮑꮄꭲ",
+     139
+    ],
+    [
+     "ꮎꮝꮧ",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.07632280167491436,
+   "gibberish_bpc": 4.3617078301590215,
+   "clustering": 0.21385514405432782,
+   "order_info": 0.4504591241564475
+  },
+  {
+   "language": "Chinantec-NT",
+   "alphabet": 28,
+   "train_tokens": 241789,
+   "validation_rate": 0.9692928387313684,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.13968791126151534,
+   "voynich_bpc": 3.977626349801116,
+   "voynich_sample": "bɨjem esɨˋ ɨˊ ɨnɨˈˉ faˋ faˊe tˊim e saˊ faˋle maˊe dɨˊ",
+   "voynich_top": [
+    [
+     "lɨˈˉ",
+     335
+    ],
+    [
+     "aˋ",
+     210
+    ],
+    [
+     "jaˋ",
+     167
+    ],
+    [
+     "jile",
+     165
+    ],
+    [
+     "file",
+     161
+    ],
+    [
+     "aˊ",
+     152
+    ],
+    [
+     "ɨˈˉ",
+     139
+    ],
+    [
+     "jie",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.06994670727065093,
+   "gibberish_bpc": 3.9185837281140596,
+   "clustering": 0.15640696203874482,
+   "order_info": 1.2447963068877894
+  },
+  {
+   "language": "Coptic-NT",
+   "alphabet": 28,
+   "train_tokens": 97816,
+   "validation_rate": 0.8605604269919939,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.13160368490317728,
+   "voynich_bpc": 3.564873999672148,
+   "voynich_sample": "ⲫⲟⲛⲓⲕ ⲓⲣⲟϥ ⲟⲥ ⲟⲧⲟⲩϯ ⲡⲉϥ ⲡⲉⲥⲓ ϫⲥⲁⲕ ⲓ ⲣⲉⲥ ⲡⲉϥⲙⲓ ⲕⲉⲥⲓ ϣⲟⲥ",
+   "voynich_top": [
+    [
+     "ⲙⲟⲩϯ",
+     335
+    ],
+    [
+     "ⲉϥ",
+     210
+    ],
+    [
+     "ⲛⲉϥ",
+     167
+    ],
+    [
+     "ⲛⲁⲙⲓ",
+     165
+    ],
+    [
+     "ⲡⲁⲙⲓ",
+     161
+    ],
+    [
+     "ⲉⲥ",
+     152
+    ],
+    [
+     "ⲟⲩϯ",
+     139
+    ],
+    [
+     "ⲛⲁⲓ",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.12771221926151505,
+   "gibberish_bpc": 3.6093924204013,
+   "clustering": 0.13820044603030956,
+   "order_info": 0.6530605673324762
+  },
+  {
+   "language": "Creole",
+   "alphabet": 24,
+   "train_tokens": 734634,
+   "validation_rate": 0.991858361333678,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.18960330889264898,
+   "voynich_bpc": 3.6701000378800717,
+   "voynich_sample": "golem ekon op ovout san sape fpim e kap sanye mape wop",
+   "voynich_top": [
+    [
+     "yout",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "lan",
+     167
+    ],
+    [
+     "liye",
+     165
+    ],
+    [
+     "siye",
+     161
+    ],
+    [
+     "ap",
+     152
+    ],
+    [
+     "out",
+     139
+    ],
+    [
+     "lie",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.16682527598020555,
+   "gibberish_bpc": 3.8002374216257606,
+   "clustering": 0.2837045603011815,
+   "order_info": 1.0821326790888035
+  },
+  {
+   "language": "Croatian",
+   "alphabet": 22,
+   "train_tokens": 453941,
+   "validation_rate": 0.9477809798270893,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.15867644294040234,
+   "voynich_bpc": 3.6055955740900303,
+   "voynich_sample": "giret evid im ibinu jod jome zmat e vom jodse tome lim",
+   "voynich_top": [
+    [
+     "sinu",
+     335
+    ],
+    [
+     "od",
+     210
+    ],
+    [
+     "rod",
+     167
+    ],
+    [
+     "rase",
+     165
+    ],
+    [
+     "jase",
+     161
+    ],
+    [
+     "om",
+     152
+    ],
+    [
+     "inu",
+     139
+    ],
+    [
+     "rae",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.14512752188808528,
+   "gibberish_bpc": 3.6006343668342082,
+   "clustering": 0.27771712480932936,
+   "order_info": 0.505388165519312
+  },
+  {
+   "language": "Czech",
+   "alphabet": 22,
+   "train_tokens": 475970,
+   "validation_rate": 0.9506663800515908,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.16337657454408724,
+   "voynich_bpc": 3.6070416242956096,
+   "voynich_sample": "yevik inel em ezeho jal jami rmsk i nam jalti kami uem",
+   "voynich_top": [
+    [
+     "teho",
+     335
+    ],
+    [
+     "al",
+     210
+    ],
+    [
+     "val",
+     167
+    ],
+    [
+     "vsti",
+     165
+    ],
+    [
+     "jsti",
+     161
+    ],
+    [
+     "am",
+     152
+    ],
+    [
+     "eho",
+     139
+    ],
+    [
+     "vsi",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.08764750666159117,
+   "gibberish_bpc": 3.7665644475680886,
+   "clustering": 0.3161109627893665,
+   "order_info": 0.583341930801309
+  },
+  {
+   "language": "Danish",
+   "alphabet": 24,
+   "train_tokens": 521526,
+   "validation_rate": 0.9762899519532066,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.13414175596916714,
+   "voynich_bpc": 3.722446714193886,
+   "voynich_sample": "æisev elin ig irium fan fage bgtv e lag fande vage jig",
+   "voynich_top": [
+    [
+     "dium",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "san",
+     167
+    ],
+    [
+     "stde",
+     165
+    ],
+    [
+     "ftde",
+     161
+    ],
+    [
+     "ag",
+     152
+    ],
+    [
+     "ium",
+     139
+    ],
+    [
+     "ste",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.12580890749904836,
+   "gibberish_bpc": 3.746461565880432,
+   "clustering": 0.3034021156264078,
+   "order_info": 0.7933104275942973
+  },
+  {
+   "language": "Dinka-NT",
+   "alphabet": 24,
+   "train_tokens": 155984,
+   "validation_rate": 0.9767500952864947,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.15275427711975936,
+   "voynich_bpc": 3.6278991563357854,
+   "voynich_sample": "gucet edun um uluop ban bame wmit e dam banke tame hum",
+   "voynich_top": [
+    [
+     "kuop",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "can",
+     167
+    ],
+    [
+     "cike",
+     165
+    ],
+    [
+     "bike",
+     161
+    ],
+    [
+     "am",
+     152
+    ],
+    [
+     "uop",
+     139
+    ],
+    [
+     "cie",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.13304149219642178,
+   "gibberish_bpc": 3.752421921094373,
+   "clustering": 0.1447521583612466,
+   "order_info": 0.9476339306047092
+  },
+  {
+   "language": "Dutch",
+   "alphabet": 23,
+   "train_tokens": 580537,
+   "validation_rate": 0.9809683153822022,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.13818386914833616,
+   "voynich_bpc": 3.5635022868819615,
+   "voynich_sample": "zodtg tron om olouw hen hemt bmag t rem henkt gemt som",
+   "voynich_top": [
+    [
+     "kouw",
+     335
+    ],
+    [
+     "en",
+     210
+    ],
+    [
+     "den",
+     167
+    ],
+    [
+     "dakt",
+     165
+    ],
+    [
+     "hakt",
+     161
+    ],
+    [
+     "em",
+     152
+    ],
+    [
+     "ouw",
+     139
+    ],
+    [
+     "dat",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.11400837457175485,
+   "gibberish_bpc": 3.67634273710451,
+   "clustering": 0.27289871175370983,
+   "order_info": 0.6849804763368077
+  },
+  {
+   "language": "English",
+   "alphabet": 23,
+   "train_tokens": 627620,
+   "validation_rate": 0.9924610141485077,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.07915021620605377,
+   "voynich_bpc": 3.7106837126379046,
+   "voynich_sample": "gotey eson od oloup can cade bdhy e sad canre yade kod",
+   "voynich_top": [
+    [
+     "roup",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "tan",
+     167
+    ],
+    [
+     "thre",
+     165
+    ],
+    [
+     "chre",
+     161
+    ],
+    [
+     "ad",
+     152
+    ],
+    [
+     "oup",
+     139
+    ],
+    [
+     "the",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.03682908260373049,
+   "gibberish_bpc": 3.6900457123767523,
+   "clustering": 0.28864749142488766,
+   "order_info": 1.1941874742215453
+  },
+  {
+   "language": "Esperanto",
+   "alphabet": 23,
+   "train_tokens": 542391,
+   "validation_rate": 0.9683299156983367,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.10124083474337281,
+   "voynich_bpc": 3.5594486755529955,
+   "voynich_sample": "betos oren ej elegx kan kajo vjis o raj kando sajo cej",
+   "voynich_top": [
+    [
+     "degx",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "tan",
+     167
+    ],
+    [
+     "tido",
+     165
+    ],
+    [
+     "kido",
+     161
+    ],
+    [
+     "aj",
+     152
+    ],
+    [
+     "egx",
+     139
+    ],
+    [
+     "tio",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.07422915873620099,
+   "gibberish_bpc": 3.64185164757153,
+   "clustering": 0.3079003737326986,
+   "order_info": 1.07672852075663
+  },
+  {
+   "language": "Estonian-PART",
+   "alphabet": 19,
+   "train_tokens": 122629,
+   "validation_rate": 0.9288784281620958,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.15219026132731717,
+   "voynich_bpc": 2.7946382042698668,
+   "voynich_sample": "eests tses es eseks ses sest sses t ses sesst sest ees",
+   "voynich_top": [
+    [
+     "ses",
+     1304
+    ],
+    [
+     "seks",
+     691
+    ],
+    [
+     "sest",
+     688
+    ],
+    [
+     "es",
+     548
+    ],
+    [
+     "eses",
+     408
+    ],
+    [
+     "st",
+     358
+    ],
+    [
+     "set",
+     338
+    ],
+    [
+     "sees",
+     296
+    ]
+   ],
+   "gibberish_rate": 0.14293871336124858,
+   "gibberish_bpc": 2.8088540010903755,
+   "clustering": 0.3201164154301644,
+   "order_info": 0.6251495758091925
+  },
+  {
+   "language": "Ewe-NT",
+   "alphabet": 30,
+   "train_tokens": 174336,
+   "validation_rate": 0.9657915672235481,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.14532806918593721,
+   "voynich_bpc": 3.960386453307559,
+   "voynich_sample": "gumak asut uɔ uyuwo ɖet ɖeɔa lɔik a seɔ ɖetna keɔa vuɔ",
+   "voynich_top": [
+    [
+     "nuwo",
+     335
+    ],
+    [
+     "et",
+     210
+    ],
+    [
+     "met",
+     167
+    ],
+    [
+     "mina",
+     165
+    ],
+    [
+     "ɖina",
+     161
+    ],
+    [
+     "eɔ",
+     152
+    ],
+    [
+     "uwo",
+     139
+    ],
+    [
+     "mia",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.12942519984773507,
+   "gibberish_bpc": 4.054785139235011,
+   "clustering": 0.11174801198712224,
+   "order_info": 0.8641208189969887
+  },
+  {
+   "language": "Farsi",
+   "alphabet": 31,
+   "train_tokens": 534426,
+   "validation_rate": 0.9579484686436558,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.17296484301560444,
+   "voynich_bpc": 3.5823963380584276,
+   "voynich_sample": "گیردل دمیز یه یبیست خاز خاهد شهول د ماه خازند لاهد حیه",
+   "voynich_top": [
+    [
+     "نیست",
+     335
+    ],
+    [
+     "از",
+     210
+    ],
+    [
+     "راز",
+     167
+    ],
+    [
+     "روند",
+     165
+    ],
+    [
+     "خوند",
+     161
+    ],
+    [
+     "اه",
+     152
+    ],
+    [
+     "یست",
+     139
+    ],
+    [
+     "رود",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.15216977540921203,
+   "gibberish_bpc": 3.630892809114738,
+   "clustering": 0.3240350540169253,
+   "order_info": 0.7139146595201508
+  },
+  {
+   "language": "Finnish",
+   "alphabet": 20,
+   "train_tokens": 431625,
+   "validation_rate": 0.9413270142180095,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.26029328821206993,
+   "voynich_bpc": 2.7303679060338624,
+   "voynich_sample": "sisan asin in isiin san sana snan a san sanna nana tin",
+   "voynich_top": [
+    [
+     "san",
+     605
+    ],
+    [
+     "niin",
+     554
+    ],
+    [
+     "sana",
+     476
+    ],
+    [
+     "an",
+     388
+    ],
+    [
+     "nin",
+     340
+    ],
+    [
+     "sa",
+     320
+    ],
+    [
+     "saa",
+     300
+    ],
+    [
+     "asin",
+     268
+    ]
+   ],
+   "gibberish_rate": 0.22430529120669965,
+   "gibberish_bpc": 2.8034958103497223,
+   "clustering": 0.3011481930338366,
+   "order_info": 0.5650420333191439
+  },
+  {
+   "language": "French",
+   "alphabet": 24,
+   "train_tokens": 577754,
+   "validation_rate": 0.981404958677686,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.09381462680955066,
+   "voynich_bpc": 3.831621719364919,
+   "voynich_sample": "horsm svon ou ocoya den deus puim s veu dents meus fou",
+   "voynich_top": [
+    [
+     "toya",
+     335
+    ],
+    [
+     "en",
+     210
+    ],
+    [
+     "ren",
+     167
+    ],
+    [
+     "rits",
+     165
+    ],
+    [
+     "dits",
+     161
+    ],
+    [
+     "eu",
+     152
+    ],
+    [
+     "oya",
+     139
+    ],
+    [
+     "ris",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.1438903692424819,
+   "gibberish_bpc": 3.6964567704146525,
+   "clustering": 0.35146379815557893,
+   "order_info": 1.067023899629844
+  },
+  {
+   "language": "Gaelic-PART",
+   "alphabet": 18,
+   "train_tokens": 12397,
+   "validation_rate": 0.8802588996763754,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.1353637901861252,
+   "voynich_bpc": 2.7256709037192453,
+   "voynich_sample": "nanan anan an anair aan aana nnnn a nan aanna nana nan",
+   "voynich_top": [
+    [
+     "nan",
+     1113
+    ],
+    [
+     "nair",
+     619
+    ],
+    [
+     "anan",
+     577
+    ],
+    [
+     "an",
+     566
+    ],
+    [
+     "nnna",
+     492
+    ],
+    [
+     "anna",
+     459
+    ],
+    [
+     "nna",
+     431
+    ],
+    [
+     "na",
+     384
+    ]
+   ],
+   "gibberish_rate": 0.11296155310239818,
+   "gibberish_bpc": 2.7241658723039817,
+   "clustering": 0.06870711337719132,
+   "order_info": 0.9753925079839754
+  },
+  {
+   "language": "Galela-NT",
+   "alphabet": 23,
+   "train_tokens": 226976,
+   "validation_rate": 0.9704631379962193,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.05978567399887197,
+   "voynich_bpc": 3.911801835336082,
+   "voynich_sample": "cugah atun us ukude win wisa psoh a tis winma hisa lus",
+   "voynich_top": [
+    [
+     "mude",
+     335
+    ],
+    [
+     "in",
+     210
+    ],
+    [
+     "gin",
+     167
+    ],
+    [
+     "goma",
+     165
+    ],
+    [
+     "woma",
+     161
+    ],
+    [
+     "is",
+     152
+    ],
+    [
+     "ude",
+     139
+    ],
+    [
+     "goa",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.02712219261515036,
+   "gibberish_bpc": 3.97378167974018,
+   "clustering": 0.13957445624779138,
+   "order_info": 1.1418072572903144
+  },
+  {
+   "language": "German",
+   "alphabet": 24,
+   "train_tokens": 555712,
+   "validation_rate": 0.9855178067219237,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.10988907689415303,
+   "voynich_bpc": 3.544723138378076,
+   "voynich_sample": "zadtg tran am alach wen wemt bmig t rem wenst gemt fam",
+   "voynich_top": [
+    [
+     "sach",
+     335
+    ],
+    [
+     "en",
+     210
+    ],
+    [
+     "den",
+     167
+    ],
+    [
+     "dist",
+     165
+    ],
+    [
+     "wist",
+     161
+    ],
+    [
+     "em",
+     152
+    ],
+    [
+     "ach",
+     139
+    ],
+    [
+     "dit",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.09183479253901788,
+   "gibberish_bpc": 3.6566957566896066,
+   "clustering": 0.2868116259585735,
+   "order_info": 0.8032708376717763
+  },
+  {
+   "language": "Greek",
+   "alphabet": 25,
+   "train_tokens": 564416,
+   "validation_rate": 0.9664429530201343,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.08967851099830795,
+   "voynich_bpc": 3.6956682004298234,
+   "voynich_sample": "γετυδ υλει εν επεως μαι μανυ θνοδ υ λαν μαισυ δανυ φεν",
+   "voynich_top": [
+    [
+     "σεως",
+     335
+    ],
+    [
+     "αι",
+     210
+    ],
+    [
+     "ται",
+     167
+    ],
+    [
+     "τοσυ",
+     165
+    ],
+    [
+     "μοσυ",
+     161
+    ],
+    [
+     "αν",
+     152
+    ],
+    [
+     "εως",
+     139
+    ],
+    [
+     "του",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.06623524933384088,
+   "gibberish_bpc": 3.6892183367687674,
+   "clustering": 0.287787177521106,
+   "order_info": 1.2155424563718964
+  },
+  {
+   "language": "Gujarati-NT",
+   "alphabet": 39,
+   "train_tokens": 157542,
+   "validation_rate": 0.9566519823788546,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.204549727392367,
+   "voynich_bpc": 3.8242131071848973,
+   "voynich_sample": "લતકનજ નહતમ તય તખતઓએ દરમ દરયન અયવજ ન હરય દરમસન જરયન શતય",
+   "voynich_top": [
+    [
+     "સતઓએ",
+     335
+    ],
+    [
+     "રમ",
+     210
+    ],
+    [
+     "કરમ",
+     167
+    ],
+    [
+     "કવસન",
+     165
+    ],
+    [
+     "દવસન",
+     161
+    ],
+    [
+     "રય",
+     152
+    ],
+    [
+     "તઓએ",
+     139
+    ],
+    [
+     "કવન",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.18861819566044918,
+   "gibberish_bpc": 3.8088808533008836,
+   "clustering": 0.18480058554944198,
+   "order_info": 0.6876989998775593
+  },
+  {
+   "language": "Hebrew",
+   "alphabet": 27,
+   "train_tokens": 331805,
+   "validation_rate": 0.9216968976112598,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.29789434104154916,
+   "voynich_bpc": 3.6473640581433484,
+   "voynich_sample": "גשבהח האשת שר שמשכן עות עורה קרלח ה אור עותיה חורה דשר",
+   "voynich_top": [
+    [
+     "ישכן",
+     335
+    ],
+    [
+     "ות",
+     210
+    ],
+    [
+     "בות",
+     167
+    ],
+    [
+     "בליה",
+     165
+    ],
+    [
+     "עליה",
+     161
+    ],
+    [
+     "ור",
+     152
+    ],
+    [
+     "שכן",
+     139
+    ],
+    [
+     "בלה",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.23372668443090977,
+   "gibberish_bpc": 3.6555624593060254,
+   "clustering": 0.5160298315834003,
+   "order_info": 0.4268486919872909
+  },
+  {
+   "language": "Hindi",
+   "alphabet": 41,
+   "train_tokens": 631257,
+   "validation_rate": 0.9820525783619818,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.15848843767625492,
+   "voynich_bpc": 4.086505100260345,
+   "voynich_sample": "शलसकद कबलह लय लजलगए मरह मरयक चयनद क बरय मरहतक दरयक धलय",
+   "voynich_top": [
+    [
+     "तलगए",
+     335
+    ],
+    [
+     "रह",
+     210
+    ],
+    [
+     "सरह",
+     167
+    ],
+    [
+     "सनतक",
+     165
+    ],
+    [
+     "मनतक",
+     161
+    ],
+    [
+     "रय",
+     152
+    ],
+    [
+     "लगए",
+     139
+    ],
+    [
+     "सनक",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.1732965359725923,
+   "gibberish_bpc": 4.071599179654271,
+   "clustering": 0.25212082605187996,
+   "order_info": 0.9332465184302303
+  },
+  {
+   "language": "Hungarian",
+   "alphabet": 23,
+   "train_tokens": 478384,
+   "validation_rate": 0.9058197385167187,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.13827787178040984,
+   "voynich_bpc": 3.7057372856701107,
+   "voynich_sample": "uotad alon ok ogosz men meka vkid a lek menra deka hok",
+   "voynich_top": [
+    [
+     "rosz",
+     335
+    ],
+    [
+     "en",
+     210
+    ],
+    [
+     "ten",
+     167
+    ],
+    [
+     "tira",
+     165
+    ],
+    [
+     "mira",
+     161
+    ],
+    [
+     "ek",
+     152
+    ],
+    [
+     "osz",
+     139
+    ],
+    [
+     "tia",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.15654739246288543,
+   "gibberish_bpc": 3.7737233103724965,
+   "clustering": 0.2838413051961918,
+   "order_info": 0.6111895822840018
+  },
+  {
+   "language": "Icelandic",
+   "alphabet": 24,
+   "train_tokens": 532246,
+   "validation_rate": 0.9647759923379802,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.13949990599736792,
+   "voynich_bpc": 3.773557148753079,
+   "voynich_sample": "jesit ifer em eleyð oar oami vmnt i fam oardi tami kem",
+   "voynich_top": [
+    [
+     "deyð",
+     335
+    ],
+    [
+     "ar",
+     210
+    ],
+    [
+     "sar",
+     167
+    ],
+    [
+     "sndi",
+     165
+    ],
+    [
+     "ondi",
+     161
+    ],
+    [
+     "am",
+     152
+    ],
+    [
+     "eyð",
+     139
+    ],
+    [
+     "sni",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.15083745717548536,
+   "gibberish_bpc": 3.627545089784207,
+   "clustering": 0.26773211470367686,
+   "order_info": 0.6957081940639773
+  },
+  {
+   "language": "Indonesian",
+   "alphabet": 23,
+   "train_tokens": 504619,
+   "validation_rate": 0.9859873713346596,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.07802218462116939,
+   "voynich_bpc": 3.6414073882327753,
+   "voynich_sample": "zumis ikuh ut ulung bah bati jtes i kat bahri sati cut",
+   "voynich_top": [
+    [
+     "rung",
+     335
+    ],
+    [
+     "ah",
+     210
+    ],
+    [
+     "mah",
+     167
+    ],
+    [
+     "meri",
+     165
+    ],
+    [
+     "beri",
+     161
+    ],
+    [
+     "at",
+     152
+    ],
+    [
+     "ung",
+     139
+    ],
+    [
+     "mei",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.07108869432813095,
+   "gibberish_bpc": 3.695305405339869,
+   "clustering": 0.3783101584337758,
+   "order_info": 0.7265676070170889
+  },
+  {
+   "language": "Italian",
+   "alphabet": 21,
+   "train_tokens": 532489,
+   "validation_rate": 0.9666009509451468,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.19044933258131228,
+   "voynich_bpc": 2.9521323417546292,
+   "voynich_sample": "lalal alal ai alato lal laia lill a lai lalla laia lai",
+   "voynich_top": [
+    [
+     "llla",
+     799
+    ],
+    [
+     "lal",
+     686
+    ],
+    [
+     "lla",
+     639
+    ],
+    [
+     "lato",
+     615
+    ],
+    [
+     "lai",
+     570
+    ],
+    [
+     "la",
+     482
+    ],
+    [
+     "allla",
+     358
+    ],
+    [
+     "alato",
+     310
+    ]
+   ],
+   "gibberish_rate": 0.12657023220403502,
+   "gibberish_bpc": 3.098427216055671,
+   "clustering": 0.32598161722088687,
+   "order_info": 0.9534687209785493
+  },
+  {
+   "language": "Jakalteko-NT",
+   "alphabet": 24,
+   "train_tokens": 173458,
+   "validation_rate": 0.9664382358109296,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.049633389734912575,
+   "voynich_bpc": 3.8529037761816705,
+   "voynich_sample": "patom onal aˈ asayu hil hiˈo bˈem o niˈ hilco miˈo raˈ",
+   "voynich_top": [
+    [
+     "cayu",
+     335
+    ],
+    [
+     "il",
+     210
+    ],
+    [
+     "til",
+     167
+    ],
+    [
+     "teco",
+     165
+    ],
+    [
+     "heco",
+     161
+    ],
+    [
+     "iˈ",
+     152
+    ],
+    [
+     "ayu",
+     139
+    ],
+    [
+     "teo",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.08888465930719452,
+   "gibberish_bpc": 3.7943407716618283,
+   "clustering": 0.19486910413462158,
+   "order_info": 1.121803538558385
+  },
+  {
+   "language": "K'iche'-NT",
+   "alphabet": 24,
+   "train_tokens": 157405,
+   "validation_rate": 0.9572709279310746,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.03985711599924798,
+   "voynich_bpc": 3.8613554659083396,
+   "voynich_sample": "oakim ibaj an awate quj quni pnʼm i bun qujri muni han",
+   "voynich_top": [
+    [
+     "rate",
+     335
+    ],
+    [
+     "uj",
+     210
+    ],
+    [
+     "kuj",
+     167
+    ],
+    [
+     "kʼri",
+     165
+    ],
+    [
+     "qʼri",
+     161
+    ],
+    [
+     "un",
+     152
+    ],
+    [
+     "ate",
+     139
+    ],
+    [
+     "kʼi",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.07746478873239436,
+   "gibberish_bpc": 3.882687333384788,
+   "clustering": 0.12503769078242763,
+   "order_info": 1.0040759227837728
+  },
+  {
+   "language": "Kabyle-NT",
+   "alphabet": 24,
+   "train_tokens": 122693,
+   "validation_rate": 0.9134657354866871,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.07068997931942095,
+   "voynich_bpc": 3.7533591861853743,
+   "voynich_sample": "ɛetaɣ aser en ekegi lur luna wnmɣ a sun lurda ɣuna hen",
+   "voynich_top": [
+    [
+     "degi",
+     335
+    ],
+    [
+     "ur",
+     210
+    ],
+    [
+     "tur",
+     167
+    ],
+    [
+     "tmda",
+     165
+    ],
+    [
+     "lmda",
+     161
+    ],
+    [
+     "un",
+     152
+    ],
+    [
+     "egi",
+     139
+    ],
+    [
+     "tma",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.04291968024362391,
+   "gibberish_bpc": 3.6679749004506967,
+   "clustering": 0.1277650557259123,
+   "order_info": 0.8645329308990168
+  },
+  {
+   "language": "Kannada",
+   "alphabet": 37,
+   "train_tokens": 385503,
+   "validation_rate": 0.89344909234412,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.23951870652378265,
+   "voynich_bpc": 3.8019238646480997,
+   "voynich_sample": "ಶಗಸನಯ ನರಗಡ ಗಲ ಗಷಗಳದ ಮಕಡ ಮಕಲನ ಹಲತಯ ನ ರಕಲ ಮಕಡವನ ಯಕಲನ ಚಗಲ",
+   "voynich_top": [
+    [
+     "ವಗಳದ",
+     335
+    ],
+    [
+     "ಕಡ",
+     210
+    ],
+    [
+     "ಸಕಡ",
+     167
+    ],
+    [
+     "ಸತವನ",
+     165
+    ],
+    [
+     "ಮತವನ",
+     161
+    ],
+    [
+     "ಕಲ",
+     152
+    ],
+    [
+     "ಗಳದ",
+     139
+    ],
+    [
+     "ಸತನ",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.24029311001141987,
+   "gibberish_bpc": 3.776987747981147,
+   "clustering": 0.4190975817337716,
+   "order_info": 0.37643138397476805
+  },
+  {
+   "language": "Korean",
+   "alphabet": 52,
+   "train_tokens": 365243,
+   "validation_rate": 0.9060408673150709,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.17221282195901486,
+   "voynich_bpc": 3.9686432175957065,
+   "voynich_sample": "ᆼᅳ에ᄆ ᅦ는 ᅳᆯ ᅳ스로 잔 잘ᅦ ᄇᆯᅵᄆ ᅦ 날 잔게 말ᅦ 끌",
+   "voynich_top": [
+    [
+     "그로",
+     335
+    ],
+    [
+     "ᅡᆫ",
+     210
+    ],
+    [
+     "안",
+     167
+    ],
+    [
+     "이게",
+     165
+    ],
+    [
+     "지게",
+     161
+    ],
+    [
+     "ᅡᆯ",
+     152
+    ],
+    [
+     "ᅳ로",
+     139
+    ],
+    [
+     "이ᅦ",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.11943281309478493,
+   "gibberish_bpc": 4.2133494142052506,
+   "clustering": 0.49122333599207807,
+   "order_info": 0.3229476612551623
+  },
+  {
+   "language": "Latin",
+   "alphabet": 21,
+   "train_tokens": 423122,
+   "validation_rate": 0.9495643259866735,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.1064109795074262,
+   "voynich_bpc": 2.9912992529888998,
+   "voynich_sample": "irete tera re reris eta etet eese t ete etaet etet ire",
+   "voynich_top": [
+    [
+     "eris",
+     594
+    ],
+    [
+     "eta",
+     492
+    ],
+    [
+     "et",
+     466
+    ],
+    [
+     "eset",
+     447
+    ],
+    [
+     "ete",
+     327
+    ],
+    [
+     "ere",
+     300
+    ],
+    [
+     "etet",
+     297
+    ],
+    [
+     "teris",
+     292
+    ]
+   ],
+   "gibberish_rate": 0.16292348686714883,
+   "gibberish_bpc": 3.078691290676116,
+   "clustering": 0.31210660515958205,
+   "order_info": 0.46176529399619126
+  },
+  {
+   "language": "Latvian-NT",
+   "alphabet": 20,
+   "train_tokens": 105191,
+   "validation_rate": 0.9179219182293268,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.22212821959014853,
+   "voynich_bpc": 2.9505147755832124,
+   "voynich_sample": "takss stas as ataja kas kass tsas s tas kasts sass tas",
+   "voynich_top": [
+    [
+     "kas",
+     727
+    ],
+    [
+     "tas",
+     643
+    ],
+    [
+     "kats",
+     577
+    ],
+    [
+     "as",
+     539
+    ],
+    [
+     "taja",
+     490
+    ],
+    [
+     "atas",
+     375
+    ],
+    [
+     "patas",
+     342
+    ],
+    [
+     "kaas",
+     338
+    ]
+   ],
+   "gibberish_rate": 0.13932242101256187,
+   "gibberish_bpc": 3.0758505142997303,
+   "clustering": 0.1511654781507442,
+   "order_info": 0.6441867973535405
+  },
+  {
+   "language": "Lithuanian",
+   "alphabet": 22,
+   "train_tokens": 372926,
+   "validation_rate": 0.9404923434774181,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.08084226358338034,
+   "voynich_bpc": 3.5655441477429934,
+   "voynich_sample": "yekud unes er emejo pis piru brad u nir pistu diru ler",
+   "voynich_top": [
+    [
+     "tejo",
+     335
+    ],
+    [
+     "is",
+     210
+    ],
+    [
+     "kis",
+     167
+    ],
+    [
+     "katu",
+     165
+    ],
+    [
+     "patu",
+     161
+    ],
+    [
+     "ir",
+     152
+    ],
+    [
+     "ejo",
+     139
+    ],
+    [
+     "kau",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.0929767795964979,
+   "gibberish_bpc": 3.5967610396222813,
+   "clustering": 0.35361884249350556,
+   "order_info": 0.45835803832153
+  },
+  {
+   "language": "Lukpa-NT",
+   "alphabet": 24,
+   "train_tokens": 174881,
+   "validation_rate": 0.9751230180426462,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.131697687535251,
+   "voynich_bpc": 3.8054494254841047,
+   "voynich_sample": "uəpʋy ʋləm əŋ əsəɣɩ kam kaŋʋ hŋɛy ʋ laŋ kamtʋ yaŋʋ fəŋ",
+   "voynich_top": [
+    [
+     "təɣɩ",
+     335
+    ],
+    [
+     "am",
+     210
+    ],
+    [
+     "pam",
+     167
+    ],
+    [
+     "pɛtʋ",
+     165
+    ],
+    [
+     "kɛtʋ",
+     161
+    ],
+    [
+     "aŋ",
+     152
+    ],
+    [
+     "əɣɩ",
+     139
+    ],
+    [
+     "pɛʋ",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.09383326988960791,
+   "gibberish_bpc": 3.87894353356875,
+   "clustering": 0.13713125256451375,
+   "order_info": 1.0005396889818545
+  },
+  {
+   "language": "Malagasy",
+   "alphabet": 21,
+   "train_tokens": 569449,
+   "validation_rate": 0.9749667926841729,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.3328633201729648,
+   "voynich_bpc": 2.630924818552132,
+   "voynich_sample": "inaaa aina ny ninny ana anya iyna a iny anaia anya nny",
+   "voynich_top": [
+    [
+     "ana",
+     781
+    ],
+    [
+     "ania",
+     664
+    ],
+    [
+     "inny",
+     543
+    ],
+    [
+     "aninny",
+     332
+    ],
+    [
+     "anna",
+     326
+    ],
+    [
+     "iny",
+     309
+    ],
+    [
+     "ina",
+     293
+    ],
+    [
+     "any",
+     291
+    ]
+   ],
+   "gibberish_rate": 0.31309478492577086,
+   "gibberish_bpc": 2.557769351013173,
+   "clustering": 0.3513178719703076,
+   "order_info": 1.0188453763871097
+  },
+  {
+   "language": "Malayalam",
+   "alphabet": 39,
+   "train_tokens": 318573,
+   "validation_rate": 0.8873798965262379,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.1894153036285016,
+   "voynich_bpc": 3.779718758549037,
+   "voynich_sample": "ദരസലച ലമരയ രട രവരകള അനയ അനടല ബടതച ല മനട അനയപല ചനടല ഹരട",
+   "voynich_top": [
+    [
+     "പരകള",
+     335
+    ],
+    [
+     "നയ",
+     210
+    ],
+    [
+     "സനയ",
+     167
+    ],
+    [
+     "സതപല",
+     165
+    ],
+    [
+     "അതപല",
+     161
+    ],
+    [
+     "നട",
+     152
+    ],
+    [
+     "രകള",
+     139
+    ],
+    [
+     "സതല",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.2161210506280929,
+   "gibberish_bpc": 3.6777407733755565,
+   "clustering": 0.4334865738891461,
+   "order_info": 0.3881065948032012
+  },
+  {
+   "language": "Mam-NT",
+   "alphabet": 24,
+   "train_tokens": 172936,
+   "validation_rate": 0.9675053478659468,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.0924045873284452,
+   "voynich_bpc": 3.973826239029392,
+   "voynich_sample": "ritex eˈin il iyijo kan kale wlzx e ˈal kanqe xale bil",
+   "voynich_top": [
+    [
+     "qijo",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "tan",
+     167
+    ],
+    [
+     "tzqe",
+     165
+    ],
+    [
+     "kzqe",
+     161
+    ],
+    [
+     "al",
+     152
+    ],
+    [
+     "ijo",
+     139
+    ],
+    [
+     "tze",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.08698134754472783,
+   "gibberish_bpc": 3.892301616879358,
+   "clustering": 0.18038284255154133,
+   "order_info": 0.9703817904843555
+  },
+  {
+   "language": "Manx-PART",
+   "alphabet": 23,
+   "train_tokens": 74129,
+   "validation_rate": 0.9699644477136202,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.02528670802782478,
+   "voynich_bpc": 3.6823770578832016,
+   "voynich_sample": "wihyl yris id igipt vas vady bdel y rad vasny lady kid",
+   "voynich_top": [
+    [
+     "nipt",
+     335
+    ],
+    [
+     "as",
+     210
+    ],
+    [
+     "has",
+     167
+    ],
+    [
+     "heny",
+     165
+    ],
+    [
+     "veny",
+     161
+    ],
+    [
+     "ad",
+     152
+    ],
+    [
+     "ipt",
+     139
+    ],
+    [
+     "hey",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.013323182337266844,
+   "gibberish_bpc": 3.6079247483824903,
+   "clustering": 0.22939768628530954,
+   "order_info": 0.9785209650855842
+  },
+  {
+   "language": "Maori",
+   "alphabet": 14,
+   "train_tokens": 781402,
+   "validation_rate": 0.9939087802703908,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.37610453092686597,
+   "voynich_bpc": 2.815285934800489,
+   "voynich_sample": "aakai ahai ai ahana kai kaia kiii a hai kaira iaia iai",
+   "voynich_top": [
+    [
+     "kai",
+     649
+    ],
+    [
+     "ai",
+     540
+    ],
+    [
+     "ahai",
+     364
+    ],
+    [
+     "kia",
+     355
+    ],
+    [
+     "rai",
+     346
+    ],
+    [
+     "rana",
+     342
+    ],
+    [
+     "kira",
+     340
+    ],
+    [
+     "ka",
+     299
+    ]
+   ],
+   "gibberish_rate": 0.36124857251617815,
+   "gibberish_bpc": 2.840207814053229,
+   "clustering": 0.2254370804880237,
+   "order_info": 1.3701895573986382
+  },
+  {
+   "language": "Marathi",
+   "alphabet": 40,
+   "train_tokens": 507024,
+   "validation_rate": 0.9524410243471679,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.28341793570219964,
+   "voynich_bpc": 3.769378055823928,
+   "voynich_sample": "भमतचज चसमन मह मशमळल कवन कवहच गहरज च सवह कवनयच जवहच बमह",
+   "voynich_top": [
+    [
+     "यमळल",
+     335
+    ],
+    [
+     "वन",
+     210
+    ],
+    [
+     "तवन",
+     167
+    ],
+    [
+     "तरयच",
+     165
+    ],
+    [
+     "करयच",
+     161
+    ],
+    [
+     "वह",
+     152
+    ],
+    [
+     "मळल",
+     139
+    ],
+    [
+     "तरच",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.27959649790635704,
+   "gibberish_bpc": 3.8183047610382657,
+   "clustering": 0.32372034017170565,
+   "order_info": 0.5326018538553084
+  },
+  {
+   "language": "Nahuatl-NT",
+   "alphabet": 21,
+   "train_tokens": 139467,
+   "validation_rate": 0.9312524309607156,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.05264147396127092,
+   "voynich_bpc": 3.0177610789171805,
+   "voynich_sample": "natan acan an anaca non nona cnin a con nonca nona can",
+   "voynich_top": [
+    [
+     "caca",
+     459
+    ],
+    [
+     "on",
+     384
+    ],
+    [
+     "non",
+     382
+    ],
+    [
+     "can",
+     315
+    ],
+    [
+     "ton",
+     297
+    ],
+    [
+     "tica",
+     223
+    ],
+    [
+     "nica",
+     219
+    ],
+    [
+     "ca",
+     211
+    ]
+   ],
+   "gibberish_rate": 0.04920060905976399,
+   "gibberish_bpc": 2.9803995104886294,
+   "clustering": 0.17255632168047105,
+   "order_info": 0.9521536765451873
+  },
+  {
+   "language": "Nepali",
+   "alphabet": 39,
+   "train_tokens": 530526,
+   "validation_rate": 0.9583847863670042,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.2486369618349314,
+   "voynich_bpc": 3.8531251779026685,
+   "voynich_sample": "उरसलद लहरक रछ रगरभय पनक पनछल बछतद ल हनछ पनकमल दनछल वरछ",
+   "voynich_top": [
+    [
+     "मरभय",
+     335
+    ],
+    [
+     "नक",
+     210
+    ],
+    [
+     "सनक",
+     167
+    ],
+    [
+     "सतमल",
+     165
+    ],
+    [
+     "पतमल",
+     161
+    ],
+    [
+     "नछ",
+     152
+    ],
+    [
+     "रभय",
+     139
+    ],
+    [
+     "सतल",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.21212409592691284,
+   "gibberish_bpc": 3.8979486893435875,
+   "clustering": 0.3862218218377144,
+   "order_info": 0.5047433936135552
+  },
+  {
+   "language": "Norwegian",
+   "alphabet": 23,
+   "train_tokens": 576726,
+   "validation_rate": 0.9828182407607521,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.11844331641285956,
+   "voynich_bpc": 3.7596245237927026,
+   "voynich_sample": "yatem esan al akaog fin file hlrm e sil finde mile jal",
+   "voynich_top": [
+    [
+     "daog",
+     335
+    ],
+    [
+     "in",
+     210
+    ],
+    [
+     "tin",
+     167
+    ],
+    [
+     "trde",
+     165
+    ],
+    [
+     "frde",
+     161
+    ],
+    [
+     "il",
+     152
+    ],
+    [
+     "aog",
+     139
+    ],
+    [
+     "tre",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.09259611724400457,
+   "gibberish_bpc": 3.736970806431683,
+   "clustering": 0.3089106712591746,
+   "order_info": 0.8764308801271605
+  },
+  {
+   "language": "Ojibwa-NT",
+   "alphabet": 97,
+   "train_tokens": 113207,
+   "validation_rate": 0.5117236646460025,
+   "validation_letters": 0.9198569546395633,
+   "voynich_rate": 0.008554239518706524,
+   "voynich_bpc": 4.319957151231927,
+   "voynich_sample": "ᒫᒥᑲᓐᒋ ᓐᔑᒥᓂ ᒥᑯ ᒥᑕᒥᓀᒃ ᑮᐃᓂ ᑮᐃᑯᓐ ᐐᑯᑭᒋ ᓐ ᔑᐃᑯ ᑮᐃᓂᓇᓐ ᒋᐃᑯᓐ ᓈᒥᑯ",
+   "voynich_top": [
+    [
+     "ᓇᒥᓀᒃ",
+     335
+    ],
+    [
+     "ᐃᓂ",
+     210
+    ],
+    [
+     "ᑲᐃᓂ",
+     167
+    ],
+    [
+     "ᑲᑭᓇᓐ",
+     165
+    ],
+    [
+     "ᑮᑭᓇᓐ",
+     161
+    ],
+    [
+     "ᐃᑯ",
+     152
+    ],
+    [
+     "ᒥᓀᒃ",
+     139
+    ],
+    [
+     "ᑲᑭᓐ",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.031309478492577085,
+   "gibberish_bpc": 4.266911245112521,
+   "clustering": 0.23355247471287147,
+   "order_info": 0.4686184821328405
+  },
+  {
+   "language": "Paite",
+   "alphabet": 22,
+   "train_tokens": 611006,
+   "validation_rate": 0.965440747227087,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.2241022748636962,
+   "voynich_bpc": 3.763056281759824,
+   "voynich_sample": "wehag aten el esero kin kila dlug a til kinpa gila jel",
+   "voynich_top": [
+    [
+     "pero",
+     335
+    ],
+    [
+     "in",
+     210
+    ],
+    [
+     "hin",
+     167
+    ],
+    [
+     "hupa",
+     165
+    ],
+    [
+     "kupa",
+     161
+    ],
+    [
+     "il",
+     152
+    ],
+    [
+     "ero",
+     139
+    ],
+    [
+     "hua",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.17348686714883899,
+   "gibberish_bpc": 3.9346544682494433,
+   "clustering": 0.3504931923450227,
+   "order_info": 0.7863089990234449
+  },
+  {
+   "language": "Polish",
+   "alphabet": 23,
+   "train_tokens": 479402,
+   "validation_rate": 0.9533261802575107,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.11853731904493325,
+   "voynich_bpc": 3.7281598785938233,
+   "voynich_sample": "garyi ydaw am abale sow somy tmzi y dom sowny iomy cam",
+   "voynich_top": [
+    [
+     "nale",
+     335
+    ],
+    [
+     "ow",
+     210
+    ],
+    [
+     "row",
+     167
+    ],
+    [
+     "rzny",
+     165
+    ],
+    [
+     "szny",
+     161
+    ],
+    [
+     "om",
+     152
+    ],
+    [
+     "ale",
+     139
+    ],
+    [
+     "rzy",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.11857632280167492,
+   "gibberish_bpc": 3.7243402434445616,
+   "clustering": 0.30560360965137595,
+   "order_info": 0.6474850794832201
+  },
+  {
+   "language": "Portuguese",
+   "alphabet": 22,
+   "train_tokens": 553510,
+   "validation_rate": 0.9684947491248541,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.16403459296860312,
+   "voynich_bpc": 3.6957245678955446,
+   "voynich_sample": "jotav alos om onobr fes fema hmiv a lem fesca vema gom",
+   "voynich_top": [
+    [
+     "cobr",
+     335
+    ],
+    [
+     "es",
+     210
+    ],
+    [
+     "tes",
+     167
+    ],
+    [
+     "tica",
+     165
+    ],
+    [
+     "fica",
+     161
+    ],
+    [
+     "em",
+     152
+    ],
+    [
+     "obr",
+     139
+    ],
+    [
+     "tia",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.15578606775789874,
+   "gibberish_bpc": 3.650104169689487,
+   "clustering": 0.318993497125604,
+   "order_info": 0.928245142240111
+  },
+  {
+   "language": "Potawatomi-PART",
+   "alphabet": 15,
+   "train_tokens": 24820,
+   "validation_rate": 0.6893305439330544,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.36679827035156987,
+   "voynich_bpc": 2.5506495079358364,
+   "voynich_sample": "nikin ipin in ipici kin kini cnin i pin kinni nini cin",
+   "voynich_top": [
+    [
+     "kin",
+     636
+    ],
+    [
+     "in",
+     544
+    ],
+    [
+     "nin",
+     531
+    ],
+    [
+     "nici",
+     523
+    ],
+    [
+     "kini",
+     444
+    ],
+    [
+     "ipin",
+     368
+    ],
+    [
+     "kipin",
+     311
+    ],
+    [
+     "kii",
+     275
+    ]
+   ],
+   "gibberish_rate": 0.37057480015226496,
+   "gibberish_bpc": 2.578847605718796,
+   "clustering": 0.25606071646727385,
+   "order_info": 0.45954869882730887
+  },
+  {
+   "language": "Q'eqchi'",
+   "alphabet": 24,
+   "train_tokens": 728626,
+   "validation_rate": 0.9862144420131291,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.08930250047001316,
+   "voynich_bpc": 3.6715744914627146,
+   "voynich_sample": "decik iren eb ejeto qan qabi sbuk i rab qanli kabi ßeb",
+   "voynich_top": [
+    [
+     "leto",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "can",
+     167
+    ],
+    [
+     "culi",
+     165
+    ],
+    [
+     "quli",
+     161
+    ],
+    [
+     "ab",
+     152
+    ],
+    [
+     "eto",
+     139
+    ],
+    [
+     "cui",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.10801294251998478,
+   "gibberish_bpc": 3.744961487354212,
+   "clustering": 0.3477644986973224,
+   "order_info": 1.2790227785279686
+  },
+  {
+   "language": "Quichua-NT",
+   "alphabet": 22,
+   "train_tokens": 93231,
+   "validation_rate": 0.9266515950766139,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.07557811618725324,
+   "voynich_bpc": 3.7757263258530847,
+   "voynich_sample": "qehij ices en emego tas tani dnuj i can tasri jani ben",
+   "voynich_top": [
+    [
+     "rego",
+     335
+    ],
+    [
+     "as",
+     210
+    ],
+    [
+     "has",
+     167
+    ],
+    [
+     "huri",
+     165
+    ],
+    [
+     "turi",
+     161
+    ],
+    [
+     "an",
+     152
+    ],
+    [
+     "ego",
+     139
+    ],
+    [
+     "hui",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.0275028549676437,
+   "gibberish_bpc": 3.9199771057155517,
+   "clustering": 0.20331404246308488,
+   "order_info": 0.5165899659177271
+  },
+  {
+   "language": "Romani-NT",
+   "alphabet": 25,
+   "train_tokens": 146152,
+   "validation_rate": 0.9711340206185567,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.06852791878172589,
+   "voynich_bpc": 3.684171631506265,
+   "voynich_sample": "busov otui ur unume pai paro zrhv o tar pailo varo wur",
+   "voynich_top": [
+    [
+     "lume",
+     335
+    ],
+    [
+     "ai",
+     210
+    ],
+    [
+     "sai",
+     167
+    ],
+    [
+     "shlo",
+     165
+    ],
+    [
+     "phlo",
+     161
+    ],
+    [
+     "ar",
+     152
+    ],
+    [
+     "ume",
+     139
+    ],
+    [
+     "sho",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.099828701941378,
+   "gibberish_bpc": 3.7906621831106726,
+   "clustering": 0.18565055183975626,
+   "order_info": 0.9942615064049329
+  },
+  {
+   "language": "Romanian",
+   "alphabet": 21,
+   "train_tokens": 563344,
+   "validation_rate": 0.9827648986527491,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.15651438240270726,
+   "voynich_bpc": 2.9689742935092682,
+   "voynich_sample": "ensii iini ne ninte sti stei ieii i ite stiii itei ine",
+   "voynich_top": [
+    [
+     "siii",
+     607
+    ],
+    [
+     "inte",
+     600
+    ],
+    [
+     "sii",
+     488
+    ],
+    [
+     "sti",
+     374
+    ],
+    [
+     "stinte",
+     274
+    ],
+    [
+     "ii",
+     266
+    ],
+    [
+     "stii",
+     263
+    ],
+    [
+     "stiiii",
+     245
+    ]
+   ],
+   "gibberish_rate": 0.23772363913208983,
+   "gibberish_bpc": 2.962570091267987,
+   "clustering": 0.33100271296435724,
+   "order_info": 1.020551825404258
+  },
+  {
+   "language": "Russian",
+   "alphabet": 30,
+   "train_tokens": 445644,
+   "validation_rate": 0.9284271931792686,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.12953562699755594,
+   "voynich_bpc": 3.610704182414844,
+   "voynich_sample": "хевик идет ем есень рот роми гмак и дом ротли коми жем",
+   "voynich_top": [
+    [
+     "лень",
+     335
+    ],
+    [
+     "от",
+     210
+    ],
+    [
+     "вот",
+     167
+    ],
+    [
+     "вали",
+     165
+    ],
+    [
+     "рали",
+     161
+    ],
+    [
+     "ом",
+     152
+    ],
+    [
+     "ень",
+     139
+    ],
+    [
+     "ваи",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.06499809668823753,
+   "gibberish_bpc": 3.7121503884236096,
+   "clustering": 0.3176071049205058,
+   "order_info": 0.6202603509767162
+  },
+  {
+   "language": "Serbian",
+   "alphabet": 21,
+   "train_tokens": 465940,
+   "validation_rate": 0.9545018007202881,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.15115623237450648,
+   "voynich_bpc": 3.4348328361320877,
+   "voynich_sample": "issoi oese se sasam sve sveo aeti o eve sveio iveo ase",
+   "voynich_top": [
+    [
+     "isam",
+     489
+    ],
+    [
+     "sve",
+     488
+    ],
+    [
+     "ve",
+     374
+    ],
+    [
+     "stio",
+     334
+    ],
+    [
+     "ise",
+     318
+    ],
+    [
+     "sto",
+     221
+    ],
+    [
+     "svesam",
+     178
+    ],
+    [
+     "svese",
+     173
+    ]
+   ],
+   "gibberish_rate": 0.14693566806242864,
+   "gibberish_bpc": 3.450060368654868,
+   "clustering": 0.26780104860265164,
+   "order_info": 0.6507559919758524
+  },
+  {
+   "language": "Shona",
+   "alphabet": 23,
+   "train_tokens": 363748,
+   "validation_rate": 0.9051875365466544,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.09964278999811994,
+   "voynich_bpc": 3.9371016671706127,
+   "voynich_sample": "zuhev emun uo ubuti ran raoe yowv e mao ranke vaoe guo",
+   "voynich_top": [
+    [
+     "kuti",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "han",
+     167
+    ],
+    [
+     "hwke",
+     165
+    ],
+    [
+     "rwke",
+     161
+    ],
+    [
+     "ao",
+     152
+    ],
+    [
+     "uti",
+     139
+    ],
+    [
+     "hwe",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.09678340312143129,
+   "gibberish_bpc": 4.058609037122457,
+   "clustering": 0.5480814652917173,
+   "order_info": 0.4948911689857356
+  },
+  {
+   "language": "Shuar-NT",
+   "alphabet": 16,
+   "train_tokens": 105430,
+   "validation_rate": 0.8776686784974327,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.18339913517578493,
+   "voynich_bpc": 2.754130913475508,
+   "voynich_sample": "natan anai ai anayi tai taia niin a nai taina naia nai",
+   "voynich_top": [
+    [
+     "nai",
+     683
+    ],
+    [
+     "nayi",
+     623
+    ],
+    [
+     "ai",
+     531
+    ],
+    [
+     "tai",
+     488
+    ],
+    [
+     "tina",
+     444
+    ],
+    [
+     "anai",
+     403
+    ],
+    [
+     "anayi",
+     312
+    ],
+    [
+     "wanai",
+     287
+    ]
+   ],
+   "gibberish_rate": 0.10801294251998478,
+   "gibberish_bpc": 2.7769497302103052,
+   "clustering": 0.22083122158692234,
+   "order_info": 0.4789252793174209
+  },
+  {
+   "language": "Slovak",
+   "alphabet": 21,
+   "train_tokens": 492999,
+   "validation_rate": 0.9523541338139221,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.08930250047001316,
+   "voynich_bpc": 3.3029615828763106,
+   "voynich_sample": "zanam adal al adali nal nala nlim a dal nalna mala nal",
+   "voynich_top": [
+    [
+     "nal",
+     986
+    ],
+    [
+     "al",
+     530
+    ],
+    [
+     "nali",
+     470
+    ],
+    [
+     "na",
+     440
+    ],
+    [
+     "nina",
+     384
+    ],
+    [
+     "adal",
+     360
+    ],
+    [
+     "nia",
+     294
+    ],
+    [
+     "nadal",
+     290
+    ]
+   ],
+   "gibberish_rate": 0.10791777693186144,
+   "gibberish_bpc": 3.370731552787307,
+   "clustering": 0.29281251602530367,
+   "order_info": 0.6794135511252368
+  },
+  {
+   "language": "Slovene",
+   "alphabet": 21,
+   "train_tokens": 515561,
+   "validation_rate": 0.9509623636140738,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.045403271291596166,
+   "voynich_bpc": 3.2528222781911325,
+   "voynich_sample": "nijen enin in iniki nin nine snan e nin ninne nine nin",
+   "voynich_top": [
+    [
+     "nin",
+     840
+    ],
+    [
+     "in",
+     544
+    ],
+    [
+     "niki",
+     472
+    ],
+    [
+     "inin",
+     381
+    ],
+    [
+     "jin",
+     352
+    ],
+    [
+     "sinin",
+     293
+    ],
+    [
+     "ne",
+     232
+    ],
+    [
+     "jane",
+     227
+    ]
+   ],
+   "gibberish_rate": 0.1097259231062048,
+   "gibberish_bpc": 3.3438061934328074,
+   "clustering": 0.27946795544887637,
+   "order_info": 0.6377460155080761
+  },
+  {
+   "language": "Somali",
+   "alphabet": 23,
+   "train_tokens": 582357,
+   "validation_rate": 0.9638517618469016,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.12445948486557623,
+   "voynich_bpc": 3.6916606153498797,
+   "voynich_sample": "cidob oriy in ihigu way wano kneb o ran waylo bano tin",
+   "voynich_top": [
+    [
+     "ligu",
+     335
+    ],
+    [
+     "ay",
+     210
+    ],
+    [
+     "day",
+     167
+    ],
+    [
+     "delo",
+     165
+    ],
+    [
+     "welo",
+     161
+    ],
+    [
+     "an",
+     152
+    ],
+    [
+     "igu",
+     139
+    ],
+    [
+     "deo",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.05519604111153407,
+   "gibberish_bpc": 3.787021253257378,
+   "clustering": 0.3537566563047377,
+   "order_info": 0.7259632268418161
+  },
+  {
+   "language": "Spanish",
+   "alphabet": 23,
+   "train_tokens": 571635,
+   "validation_rate": 0.9708749845736148,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.13273171648806167,
+   "voynich_bpc": 3.5588473205247033,
+   "voynich_sample": "felor ocen es ebetu man maso jsir o cas mando raso ves",
+   "voynich_top": [
+    [
+     "detu",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "lan",
+     167
+    ],
+    [
+     "lido",
+     165
+    ],
+    [
+     "mido",
+     161
+    ],
+    [
+     "as",
+     152
+    ],
+    [
+     "etu",
+     139
+    ],
+    [
+     "lio",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.15150361629234868,
+   "gibberish_bpc": 3.629500312071163,
+   "clustering": 0.322632739695206,
+   "order_info": 1.051778895819643
+  },
+  {
+   "language": "Swahili-NT",
+   "alphabet": 25,
+   "train_tokens": 111267,
+   "validation_rate": 0.9077330308186803,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.038259071253995115,
+   "voynich_bpc": 3.98013528953127,
+   "voynich_sample": "pnhib itnm no nsnye kam kaoi zoub i tao kamli baoi jno",
+   "voynich_top": [
+    [
+     "lnye",
+     335
+    ],
+    [
+     "am",
+     210
+    ],
+    [
+     "ham",
+     167
+    ],
+    [
+     "huli",
+     165
+    ],
+    [
+     "kuli",
+     161
+    ],
+    [
+     "ao",
+     152
+    ],
+    [
+     "nye",
+     139
+    ],
+    [
+     "hui",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.03311762466692044,
+   "gibberish_bpc": 3.8293323510348274,
+   "clustering": 0.19319439778824354,
+   "order_info": 0.5822220330892875
+  },
+  {
+   "language": "Swedish",
+   "alphabet": 22,
+   "train_tokens": 585513,
+   "validation_rate": 0.9805919456574479,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.10434292160180485,
+   "voynich_bpc": 3.606201629613111,
+   "voynich_sample": "yioes etin ig ivick fan fage bgrs e tag fande sage pig",
+   "voynich_top": [
+    [
+     "dick",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "oan",
+     167
+    ],
+    [
+     "orde",
+     165
+    ],
+    [
+     "frde",
+     161
+    ],
+    [
+     "ag",
+     152
+    ],
+    [
+     "ick",
+     139
+    ],
+    [
+     "ore",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.10915492957746478,
+   "gibberish_bpc": 3.699014010347264,
+   "clustering": 0.3047924054815372,
+   "order_info": 0.8572743060429875
+  },
+  {
+   "language": "Syriac-NT",
+   "alphabet": 22,
+   "train_tokens": 87602,
+   "validation_rate": 0.8931824719532074,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.13338973491257755,
+   "voynich_bpc": 3.5829329258333082,
+   "voynich_sample": "ܓܬܕܢܟ ܢܡܬܐ ܬܗ ܬܚܬܩܪ ܒܠܐ ܒܠܗܢ ܫܗܝܟ ܢ ܡܠܗ ܒܠܐܘܢ ܟܠܗܢ ܛܬܗ",
+   "voynich_top": [
+    [
+     "ܘܬܩܪ",
+     335
+    ],
+    [
+     "ܠܐ",
+     210
+    ],
+    [
+     "ܕܠܐ",
+     167
+    ],
+    [
+     "ܕܝܘܢ",
+     165
+    ],
+    [
+     "ܒܝܘܢ",
+     161
+    ],
+    [
+     "ܠܗ",
+     152
+    ],
+    [
+     "ܬܩܪ",
+     139
+    ],
+    [
+     "ܕܝܢ",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.1660639512752189,
+   "gibberish_bpc": 3.61633051027747,
+   "clustering": 0.16893495804323927,
+   "order_info": 0.47779485710546943
+  },
+  {
+   "language": "Tachelhit-NT",
+   "alphabet": 22,
+   "train_tokens": 83676,
+   "validation_rate": 0.8452710061154394,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.06467381086670426,
+   "voynich_bpc": 3.6432038728561884,
+   "voynich_sample": "julnk nyus ud ufurt was wadn bdik n yad wasgn kadn hud",
+   "voynich_top": [
+    [
+     "gurt",
+     335
+    ],
+    [
+     "as",
+     210
+    ],
+    [
+     "las",
+     167
+    ],
+    [
+     "lign",
+     165
+    ],
+    [
+     "wign",
+     161
+    ],
+    [
+     "ad",
+     152
+    ],
+    [
+     "urt",
+     139
+    ],
+    [
+     "lin",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.05234107346783403,
+   "gibberish_bpc": 3.641149944354562,
+   "clustering": 0.2064980382444799,
+   "order_info": 0.3830995020468482
+  },
+  {
+   "language": "Tagalog",
+   "alphabet": 21,
+   "train_tokens": 656251,
+   "validation_rate": 0.9783004000484907,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.276461740928746,
+   "voynich_bpc": 2.5970978240064873,
+   "voynich_sample": "anana nang ng nanga ang angn agaa n ang angan angn ang",
+   "voynich_top": [
+    [
+     "ang",
+     1233
+    ],
+    [
+     "aaan",
+     767
+    ],
+    [
+     "anga",
+     627
+    ],
+    [
+     "aan",
+     623
+    ],
+    [
+     "ng",
+     530
+    ],
+    [
+     "an",
+     485
+    ],
+    [
+     "nang",
+     421
+    ],
+    [
+     "aang",
+     382
+    ]
+   ],
+   "gibberish_rate": 0.23001522649409972,
+   "gibberish_bpc": 2.6689471681394137,
+   "clustering": 0.28244016751967366,
+   "order_info": 1.25270553654752
+  },
+  {
+   "language": "Telugu",
+   "alphabet": 39,
+   "train_tokens": 352107,
+   "validation_rate": 0.8485295667755877,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.2772137619853356,
+   "voynich_bpc": 3.6979766574527964,
+   "voynich_sample": "శకసనగ నవకమ కడ కచకటల దరమ దరడన జడతగ న వరడ దరమయన గరడన ధకడ",
+   "voynich_top": [
+    [
+     "యకటల",
+     335
+    ],
+    [
+     "రమ",
+     210
+    ],
+    [
+     "సరమ",
+     167
+    ],
+    [
+     "సతయన",
+     165
+    ],
+    [
+     "దతయన",
+     161
+    ],
+    [
+     "రడ",
+     152
+    ],
+    [
+     "కటల",
+     139
+    ],
+    [
+     "సతన",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.19927674153026265,
+   "gibberish_bpc": 3.6822056099993135,
+   "clustering": 0.4279703136104339,
+   "order_info": 0.2738210068785313
+  },
+  {
+   "language": "Thai",
+   "alphabet": 43,
+   "train_tokens": 87224,
+   "validation_rate": 0.1519395637042696,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.013630381650686219,
+   "voynich_bpc": 4.446297923165334,
+   "voynich_sample": "สรตนด นเรย รม รกรบป คาย คามน ทมอด น เาม คายหน ดามน วรม",
+   "voynich_top": [
+    [
+     "หรบป",
+     335
+    ],
+    [
+     "าย",
+     210
+    ],
+    [
+     "ตาย",
+     167
+    ],
+    [
+     "ตอหน",
+     165
+    ],
+    [
+     "คอหน",
+     161
+    ],
+    [
+     "าม",
+     152
+    ],
+    [
+     "รบป",
+     139
+    ],
+    [
+     "ตอน",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.026836695850780357,
+   "gibberish_bpc": 4.331061890038331,
+   "clustering": 0.7519661062710739,
+   "order_info": 0.19144061029385318
+  },
+  {
+   "language": "Tuareg-PART",
+   "alphabet": 24,
+   "train_tokens": 42963,
+   "validation_rate": 0.8492176386913229,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.04324121075390111,
+   "voynich_bpc": 3.926267474518217,
+   "voynich_sample": "bəinm nɣəl ər əwəhu eal earn krsm n ɣar ealtn marn oər",
+   "voynich_top": [
+    [
+     "təhu",
+     335
+    ],
+    [
+     "al",
+     210
+    ],
+    [
+     "ial",
+     167
+    ],
+    [
+     "istn",
+     165
+    ],
+    [
+     "estn",
+     161
+    ],
+    [
+     "ar",
+     152
+    ],
+    [
+     "əhu",
+     139
+    ],
+    [
+     "isn",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.11067757898743814,
+   "gibberish_bpc": 3.8592375341413887,
+   "clustering": 0.40853892593396157,
+   "order_info": 0.6468797159280009
+  },
+  {
+   "language": "Turkish",
+   "alphabet": 23,
+   "train_tokens": 359173,
+   "validation_rate": 0.9290035587188612,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.15313028764805414,
+   "voynich_bpc": 3.677980218468357,
+   "voynich_sample": "taoek esan am ayarı uin uime vmlk e sim uinde kime zam",
+   "voynich_top": [
+    [
+     "darı",
+     335
+    ],
+    [
+     "in",
+     210
+    ],
+    [
+     "oin",
+     167
+    ],
+    [
+     "olde",
+     165
+    ],
+    [
+     "ulde",
+     161
+    ],
+    [
+     "im",
+     152
+    ],
+    [
+     "arı",
+     139
+    ],
+    [
+     "ole",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.1664446136277122,
+   "gibberish_bpc": 3.83972508171155,
+   "clustering": 0.4976269904830068,
+   "order_info": 0.3120592514748326
+  },
+  {
+   "language": "Ukranian-NT",
+   "alphabet": 29,
+   "train_tokens": 105273,
+   "validation_rate": 0.894079107012861,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.09560067681895093,
+   "voynich_bpc": 3.8301821781466447,
+   "voynich_sample": "хевиж идеб ем есець роб роми кмаж и дом робти жоми лем",
+   "voynich_top": [
+    [
+     "тець",
+     335
+    ],
+    [
+     "об",
+     210
+    ],
+    [
+     "воб",
+     167
+    ],
+    [
+     "вати",
+     165
+    ],
+    [
+     "рати",
+     161
+    ],
+    [
+     "ом",
+     152
+    ],
+    [
+     "ець",
+     139
+    ],
+    [
+     "ваи",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.07765511990864103,
+   "gibberish_bpc": 3.79095056316897,
+   "clustering": 0.13829189763773558,
+   "order_info": 0.6304885201209094
+  },
+  {
+   "language": "Uma-NT",
+   "alphabet": 22,
+   "train_tokens": 153746,
+   "validation_rate": 0.9578789394697349,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.07539011092310585,
+   "voynich_bpc": 3.828834746024229,
+   "voynich_sample": "qukib ipum us ulune tam tasi jsob i pas tamhi basi cus",
+   "voynich_top": [
+    [
+     "hune",
+     335
+    ],
+    [
+     "am",
+     210
+    ],
+    [
+     "kam",
+     167
+    ],
+    [
+     "kohi",
+     165
+    ],
+    [
+     "tohi",
+     161
+    ],
+    [
+     "as",
+     152
+    ],
+    [
+     "une",
+     139
+    ],
+    [
+     "koi",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.06233346022078416,
+   "gibberish_bpc": 3.8438152994443398,
+   "clustering": 0.18773489469302365,
+   "order_info": 0.8404060615853437
+  },
+  {
+   "language": "Uspanteco-NT",
+   "alphabet": 24,
+   "train_tokens": 180135,
+   "validation_rate": 0.9803637067130974,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.0873284451964655,
+   "voynich_bpc": 3.782151324360968,
+   "voynich_sample": "uikex ewij in itilo caj cane pnˈx e wan cajre xane bin",
+   "voynich_top": [
+    [
+     "rilo",
+     335
+    ],
+    [
+     "aj",
+     210
+    ],
+    [
+     "kaj",
+     167
+    ],
+    [
+     "kˈre",
+     165
+    ],
+    [
+     "cˈre",
+     161
+    ],
+    [
+     "an",
+     152
+    ],
+    [
+     "ilo",
+     139
+    ],
+    [
+     "kˈe",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.05167491435097069,
+   "gibberish_bpc": 3.9600906731364387,
+   "clustering": 0.20141442882450236,
+   "order_info": 1.421671343047365
+  },
+  {
+   "language": "Vietnamese",
+   "alphabet": 24,
+   "train_tokens": 668432,
+   "validation_rate": 0.9967178401270513,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.21413799586388418,
+   "voynich_bpc": 3.9224675536236613,
+   "voynich_sample": "kohgm gcot oi orose đat đaig lium g cai đatng maig ðoi",
+   "voynich_top": [
+    [
+     "nose",
+     335
+    ],
+    [
+     "at",
+     210
+    ],
+    [
+     "hat",
+     167
+    ],
+    [
+     "hung",
+     165
+    ],
+    [
+     "đung",
+     161
+    ],
+    [
+     "ai",
+     152
+    ],
+    [
+     "ose",
+     139
+    ],
+    [
+     "hug",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.2076513132851161,
+   "gibberish_bpc": 3.986583229761084,
+   "clustering": 0.32723067919406257,
+   "order_info": 1.1266554728760354
+  },
+  {
+   "language": "Wolaytta-NT",
+   "alphabet": 24,
+   "train_tokens": 101491,
+   "validation_rate": 0.916910007963897,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.03449896597104719,
+   "voynich_bpc": 3.872468791977158,
+   "voynich_sample": "zudik igun us umuyo ban basi qsek i gas banti kasi lus",
+   "voynich_top": [
+    [
+     "tuyo",
+     335
+    ],
+    [
+     "an",
+     210
+    ],
+    [
+     "dan",
+     167
+    ],
+    [
+     "deti",
+     165
+    ],
+    [
+     "beti",
+     161
+    ],
+    [
+     "as",
+     152
+    ],
+    [
+     "uyo",
+     139
+    ],
+    [
+     "dei",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.023601065854586982,
+   "gibberish_bpc": 3.8623336037502565,
+   "clustering": 0.21924152766343935,
+   "order_info": 0.6347605297221708
+  },
+  {
+   "language": "Wolof-NT",
+   "alphabet": 22,
+   "train_tokens": 135774,
+   "validation_rate": 0.9689251146204788,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.05677758977251363,
+   "voynich_bpc": 3.712513277443166,
+   "voynich_sample": "febut ulem er ekegi dam daru srot u lar damnu taru jer",
+   "voynich_top": [
+    [
+     "negi",
+     335
+    ],
+    [
+     "am",
+     210
+    ],
+    [
+     "bam",
+     167
+    ],
+    [
+     "bonu",
+     165
+    ],
+    [
+     "donu",
+     161
+    ],
+    [
+     "ar",
+     152
+    ],
+    [
+     "egi",
+     139
+    ],
+    [
+     "bou",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.0902169775409212,
+   "gibberish_bpc": 3.748744445459857,
+   "clustering": 0.15938867389677416,
+   "order_info": 1.013391929944152
+  },
+  {
+   "language": "Xhosa",
+   "alphabet": 26,
+   "train_tokens": 354535,
+   "validation_rate": 0.8623275862068965,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.08657642413987592,
+   "voynich_bpc": 3.8039709495994747,
+   "voynich_sample": "gikez ebim in isiyo uam uane dnhz e ban uamle zane rin",
+   "voynich_top": [
+    [
+     "liyo",
+     335
+    ],
+    [
+     "am",
+     210
+    ],
+    [
+     "kam",
+     167
+    ],
+    [
+     "khle",
+     165
+    ],
+    [
+     "uhle",
+     161
+    ],
+    [
+     "an",
+     152
+    ],
+    [
+     "iyo",
+     139
+    ],
+    [
+     "khe",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.08955081842405786,
+   "gibberish_bpc": 3.9287494910440692,
+   "clustering": 0.5291572910491505,
+   "order_info": 0.3674667818347571
+  },
+  {
+   "language": "Zarma",
+   "alphabet": 23,
+   "train_tokens": 647835,
+   "validation_rate": 0.9917480401595379,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.11242714796014289,
+   "voynich_bpc": 3.7056914076817633,
+   "voynich_sample": "febit irey el emesu kay kali dlot i ral kayni tali wel",
+   "voynich_top": [
+    [
+     "nesu",
+     335
+    ],
+    [
+     "ay",
+     210
+    ],
+    [
+     "bay",
+     167
+    ],
+    [
+     "boni",
+     165
+    ],
+    [
+     "koni",
+     161
+    ],
+    [
+     "al",
+     152
+    ],
+    [
+     "esu",
+     139
+    ],
+    [
+     "boi",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.08936048724781119,
+   "gibberish_bpc": 3.780561681412079,
+   "clustering": 0.2954711313700786,
+   "order_info": 1.0838334514122336
+  },
+  {
+   "language": "Zulu-NT",
+   "alphabet": 25,
+   "train_tokens": 76417,
+   "validation_rate": 0.8080518824223027,
+   "validation_letters": 1.0,
+   "voynich_rate": 0.06072570031960895,
+   "voynich_bpc": 4.046462565083791,
+   "voynich_sample": "gekas amen ei ebeyo pun puia wihs a mui punla suia dei",
+   "voynich_top": [
+    [
+     "leyo",
+     335
+    ],
+    [
+     "un",
+     210
+    ],
+    [
+     "kun",
+     167
+    ],
+    [
+     "khla",
+     165
+    ],
+    [
+     "phla",
+     161
+    ],
+    [
+     "ui",
+     152
+    ],
+    [
+     "eyo",
+     139
+    ],
+    [
+     "kha",
+     112
+    ]
+   ],
+   "gibberish_rate": 0.050057099352874,
+   "gibberish_bpc": 4.0591459107393835,
+   "clustering": 0.17705638002847163,
+   "order_info": 0.3291042996427517
+  }
+ ]
+}

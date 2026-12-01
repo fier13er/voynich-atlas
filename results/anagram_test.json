@@ -1,0 +1,58 @@
+{
+ "Hebrew": {
+  "validation": {
+   "rate_all": 0.9644166666666667,
+   "rate_3plus": 0.9578749132718802
+  },
+  "voynich": {
+   "rate_all": 0.6768333333333333,
+   "rate_3plus": 0.6792630193645423
+  },
+  "gibberish": {
+   "rate_all": 0.716,
+   "rate_3plus": 0.705938332698896
+  }
+ },
+ "Arabic": {
+  "validation": {
+   "rate_all": 0.9473333333333334,
+   "rate_3plus": 0.9398073070685873
+  },
+  "voynich": {
+   "rate_all": 0.6395,
+   "rate_3plus": 0.6401579244218838
+  },
+  "gibberish": {
+   "rate_all": 0.5761666666666667,
+   "rate_3plus": 0.5670917396269509
+  }
+ },
+ "Latin": {
+  "validation": {
+   "rate_all": 0.9631666666666666,
+   "rate_3plus": 0.9546899026140441
+  },
+  "voynich": {
+   "rate_all": 0.0,
+   "rate_3plus": 0.0
+  },
+  "gibberish": {
+   "rate_all": 0.0,
+   "rate_3plus": 0.0
+  }
+ },
+ "Italian": {
+  "validation": {
+   "rate_all": 0.979,
+   "rate_3plus": 0.9708918009973327
+  },
+  "voynich": {
+   "rate_all": 0.02475,
+   "rate_3plus": 0.0
+  },
+  "gibberish": {
+   "rate_all": 0.02275,
+   "rate_3plus": 0.0
+  }
+ }
+}
