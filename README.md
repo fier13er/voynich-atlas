@@ -26,6 +26,10 @@ python3 -I code/tests3.py data out ext         # Figures 3, 4, 5, 15: same langu
                                                # line-as-unit, list vs prose, intervals, concordance
 python3 -I code/tests4.py data out ext bibles A B C  # Latin manuscripts with original lines (Fig. 4),
                                                # anagram robustness (Fig. 14), fake texts (Fig. 15)
+python3 -I code/tests3.py data_F out_F ext      # same tests on the Friedman (FSG) transcription -> results/tests3_fsg.json
+python3 -I code/tests5.py data out ext4        # zodiac labels, Naibbe cipher, glyph positions, al-Kindi (results/tests5.json)
+python3 -I code/world_map.py data out ext ext4 # 861 texts: 835 living languages, ancient/medieval texts, generated systems
+python3 -I code/lab.py data out ext ext4 800 5 # fake-solution lab: flexible decoder + 4000 frozen-key hypotheses
 python3 code/assemble.py                       # assemble code/build_book.py
 python3 -I code/fit.py pass2                   # build the book HTML and fit every fixed page
 ```
@@ -36,4 +40,6 @@ python3 -I code/fit.py pass2                   # build the book HTML and fit eve
 - كل أداة فك شفرة تُختبر أولاً على نص حقيقي نشفّره بأنفسنا، وكل نتيجة تُقارن بنص مزيف بلا معنى.
 - البذور العشوائية ثابتة في البرامج، فتعطي النتائج نفسها عند إعادة التشغيل.
 - لا يدّعي الكتاب ولا الحزمة ترجمة للمخطوطة.
-- الرخصة: MIT للبرامج (ملف LICENSE). البيانات والصور الأصلية لها رخص أصحابها، انظر data_sources/SOURCES.md.
+- `data_F/` نسخة من مجلد `data/` يوضع فيها ملف النسخ نفسه مع قراءات فريدمان (`;F`) بدل تاكاهاشي (`;H`)، لإعادة الاختبارات على نسخة ثانية مستقلة.
+- `code/arabic_agree.py` يصحّح مطابقة العدد والمعدود في النص العربي النهائي، و`code/sentence_lines.py` يضع نقطة في نهاية كل بند.
+- عند رفع الحزمة على GitHub وZenodo: أضف رخصة للكود (مثل MIT)، ويمكن إضافة رابط المستودع ورقم DOI إلى الملحق د في طبعة لاحقة.

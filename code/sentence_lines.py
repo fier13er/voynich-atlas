@@ -31,7 +31,7 @@ def _split_text(t, prev):
         return mm.group(1) + '<br>'
     return _SPLIT.sub(rep, t)
 
-def sentence_lines(html):
+def sentence_lines(html, split=False):
     parts = _re2.split(r'(<[^>]+>)', html)
     stack = []            # [name, protected, punct, last_text_index]
     prev = ''
@@ -69,7 +69,7 @@ def sentence_lines(html):
         if not s.strip():
             continue
         prot = stack[-1][1] if stack else False
-        if not prot:
+        if not prot and split:
             new = _split_text(s, prev)
             n_br += new.count('<br>') - s.count('<br>')
             parts[i] = s = new

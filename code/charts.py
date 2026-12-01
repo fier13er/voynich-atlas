@@ -227,9 +227,12 @@ def fig_line_test():
             w = span * max(v, 0) / vmax
             out.append(f'<rect x="{x0 - w:.1f}" y="{y + 6 + j * 15}" width="{max(w, 1.5):.1f}" height="12" rx="2" fill="{c}"/>' + tx(x0 - w - 4, y + 16 + j * 15, f'{v:.3f}', 9, 'end', INK, ar=False))
     return svg(W, top + row_h * len(items) + 8, ''.join(out))
+ANC = '#3f6a37'
 def fig_list_prose():
-    LP = T4['list_vs_prose']['texts']
-    nm = {'Apicius (recipes)': ('أبيكيوس: وصفات طبخ', REAL), 'Isidore XVII (plants, entries)': ('إيسيدور: مداخل نباتات', REAL), 'Secretum secretorum (prose treatise)': ('سر الأسرار: نثر', REAL),
+    LP = dict(T4['list_vs_prose']['texts'])
+    for k_, v_ in T5.get('latin_ms_lists', {}).items():
+        LP['MS ' + k_] = {'order_info': v_['order_info']}
+    nm = {'MS H318': ('مخطوطة طبية: مونبلييه H318', ANC), 'MS Latin16195': ('مخطوطة طبية: باريس 16195', ANC), 'MS CLM13027': ('مخطوطة طبية: ميونخ 13027', ANC),'Apicius (recipes)': ('أبيكيوس: وصفات طبخ', REAL), 'Isidore XVII (plants, entries)': ('إيسيدور: مداخل نباتات', REAL), 'Secretum secretorum (prose treatise)': ('سر الأسرار: نثر', REAL),
           'Adso (prose letter)': ('أدسو: رسالة نثرية', REAL), 'Albert of Aix (chronicle)': ('ألبرت الإكسي: تاريخ', REAL), 'Voynich A': ('فوينيتش A', VOY), 'Voynich B': ('فوينيتش B', VOY),
           'Fake: self-citation': ('مزيف: نسخ وتعديل', FAKE), 'Fake: Markov gibberish': ('مزيف: سلاسل حروف عشوائية', FAKE)}
     W, label_w, row_h, top = 620, 170, 26, 34
@@ -253,3 +256,115 @@ def fig_family():
                        (f'{ft["p"]:.2f}', 'قيمة p (احتمال أن تعطي الصدفة نتيجة مثلها أو أقوى)')])
 def stat_tiles(items):
     return '<div class="tiles">' + ''.join(f'<div class="tile"><b>{v}</b><span>{t}</span></div>' for v, t in items) + '</div>'
+
+# ---------------------------------------------------------------- 2026 additions
+def _load(name):
+    p = os.path.join(OUT, name)
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+T6 = _load('tests5.json'); WM = _load('world_map.json'); LAB = _load('lab.json')
+ANC, GEN, UND = '#3f6a37', '#c47a1c', '#6b4c8a'
+def _shape(kind, x, y, c, r=3.2):
+    if kind == 'sq':
+        return f'<rect x="{x - r}" y="{y - r}" width="{2 * r}" height="{2 * r}" fill="{c}" stroke="#fff" stroke-width="0.8"/>'
+    if kind == 'tri':
+        return f'<path d="M{x},{y - r * 1.25} L{x + r * 1.15},{y + r * 0.85} L{x - r * 1.15},{y + r * 0.85} Z" fill="{c}" stroke="#fff" stroke-width="0.8"/>'
+    if kind == 'dia':
+        return f'<path d="M{x},{y - r * 1.3} L{x + r * 1.1},{y} L{x},{y + r * 1.3} L{x - r * 1.1},{y} Z" fill="{c}" stroke="#fff" stroke-width="0.8"/>'
+    if kind == 'star':
+        import math as _m
+        pts = ' '.join(f'{x + (r * 2.2 if i % 2 == 0 else r) * _m.sin(i * _m.pi / 5):.1f},{y - (r * 2.2 if i % 2 == 0 else r) * _m.cos(i * _m.pi / 5):.1f}' for i in range(10))
+        return f'<polygon points="{pts}" fill="{c}" stroke="#fff" stroke-width="0.9"/>'
+    return f'<circle cx="{x}" cy="{y}" r="{r * 0.62}" fill="{c}" fill-opacity="0.55"/>'
+AR_NAMES = {'Voynich A': 'فوينيتش A', 'Voynich B': 'فوينيتش B', 'Generated: verbose cipher (Naibbe, Greshko 2025)': 'شفرة نايبي',
+            'Latin manuscripts, abbreviated (CREMMA)': 'مخطوطات لاتينية بالاختصارات', 'Classical Arabic (Kalila wa Dimna)': 'العربية الفصحى (كليلة ودمنة)',
+            'Linear A (undeciphered)': 'الخطية أ', 'Etruscan (read, not understood)': 'الإتروسكية', 'Latin': 'اللاتينية (الفولغاتا)',
+            'Hebrew, Ancient': 'العبرية القديمة', 'Greek, Ancient': 'اليونانية القديمة', 'Gothic': 'القوطية', 'Old Church Slavonic': 'السلافية الكنسية',
+            'Old Norse (Edda)': 'النوردية القديمة', 'Middle High German (Nibelungenlied)': 'الألمانية الوسيطة', 'Coptic': 'القبطية', 'Sanskrit': 'السنسكريتية',
+            'Classical Armenian': 'الأرمنية الكلاسيكية', 'Ancient Greek (Herodotus)': 'يونانية هيرودوت', 'Fore': 'فوري (بابوا)', 'Shawi': 'شاوي (البيرو)',
+            'Generated: syllabary (Latin in CV signs)': 'كتابة مقطعية', 'Generated: abjad (Latin without vowels)': 'أبجدية بلا حروف علة',
+            'Generated: constructed language (prefix-root-suffix)': 'لغة مصطنعة', 'Generated: improvised gibberish (simulated)': 'كلام مرتجل بلا معنى',
+            'Generated: Cardan grille (after Rugg 2004)': 'شبكة كاردان (رغ)', 'Generated: self-citation (after Timm & Schinner)': 'النسخ والتعديل',
+            'Generated: Markov gibberish from Voynich words': 'سلاسل من كلمات فوينيتش', 'Czech': 'التشيكية (1613)', 'Italian': 'الإيطالية (1885)',
+            'Arabic, Standard': 'العربية الحديثة'}
+def fig_world_map():
+    rows = [r for r in WM['rows'] if 'characters as units' not in r.get('note', '')]
+    W, H, L, B, T = 620, 430, 52, 46, 34
+    x0, x1, y0, y1 = 1.9, 4.0, 1.6, 11.4
+    X = lambda v: L + (W - L - 14) * (min(max(v, x0), x1) - x0) / (x1 - x0)
+    Y = lambda v: H - B - (H - B - T) * (min(max(v, y0), y1) - y0) / (y1 - y0)
+    out = [tx(W - 4, 16, 'كل نص نقطة: أفقياً سهولة توقّع الحرف التالي، وعمودياً طول الكلمة', 12.5, weight='bold')]
+    for k in range(0, 5):
+        v = x0 + k * (x1 - x0) / 4; xx = X(v)
+        out.append(f'<line x1="{xx:.1f}" y1="{T}" x2="{xx:.1f}" y2="{H - B}" stroke="{GRID}"/>' + tx(xx, H - B + 13, f'{v:.1f}', 9, 'middle', MUTE, ar=False))
+    for v in range(2, 12, 2):
+        yy = Y(v); out.append(f'<line x1="{L}" y1="{yy:.1f}" x2="{W - 14}" y2="{yy:.1f}" stroke="{GRID}"/>' + tx(L - 5, yy + 3, str(v), 9, 'end', MUTE, ar=False))
+    out.append(tx((L + W) / 2, H - 12, '← الحرف التالي أسهل توقعاً          المعلومات في كل حرف (بت)          الحرف التالي أصعب توقعاً →', 9.5, 'middle', MUTE))
+    out.append(f'<text x="14" y="{(T + H - B) / 2}" font-size="9.5" fill="{MUTE}" text-anchor="middle" transform="rotate(-90 14 {(T + H - B) / 2})" direction="rtl" unicode-bidi="embed">طول الكلمة (حروف)</text>')
+    style = {'living': ('dot', REAL), 'ancient': ('sq', ANC), 'generated': ('tri', GEN), 'undeciphered': ('dia', UND), 'voynich': ('star', ACC)}
+    for grp in ['living', 'ancient', 'undeciphered', 'generated', 'voynich']:
+        for r in rows:
+            if r['group'] != grp:
+                continue
+            kind, c = style[grp]
+            out.append(_shape(kind, X(r['h2']), Y(r['wl']), c, 3.2 if grp != 'living' else 3.0))
+    lab = ['Voynich A', 'Voynich B', 'Generated: verbose cipher (Naibbe, Greshko 2025)', 'Latin manuscripts, abbreviated (CREMMA)', 'Classical Arabic (Kalila wa Dimna)',
+           'Linear A (undeciphered)', 'Latin', 'Hebrew, Ancient', 'Generated: abjad (Latin without vowels)', 'Generated: syllabary (Latin in CV signs)',
+           'Generated: constructed language (prefix-root-suffix)', 'Generated: Cardan grille (after Rugg 2004)', 'Generated: self-citation (after Timm & Schinner)']
+    placed = []
+    for nm in lab:
+        r = next((q for q in rows if q['name'] == nm), None)
+        if not r:
+            continue
+        xx, yy = X(r['h2']), Y(r['wl'])
+        dy = -9
+        while any(abs(yy + dy - py) < 10 and abs(xx - px) < 80 for px, py in placed):
+            dy += 11 if dy > 0 else -11
+            if abs(dy) > 50: dy = 12
+        placed.append((xx, yy + dy))
+        out.append(f'<line x1="{xx:.1f}" y1="{yy:.1f}" x2="{xx:.1f}" y2="{yy + dy + (3 if dy < 0 else -8):.1f}" stroke="{MUTE}" stroke-width="0.5"/>')
+        out.append(tx(xx + (4 if xx < W / 2 else -4), yy + dy, AR_NAMES.get(nm, nm), 8.6, 'start' if xx < W / 2 else 'end', INK, weight='bold' if 'Voynich' in nm else 'normal')
+                   .replace('<text ', '<text stroke="#f5eedd" stroke-width="3.4" stroke-linejoin="round" paint-order="stroke" ', 1))
+    n = {g: sum(1 for r in rows if r['group'] == g) for g in style}
+    leg = [(f'لغات حية ({n["living"]})', REAL), (f'قديمة ووسيطة ({n["ancient"]})', ANC), (f'غير مفكوكة ({n["undeciphered"]})', UND), (f'أنظمة مولّدة ({n["generated"]})', GEN), ('فوينيتش', ACC)]
+    xx = W - 8
+    for lb, c in leg:
+        kind = next(k for g, (k, cc) in style.items() if cc == c)
+        out.append(_shape(kind, xx - 4, 29, c, 3.2)); out.append(tx(xx - 12, 32, lb, 9))
+        xx -= 26 + 6.4 * len(lb)
+    return svg(W, H, ''.join(out))
+
+def fig_lab():
+    W, row_h, top = 620, 27, 40
+    rows = [('نص لاتيني حقيقي مشفّر (اختبار للأداة)', max(LAB['control']['B_window']), GOOD),
+            (f'فوينيتش، النصف الثاني: أفضل فرضية من {LAB["n_hypotheses"]:,}', LAB['B']['max_window'], VOY),
+            ('فوينيتش: الفرضية رقم 99 في المئة', LAB['B']['p99_window'], VOY),
+            (f'نص مزيف بلا معنى: أفضل فرضية من {LAB["n_hypotheses"]:,}', LAB['fake']['max_window'], FAKE),
+            ('نص مزيف: الفرضية رقم 99 في المئة', LAB['fake']['p99_window'], FAKE)]
+    return hbars([(a, 100 * b, c) for a, b, c in rows], vmax=100, pct=True,
+                 title='أفضل مقطع من 100 كلمة: نسبة الكلمات الحقيقية المترابطة بعد فك النص بمفتاح مجمّد')
+
+def fig_positions():
+    P = T6['positions']
+    rows = [('رموز فوينيتش', 100 * P['Voynich']['rigid_share'], VOY), ('حروف اللاتينية', 100 * P['Latin']['rigid_share'], REAL), ('حروف العربية', 100 * P['Arabic']['rigid_share'], REAL)]
+    return hbars(rows, vmax=100, pct=True, title='نسبة الحروف التي يلتزم 80% منها على الأقل موضعاً واحداً في الكلمة (أول أو وسط أو آخر)')
+
+def fig_kindi():
+    K = T6['alkindi']
+    v = [x[1] for x in K['voynich_rank'][:18]]; a = [x[1] for x in K['arabic_rank'][:18]]
+    W, H, L, B, T = 620, 250, 40, 40, 36
+    n = len(v); bw = (W - L - 20) / n
+    vmax = max(v + a) * 1.1
+    Y = lambda val: H - B - (H - B - T) * val / vmax
+    out = [tx(W - 4, 16, 'تكرار الرموز مرتبة من الأكثر إلى الأقل: فوينيتش والعربية', 12.5, weight='bold'),
+           legend([('رموز فوينيتش', VOY), ('حروف العربية (كليلة ودمنة)', REAL)], W, 32)]
+    for k in range(0, 4):
+        val = k * 0.05
+        if val > vmax: break
+        yy = Y(val); out.append(f'<line x1="{L}" y1="{yy:.1f}" x2="{W - 10}" y2="{yy:.1f}" stroke="{GRID}"/>' + tx(L - 4, yy + 3, f'{100 * val:.0f}%', 9, 'end', MUTE, ar=False))
+    for i in range(n):
+        x = L + i * bw
+        out.append(f'<rect x="{x + 2:.1f}" y="{Y(v[i]):.1f}" width="{bw / 2 - 2.5:.1f}" height="{H - B - Y(v[i]):.1f}" rx="1.5" fill="{VOY}"/>')
+        out.append(f'<rect x="{x + bw / 2:.1f}" y="{Y(a[i]):.1f}" width="{bw / 2 - 2.5:.1f}" height="{H - B - Y(a[i]):.1f}" rx="1.5" fill="{REAL}"/>')
+        out.append(f'<text x="{x + bw / 4 + 1:.1f}" y="{H - B + 13}" font-size="10" font-family="Fairfax EVA HD" fill="{INK}" text-anchor="middle">{K["voynich_rank"][i][0]}</text>')
+        out.append(tx(x + 3 * bw / 4 - 1, H - B + 26, K['arabic_rank'][i][0], 10, 'middle'))
+    return svg(W, H, ''.join(out))

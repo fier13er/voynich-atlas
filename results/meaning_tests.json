@@ -1,0 +1,410 @@
+{
+ "Voynich": {
+  "clustering": 0.40829905114790704,
+  "local_order": 0.0952238234312135
+ },
+ "Voynich-like gibberish": {
+  "clustering": -0.009158756287348378,
+  "local_order": -0.00612233616653457
+ },
+ "Achuar-NT": {
+  "clustering": 0.20644485319636086,
+  "local_order": 0.6908095684666835
+ },
+ "Afrikaans": {
+  "clustering": 0.28496879487341026,
+  "local_order": 0.934895073372109
+ },
+ "Aguaruna-NT": {
+  "clustering": 0.19180247028425335,
+  "local_order": 0.4540928202058667
+ },
+ "Akawaio-NT": {
+  "clustering": 0.14368553733104378,
+  "local_order": 1.0882482900781238
+ },
+ "Albanian": {
+  "clustering": 0.2631362327157915,
+  "local_order": 0.8670690370721579
+ },
+ "Amharic": {
+  "clustering": 0.4994631305080612,
+  "local_order": 0.31966504998878187
+ },
+ "Amuzgo-NT": {
+  "clustering": 0.15318629817773177,
+  "local_order": 0.7909361864296096
+ },
+ "Arabic": {
+  "clustering": 0.5253620412832526,
+  "local_order": 0.34836403545877004
+ },
+ "Armenian-PART": {
+  "clustering": 0.36192637742818273,
+  "local_order": 0.44008479736475414
+ },
+ "Ashaninka-NT": {
+  "clustering": 0.24218972151890994,
+  "local_order": 0.42717690892307814
+ },
+ "Aukan-NT": {
+  "clustering": 0.1399607579194493,
+  "local_order": 1.103382062059058
+ },
+ "Barasana-NT": {
+  "clustering": 0.22052543210420064,
+  "local_order": 0.9813018727027363
+ },
+ "Basque-NT": {
+  "clustering": 0.1822744479375117,
+  "local_order": 0.49855955844490596
+ },
+ "Bulgarian": {
+  "clustering": 0.2807060057116444,
+  "local_order": 0.6937415186438697
+ },
+ "Burmese": {
+  "clustering": 0.6746447842845346,
+  "local_order": 0.09520794164166413
+ },
+ "Cabecar-NT": {
+  "clustering": 0.13841179636101694,
+  "local_order": 0.8811848926384953
+ },
+ "Cakchiquel-NT": {
+  "clustering": 0.1598136186704211,
+  "local_order": 1.059040245971278
+ },
+ "Camsa-NT": {
+  "clustering": 0.1495286587507423,
+  "local_order": 0.7673124725494027
+ },
+ "Cebuano": {
+  "clustering": 0.25663623039180106,
+  "local_order": 1.180177945350598
+ },
+ "Chamorro-PART": {
+  "clustering": 0.10708438507938572,
+  "local_order": 0.7756266205075262
+ },
+ "Cherokee-NT": {
+  "clustering": 0.21385514405432782,
+  "local_order": 0.4026611276801534
+ },
+ "Chinantec-NT": {
+  "clustering": 0.15640696203874482,
+  "local_order": 1.1605314066419696
+ },
+ "Coptic-NT": {
+  "clustering": 0.13820044603030956,
+  "local_order": 0.5962276069924081
+ },
+ "Creole": {
+  "clustering": 0.2837045603011815,
+  "local_order": 0.9807267923605638
+ },
+ "Croatian": {
+  "clustering": 0.27771712480932936,
+  "local_order": 0.45577662077945424
+ },
+ "Czech": {
+  "clustering": 0.3161109627893665,
+  "local_order": 0.5275652723297931
+ },
+ "Danish": {
+  "clustering": 0.3034021156264078,
+  "local_order": 0.7160510786609592
+ },
+ "Dinka-NT": {
+  "clustering": 0.1447521583612466,
+  "local_order": 0.8792967991988352
+ },
+ "Dutch": {
+  "clustering": 0.27289871175370983,
+  "local_order": 0.6111308383671175
+ },
+ "English": {
+  "clustering": 0.28864749142488766,
+  "local_order": 1.0936551790901272
+ },
+ "Esperanto": {
+  "clustering": 0.3079003737326986,
+  "local_order": 0.9955418166834459
+ },
+ "Estonian-PART": {
+  "clustering": 0.3201164154301644,
+  "local_order": 0.5673917930023864
+ },
+ "Ewe-NT": {
+  "clustering": 0.11174801198712224,
+  "local_order": 0.8120954846930397
+ },
+ "Farsi": {
+  "clustering": 0.3240350540169253,
+  "local_order": 0.6628193283166628
+ },
+ "Finnish": {
+  "clustering": 0.3011481930338366,
+  "local_order": 0.5042585993780511
+ },
+ "French": {
+  "clustering": 0.35146379815557893,
+  "local_order": 0.9850791503187051
+ },
+ "Gaelic-PART": {
+  "clustering": 0.06870711337719132,
+  "local_order": 0.9134557735955515
+ },
+ "Galela-NT": {
+  "clustering": 0.13957445624779138,
+  "local_order": 1.086500825976061
+ },
+ "German": {
+  "clustering": 0.2868116259585735,
+  "local_order": 0.734822900506813
+ },
+ "Greek": {
+  "clustering": 0.287787177521106,
+  "local_order": 1.1322266765913631
+ },
+ "Gujarati-NT": {
+  "clustering": 0.18480058554944198,
+  "local_order": 0.6358322894838475
+ },
+ "Hebrew": {
+  "clustering": 0.5160298315834003,
+  "local_order": 0.359163971886027
+ },
+ "Hindi": {
+  "clustering": 0.25212082605187996,
+  "local_order": 0.8785751813575016
+ },
+ "Hungarian": {
+  "clustering": 0.2838413051961918,
+  "local_order": 0.5628273991349939
+ },
+ "Icelandic": {
+  "clustering": 0.26773211470367686,
+  "local_order": 0.6388776479241755
+ },
+ "Indonesian": {
+  "clustering": 0.3783101584337758,
+  "local_order": 0.6553991496320241
+ },
+ "Italian": {
+  "clustering": 0.32598161722088687,
+  "local_order": 0.8822150644867668
+ },
+ "Jakalteko-NT": {
+  "clustering": 0.19486910413462158,
+  "local_order": 1.0242445891847076
+ },
+ "K'iche'-NT": {
+  "clustering": 0.12503769078242763,
+  "local_order": 0.9505189061092206
+ },
+ "Kabyle-NT": {
+  "clustering": 0.1277650557259123,
+  "local_order": 0.8082632301893364
+ },
+ "Kannada": {
+  "clustering": 0.4190975817337716,
+  "local_order": 0.3312585078225385
+ },
+ "Korean": {
+  "clustering": 0.49122333599207807,
+  "local_order": 0.282526088581148
+ },
+ "Latin": {
+  "clustering": 0.31210660515958205,
+  "local_order": 0.42236275593697425
+ },
+ "Latvian-NT": {
+  "clustering": 0.1511654781507442,
+  "local_order": 0.5964003308915798
+ },
+ "Lithuanian": {
+  "clustering": 0.35361884249350556,
+  "local_order": 0.4135355324187512
+ },
+ "Lukpa-NT": {
+  "clustering": 0.13713125256451375,
+  "local_order": 0.9415566492466713
+ },
+ "Malagasy": {
+  "clustering": 0.3513178719703076,
+  "local_order": 0.9366526559110218
+ },
+ "Malayalam": {
+  "clustering": 0.4334865738891461,
+  "local_order": 0.3381079322542657
+ },
+ "Mam-NT": {
+  "clustering": 0.18038284255154133,
+  "local_order": 0.9006527251246371
+ },
+ "Manx-PART": {
+  "clustering": 0.22939768628530954,
+  "local_order": 0.9176063487728673
+ },
+ "Maori": {
+  "clustering": 0.2254370804880237,
+  "local_order": 1.2802147195603175
+ },
+ "Marathi": {
+  "clustering": 0.32372034017170565,
+  "local_order": 0.4806415586980384
+ },
+ "Nahuatl-NT": {
+  "clustering": 0.17255632168047105,
+  "local_order": 0.8800953950246281
+ },
+ "Nepali": {
+  "clustering": 0.3862218218377144,
+  "local_order": 0.4450684787737773
+ },
+ "Norwegian": {
+  "clustering": 0.3089106712591746,
+  "local_order": 0.792995363309966
+ },
+ "Ojibwa-NT": {
+  "clustering": 0.23355247471287147,
+  "local_order": 0.42549292925869175
+ },
+ "Paite": {
+  "clustering": 0.3504931923450227,
+  "local_order": 0.7084659960892143
+ },
+ "Polish": {
+  "clustering": 0.30560360965137595,
+  "local_order": 0.5900041939708127
+ },
+ "Portuguese": {
+  "clustering": 0.318993497125604,
+  "local_order": 0.8621277350199819
+ },
+ "Potawatomi-PART": {
+  "clustering": 0.25606071646727385,
+  "local_order": 0.42401133241898314
+ },
+ "Q'eqchi'": {
+  "clustering": 0.3477644986973224,
+  "local_order": 1.178618071071719
+ },
+ "Quichua-NT": {
+  "clustering": 0.20331404246308488,
+  "local_order": 0.46612119560242393
+ },
+ "Romani-NT": {
+  "clustering": 0.18565055183975626,
+  "local_order": 0.9353746232106388
+ },
+ "Romanian": {
+  "clustering": 0.33100271296435724,
+  "local_order": 0.9437306535505641
+ },
+ "Russian": {
+  "clustering": 0.3176071049205058,
+  "local_order": 0.5662379721321756
+ },
+ "Serbian": {
+  "clustering": 0.26780104860265164,
+  "local_order": 0.591992929210901
+ },
+ "Shona": {
+  "clustering": 0.5480814652917173,
+  "local_order": 0.42712406176688456
+ },
+ "Shuar-NT": {
+  "clustering": 0.22083122158692234,
+  "local_order": 0.43087854771179446
+ },
+ "Slovak": {
+  "clustering": 0.29281251602530367,
+  "local_order": 0.6159715952240724
+ },
+ "Slovene": {
+  "clustering": 0.27946795544887637,
+  "local_order": 0.5795754908994007
+ },
+ "Somali": {
+  "clustering": 0.3537566563047377,
+  "local_order": 0.6600940837731649
+ },
+ "Spanish": {
+  "clustering": 0.322632739695206,
+  "local_order": 0.9787067545789524
+ },
+ "Swahili-NT": {
+  "clustering": 0.19319439778824354,
+  "local_order": 0.5332602691817454
+ },
+ "Swedish": {
+  "clustering": 0.3047924054815372,
+  "local_order": 0.7748620570756868
+ },
+ "Syriac-NT": {
+  "clustering": 0.16893495804323927,
+  "local_order": 0.4196432380431294
+ },
+ "Tachelhit-NT": {
+  "clustering": 0.2064980382444799,
+  "local_order": 0.3357178215306178
+ },
+ "Tagalog": {
+  "clustering": 0.28244016751967366,
+  "local_order": 1.1708026436611263
+ },
+ "Telugu": {
+  "clustering": 0.4279703136104339,
+  "local_order": 0.23268507798881455
+ },
+ "Thai": {
+  "clustering": 0.7519661062710739,
+  "local_order": 0.09411243020667284
+ },
+ "Tuareg-PART": {
+  "clustering": 0.40853892593396157,
+  "local_order": 0.5892719626864069
+ },
+ "Turkish": {
+  "clustering": 0.4976269904830068,
+  "local_order": 0.26289248519829367
+ },
+ "Ukranian-NT": {
+  "clustering": 0.13829189763773558,
+  "local_order": 0.5747796498805977
+ },
+ "Uma-NT": {
+  "clustering": 0.18773489469302365,
+  "local_order": 0.782893597217571
+ },
+ "Uspanteco-NT": {
+  "clustering": 0.20141442882450236,
+  "local_order": 1.3018676348427762
+ },
+ "Vietnamese": {
+  "clustering": 0.32723067919406257,
+  "local_order": 1.004226026986006
+ },
+ "Wolaytta-NT": {
+  "clustering": 0.21924152766343935,
+  "local_order": 0.5737459759596795
+ },
+ "Wolof-NT": {
+  "clustering": 0.15938867389677416,
+  "local_order": 0.9358206386792103
+ },
+ "Xhosa": {
+  "clustering": 0.5291572910491505,
+  "local_order": 0.31429232315866895
+ },
+ "Zarma": {
+  "clustering": 0.2954711313700786,
+  "local_order": 0.9838877484555146
+ },
+ "Zulu-NT": {
+  "clustering": 0.17705638002847163,
+  "local_order": 0.30124627992174213
+ }
+}

@@ -317,6 +317,7 @@ def words_box(f, toks):
     if rel:
         def t(g):
             x = title_of(next(q for q in meta if q['folio'] == g))[0]
+            x = re.sub(r'\s*\(([^()]*)\)', r'، \1', x) if x else x
             return f'<span class="eva">{E(g)}</span>' + (f' ({E(x)})' if x else '')
         h += '<p><b>صفحات قريبة منها في المفردات:</b> ' + '، '.join(t(g) for g in rel) + '</p>'
     return f'<div class="box"><h4>الكلمات</h4>{h}</div>' if h else ''

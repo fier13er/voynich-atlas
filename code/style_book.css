@@ -111,3 +111,47 @@ table.fake td.vv { color: #b5651d; font-weight: bold; }
 .fig.tb { break-inside: auto; }
 .fig.tb thead { display: table-header-group; }
 .fig.tb tr { break-inside: avoid; }
+
+/* image page with notes beside the picture */
+.pside { display: grid; grid-template-columns: 118mm 1fr; gap: 4mm; align-items: start; margin-top: 1mm; }
+.plate.side { width: 118mm; height: 168mm; margin: 0; }
+.plate.side.short { width: 112mm; height: 150mm; }
+.sidec { display: flex; flex-direction: column; gap: 2.4mm; }
+.sn { background: #fffdf7; border: 0.3mm solid #e0d2b2; border-right: 1.2mm solid var(--sc); border-radius: 1.4mm; padding: 1.8mm 2.4mm; }
+.sn h4 { font-family: 'Noto Kufi Arabic'; font-weight: 700; font-size: 8.8pt; color: var(--sc); margin: 0 0 0.8mm; }
+.sn p { margin: 0; font-size: 9pt; line-height: 1.55; text-align: justify; }
+.sn.fact { background: #f6efe0; }
+.sn.nums ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1mm 2mm; }
+.sn.nums li { font-size: 8.4pt; line-height: 1.35; background: #f3ead6; border-radius: 1mm; padding: 1mm 1.4mm; }
+.sn.nums li b { display: block; font: 700 13pt 'EB Garamond', serif; color: var(--sc); }
+/* what is special about this page */
+.dbox { margin-top: 2.4mm; background: #fffdf7; border: 0.35mm solid #d9c59c; border-radius: 1.6mm; padding: 2mm 3mm 1.6mm; break-inside: avoid; }
+.dbox h4 { font-family: 'Noto Kufi Arabic'; font-weight: 700; color: var(--sc); font-size: 10pt; margin: 0 0 1.4mm; }
+.dbox h5 { font-family: 'Noto Kufi Arabic'; font-weight: 600; font-size: 8.2pt; color: #6b5536; margin: 1.4mm 0 0.6mm; }
+.dgrid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3mm; }
+.dcol p { margin: 0; font-size: 8.6pt; line-height: 1.5; }
+.dtab { width: 100%; border-collapse: collapse; font-size: 8.2pt; }
+.dtab th { font-family: 'Noto Kufi Arabic'; font-weight: 600; font-size: 7.4pt; color: #6b5536; border-bottom: 0.3mm solid #d9c59c; padding: 0.6mm 1mm; text-align: right; }
+.dtab td { border-bottom: 0.2mm dotted #e3d6b8; padding: 0.7mm 1mm; vertical-align: middle; }
+.dtab td.vgc { font-family: 'Fairfax EVA HD'; font-size: 13pt; direction: ltr; text-align: left; color: #4a3720; white-space: nowrap; }
+.dtab td.evs { font-family: 'DejaVu Sans Mono', monospace; font-size: 7.4pt; direction: ltr; text-align: left; color: #3d2f1f; white-space: nowrap; }
+.dsm { font-size: 7.8pt !important; color: #6b5536; margin-top: 0.6mm !important; }
+.dbar { display: grid; grid-template-columns: 27mm 1fr 10mm; align-items: center; gap: 1.5mm; font-size: 7.8pt; margin: 0.6mm 0; }
+.dtrack { height: 3mm; background: #efe6d3; border-radius: 1mm; overflow: hidden; }
+.dtrack i { display: block; height: 100%; background: var(--sc); }
+.dbar.avg .dtrack i { background: #b9a57f; }
+.dbar b { font: 700 9pt 'EB Garamond', serif; text-align: left; direction: ltr; }
+.dwarn { margin: 1.6mm 0 0; font-size: 8pt; color: #7b2437; background: #f8ecea; border-radius: 1mm; padding: 1mm 2mm; }
+.plain { margin: 3mm 0; background: #eef3ea; border-right: 1.4mm solid #3f6a37; border-radius: 1.4mm; padding: 2.2mm 3.2mm; font-size: 10.2pt; line-height: 1.7; break-inside: avoid; }
+.plain b { color: #2f5228; font-family: 'Noto Kufi Arabic'; font-size: 9.5pt; }
+.lead2 { font-size: 11pt; line-height: 1.8; background: #f6efe0; border-radius: 1.6mm; padding: 2.4mm 3.4mm; }
+p.center { text-align: center; }
+.big-ar { font-size: 16pt; letter-spacing: 1mm; color: #7b2437; }
+/* keep the abstract and the contents on one page each */
+.abstract { font-size: 10.4pt; line-height: 1.45; padding-top: 6mm; }
+.abstract h2 { margin-bottom: 4mm; }
+.abstract p { margin-bottom: 2.2mm; }
+.toc li { margin-bottom: 1.4mm; font-size: 12.4pt; }
+.toc li.sub { margin-bottom: 0.8mm; font-size: 10.6pt; }
+.toc .opener { padding-top: 0; }
+.sumtab td:first-child { font-weight: 600; }

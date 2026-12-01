@@ -1,0 +1,228 @@
+{
+ "n_hypotheses": 3980,
+ "n_languages": 796,
+ "restarts": 5,
+ "train_tokens": 3000,
+ "test_tokens": 3000,
+ "part1": {
+  "voynich": {
+   "best_language": "Latin",
+   "found_loose": 0.885,
+   "sample_decoded": [
+    "msiimn",
+    "aiean",
+    "reciesn",
+    "deed",
+    "ad",
+    "sed",
+    "eciin",
+    "satn",
+    "retete",
+    "red",
+    "siin",
+    "satd"
+   ],
+   "sample_source": [
+    "TdeeTy",
+    "SeoPy",
+    "qoteody",
+    "Koor",
+    "ar",
+    "Cor",
+    "oteey",
+    "daNn",
+    "qokomo",
+    "sor",
+    "Ceey",
+    "dair"
+   ]
+  },
+  "fake": {
+   "best_language": "Latin",
+   "found_loose": 0.845,
+   "sample_decoded": [
+    "mtm",
+    "aeraism",
+    "aiedurur",
+    "etiim",
+    "arim",
+    "rr",
+    "saiism",
+    "aim",
+    "etisuraem",
+    "aes",
+    "dm",
+    "surm"
+   ],
+   "sample_source": [
+    "yky",
+    "SolCedy",
+    "Ceopalal",
+    "okeey",
+    "CKey",
+    "ll",
+    "dCeedy",
+    "Cey",
+    "okedamSor",
+    "Cod",
+    "Ty",
+    "daNn"
+   ]
+  },
+  "control_latin_cipher": {
+   "best_language": "Latin",
+   "found_loose": 0.74,
+   "sample_decoded": [
+    "inurteres",
+    "miriserue",
+    "temuraun",
+    "em",
+    "ruanus",
+    "nitemeius",
+    "emtnessus",
+    "suicessesus",
+    "sumus",
+    "ieiura",
+    "urte",
+    "ea"
+   ],
+   "sample_source": [
+    "dKCifkisn",
+    "ldPdpkqCs",
+    "fklCiNCK",
+    "sa",
+    "qCSKCp",
+    "KdfklkoCn",
+    "samKsnnCp",
+    "nCdyknnkpCp",
+    "nClCp",
+    "okoCiN",
+    "Cifs",
+    "sN"
+   ]
+  }
+ },
+ "B": {
+  "max_window": 0.16161616161616163,
+  "p99_window": 0.08080808080808081,
+  "median_strict": 0.04052098408104197,
+  "max_strict": 0.24565846599131694,
+  "n_window_ge_0_5": 0
+ },
+ "fake": {
+  "max_window": 0.16161616161616163,
+  "p99_window": 0.07,
+  "median_strict": 0.048183556405353725,
+  "max_strict": 0.2841300191204589,
+  "n_window_ge_0_5": 0
+ },
+ "B_beats_fake_share": 0.16934673366834171,
+ "control": {
+  "train_strict": [
+   0.571320469163829,
+   0.571320469163829,
+   0.571320469163829,
+   0.571320469163829,
+   0.571320469163829
+  ],
+  "B_strict": [
+   0.5469219219219219,
+   0.5469219219219219,
+   0.5469219219219219,
+   0.5469219219219219,
+   0.5469219219219219
+  ],
+  "B_window": [
+   0.36363636363636365,
+   0.36363636363636365,
+   0.36363636363636365,
+   0.36363636363636365,
+   0.36363636363636365
+  ],
+  "B_pairs": [
+   0.10203401133711237,
+   0.10203401133711237,
+   0.10203401133711237,
+   0.10203401133711237,
+   0.10203401133711237
+  ]
+ },
+ "invented": {
+  "B_known": 0.7103333333333334,
+  "fake_known": 0.664,
+  "B_pairs": 0.050683561187062354,
+  "fake_pairs": 0.028342780926975657
+ },
+ "top": [
+  {
+   "lang": "Inoke-Yate",
+   "B_window": 0.16161616161616163,
+   "fake_window": 0.16161616161616163,
+   "B_strict": 0.24565846599131694,
+   "fake_strict": 0.2841300191204589
+  },
+  {
+   "lang": "Mi’kmaq",
+   "B_window": 0.12121212121212122,
+   "fake_window": 0.10101010101010101,
+   "B_strict": 0.16063675832127353,
+   "fake_strict": 0.20191204588910133
+  },
+  {
+   "lang": "Chinantec, Sochiapam",
+   "B_window": 0.12121212121212122,
+   "fake_window": 0.04040404040404041,
+   "B_strict": 0.07959479015918958,
+   "fake_strict": 0.09216061185468451
+  },
+  {
+   "lang": "Usan",
+   "B_window": 0.12121212121212122,
+   "fake_window": 0.04040404040404041,
+   "B_strict": 0.0788712011577424,
+   "fake_strict": 0.09751434034416825
+  },
+  {
+   "lang": "Triqui, Copala",
+   "B_window": 0.10101010101010101,
+   "fake_window": 0.020202020202020204,
+   "B_strict": 0.0886396526772793,
+   "fake_strict": 0.0994263862332696
+  },
+  {
+   "lang": "dao",
+   "B_window": 0.10101010101010101,
+   "fake_window": 0.04040404040404041,
+   "B_strict": 0.07489146164978293,
+   "fake_strict": 0.06577437858508604
+  },
+  {
+   "lang": "Baeggu",
+   "B_window": 0.10101010101010101,
+   "fake_window": 0.04040404040404041,
+   "B_strict": 0.05824891461649783,
+   "fake_strict": 0.07418738049713193
+  },
+  {
+   "lang": "Tairora, South",
+   "B_window": 0.10101010101010101,
+   "fake_window": 0.04040404040404041,
+   "B_strict": 0.07850940665701882,
+   "fake_strict": 0.10019120458891013
+  },
+  {
+   "lang": "Nyindrou",
+   "B_window": 0.10101010101010101,
+   "fake_window": 0.08080808080808081,
+   "B_strict": 0.08827785817655572,
+   "fake_strict": 0.12390057361376673
+  },
+  {
+   "lang": "K’iche’",
+   "B_window": 0.10101010101010101,
+   "fake_window": 0.04040404040404041,
+   "B_strict": 0.09008683068017366,
+   "fake_strict": 0.09904397705544933
+  }
+ ]
+}

@@ -23,6 +23,7 @@ def ev(w):
     return f'<span class="eva">{E(w)}</span>'
 def fref(g):
     t = title_of(next(q for q in meta if q['folio'] == g))[0]
+    t = re.sub(r'\s*\(([^()]*)\)', r'، \1', t) if t else t      # no parentheses inside parentheses
     return ev(g) + (f' ({E(t)})' if t else '')
 
 # ---------------------------------------------------------------- zodiac data
@@ -115,13 +116,13 @@ def letters_notes(f):
     out = []
     if st['over']:
         g, r = st['over'][0]
-        out.append(f'أكثر حرف يميّز هذه الصفحة: {ev(g)}، يظهر هنا {r:.1f} ضعف معدله في المخطوطة.')
+        out.append(f'أكثر حرف يميّز هذه الصفحة: {ev(g)}، ومعدله هنا {r:.1f} مرة قدر معدله في المخطوطة كلها.')
     if st['pf_all']:
         sh = 100 * st['pf_first'] / st['pf_all']
         out.append(f'حروف المشنقة p وf: {st["pf_all"]}، منها {sh:.0f}٪ في أول سطر من فقراتها.')
     if st['linit'] and st['lfin']:
         out.append(f'يبدأ السطر غالباً بـ {ev(st["linit"][0][0])} وينتهي بـ {ev(st["lfin"][0][0])}.')
-    out.append(f'متوسط طول الكلمة {st["mean_wl"]:.1f} حرف (المخطوطة كلها {MS_MEAN_WL:.1f}).')
+    out.append(f'متوسط طول الكلمة {st["mean_wl"]:.1f} من الحروف (والمخطوطة كلها {MS_MEAN_WL:.1f}).')
     return ''.join(f'<li>{x}</li>' for x in out)
 
 # ---------------------------------------------------------------- the writer's message (one line)

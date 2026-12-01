@@ -290,11 +290,11 @@ res['m_line_end'] = {'end': m_end(lines_all), 'ci': bootstrap(m_end, lines_all, 
 # zodiac ot/ok
 zl = [w for f, ls in L_tok.items() if SEC.get(f) == 'Z' for w in ls]
 txt_all = [w for v in T_tok.values() for w in v]
-share = sum(1 for w in zl if w[:2] in ('ot', 'ok')) / len(zl)
-se = math.sqrt(share * (1 - share) / len(zl))
+share = sum(1 for w in zl if w[:2] in ('ot', 'ok')) / max(len(zl), 1)   # (a transcription without zodiac labels gives 0)
+se = math.sqrt(share * (1 - share) / max(len(zl), 1))
 base = sum(1 for w in txt_all if w[:2] in ('ot', 'ok')) / len(txt_all)
 zt = [w for f, v in T_tok.items() if SEC.get(f) == 'Z' for w in v]
-base_z = sum(1 for w in zt if w[:2] in ('ot', 'ok')) / len(zt)
+base_z = sum(1 for w in zt if w[:2] in ('ot', 'ok')) / max(len(zt), 1)
 res['zodiac_otok'] = {'share': share, 'ci': [share - 1.96 * se, share + 1.96 * se], 'n': len(zl), 'text_share': base, 'zodiac_text_share': base_z}
 # herbal vs pharma similarity CI (section vectors from bootstrapped pages)
 def sec_cos(h, p):

@@ -4,7 +4,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'out'); LEVP = f'{OUT}/levels.json'
 extra = sys.argv[1:]
 lev = json.load(open(LEVP)) if os.path.exists(LEVP) else {}
-for rnd in range(8):
+for rnd in range(12):
     subprocess.run(['python3', '-I', os.path.join(HERE, 'build_book.py'), os.path.join(ROOT, 'data'), OUT] + extra, check=True, env=dict(os.environ))
     dom = subprocess.run(['timeout', '400', 'google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--allow-file-access-from-files',
                           '--virtual-time-budget=60000', '--dump-dom', f'file://{OUT}/voynich_book.html'], capture_output=True, text=True).stdout
@@ -13,16 +13,52 @@ for rnd in range(8):
     if not over:
         break
     for f in over:
-        if f.startswith('A-') and lev.get('P-' + f[2:], 0) == 0:
-            lev['P-' + f[2:]] = 1; continue          # image page: drop the enlargement / detail strip first
-        if f.endswith('#2') and lev.get('D-' + f[:-2], 0) == 0:
-            lev['D-' + f[:-2]] = 1; continue         # second page of a split: drop the detail strip first
-        base = f[2:] if f.startswith('S-') else f.split('#')[0]
-        if not f.startswith('A-') and lev.get('X-' + base, 0) < 2:
-            lev['X-' + base] = lev.get('X-' + base, 0) + 1   # shrink, then drop, the optional filler block first
+        if f.startswith('A-'):
+            if lev.get('P-' + f[2:], 0) == 0:
+                lev['P-' + f[2:]] = 1           # image page: drop the enlargement / detail strip first
+            else:
+                lev[f] = lev.get(f, 0) + 1
+            continue
+        if f.endswith('#2'):
+            if lev.get('D-' + f[:-2], 0) == 0:
+                lev['D-' + f[:-2]] = 1          # second page of a split fold-out: drop the detail strip first
+            else:
+                lev[f] = lev.get(f, 0) + 1
+            continue
+        if f.endswith('#b'):                    # second analysis page: shrink the filler, then trim
+            base = f[:-2]
+            if lev.get('X-' + base, 0) < 2:
+                lev['X-' + base] = lev.get('X-' + base, 0) + 1
+            else:
+                lev[f] = lev.get(f, 0) + 1
+            continue
+        if f.startswith('S-'):
+            base = f[2:]
+            if lev.get('X-' + base, 0) < 2:
+                lev['X-' + base] = lev.get('X-' + base, 0) + 1
+            else:
+                lev[f] = lev.get(f, 0) + 1
+                if lev[f] == 1:
+                    lev['X-' + base] = 0        # page now splits in two: give the filler another chance on page 2
+            continue
+        if lev.get('S-' + f, 0) >= 1:           # first page of a split fold-out
+            if lev.get('X-' + f, 0) < 2:
+                lev['X-' + f] = lev.get('X-' + f, 0) + 1
+            else:
+                lev[f] = lev.get(f, 0) + 1
+            continue
+        # analysis page of an ordinary folio
+        if not lev.get('B2-' + f, 0):
+            if lev.get('X-' + f, 0) < 2:
+                lev['X-' + f] = lev.get('X-' + f, 0) + 1
+            elif lev.get(f, 0) < 1:
+                lev[f] = 1
+            else:
+                lev['B2-' + f] = 1; lev[f] = 0; lev['X-' + f] = 0   # run the analysis over two pages
+            continue
+        if lev.get('E-' + f, 0) == 0:
+            lev['E-' + f] = 1                   # first analysis page: drop the detail strip first
         else:
             lev[f] = lev.get(f, 0) + 1
-            if f.startswith('S-') and lev[f] == 1:
-                lev['X-' + base] = 0                  # page now splits in two: give the filler another chance on page 2
     json.dump(lev, open(LEVP, 'w'))
 print('levels', {k: v for k, v in lev.items() if v})

@@ -6,3 +6,10 @@
 - Page images: Beinecke Rare Book & Manuscript Library, Yale University (digital facsimile of MS 408) — check terms of use before redistribution.
 - Fonts (SIL OFL): Amiri, Noto Naskh Arabic, Noto Kufi Arabic, Reem Kufi, EB Garamond (github.com/google/fonts); Fairfax EVA HD (github.com/kreativekorp/voynich-unicode).
 - Latin manuscripts with their original line breaks (line test): HTR-United, CREMMA Medieval LAT, ALTO ground truth, 12th–16th c. https://github.com/HTR-United/CREMMA-Medieval-LAT (transcription guidelines: Pinche 2022, HAL hal-03697382). Only the XML files are needed: `git clone --filter=blob:none --sparse ...` then `git sparse-checkout set --no-cone '*.xml'`, into `ext/cremma`.
+- Living languages (one translation per language, 835 used): eBible corpus https://github.com/BibleNLP/ebible (into `ext4/ebible`; licences per translation in its `metadata/licences.tsv`)
+- Ancient Greek, Gothic, Old Church Slavonic, Classical Armenian, Latin: PROIEL treebank https://github.com/proiel/proiel-treebank
+- Old Norse: https://github.com/cltk/old_norse_texts_heimskringla ; Middle High German: https://github.com/cltk/middle_high_german_texts
+- Classical Chinese (characters as units): https://github.com/cltk/chinese_text_cbeta_01
+- Linear A (signs as units): https://github.com/mwenge/lineara.xyz ; Etruscan: https://github.com/GianlucaVico/Larth-Etruscan-NLP
+- Naibbe cipher (Greshko 2025), reference implementation and sample ciphertext: https://github.com/greshko/naibbe-cipher
+- Second transcription: Friedman First Study Group readings (`;F`) are in the same interlinear file from github.com/mzattera/v4j.
