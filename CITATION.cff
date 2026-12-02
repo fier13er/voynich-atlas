@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis - reproducibility package"
+authors:
+  - family-names: "Al-Makki"
+    given-names: "Al-Hussain bin Ali"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/fier13er/voynich-atlas"
+keywords:
+  - Voynich manuscript
+  - Beinecke MS 408
+  - computational palaeography
+  - cryptanalysis
+  - blind testing
+  - preregistration

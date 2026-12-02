@@ -1,0 +1,9 @@
+{
+  "title": "The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis - reproducibility package",
+  "upload_type": "software",
+  "creators": [{"name": "Al-Makki, Al-Hussain bin Ali"}],
+  "description": "Code, results and preregistration behind the book 'The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis' (Arabic, 2026). Statistical tests of Beinecke MS 408 against known writing systems, with positive controls, meaningless imitations, a blind test on synthetic manuscripts, replication on independent transcriptions, preregistered decoding and image tests, and a public challenge ciphertext. No translation of the manuscript is claimed.",
+  "keywords": ["Voynich manuscript", "Beinecke MS 408", "computational palaeography", "cryptanalysis", "blind testing", "preregistration"],
+  "language": "eng",
+  "access_right": "open"
+}
