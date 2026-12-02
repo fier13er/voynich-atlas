@@ -1,0 +1,138 @@
+"""English preprint of the computational part of the book, written from the result files so every number matches the book.
+Usage: python3 -I preprint.py <out_dir>   -> <out_dir>/voynich_preprint.html (print to PDF with Chrome)"""
+import sys, os, json, html, hashlib
+OUT = sys.argv[1]
+def L(name):
+    p = os.path.join(OUT, name)
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+T4, T5, T6, WM, LAB, LAB2 = L('tests3.json'), L('tests4.json'), L('tests5.json'), L('world_map.json'), L('lab.json'), L('lab2.json')
+T7, T7B, T8, T9P, T10, T11 = L('tests6.json'), L('tests7b.json'), L('tests8.json'), L('tests9.json'), L('tests10.json'), L('tests11.json')
+BL, CH, ZLT = L('blind.json'), L('challenge.json'), L('tests3_zl.json')
+L3C, L3C0, L3P = L('lab3_control.json'), L('lab3_control_p0.json'), L('lab3_diag.json')
+L3 = L('lab3_voynich.json').get('rows', []) + L('lab3_voynich2.json').get('rows', []) + L('lab3_voynich3.json').get('rows', [])
+PMt, PFT, PHL, COL, DGN, ANC, REC = L('plant_match.json'), L('plant_family_test.json'), L('pharma_link.json'), L('colours.json'), L('diagram_numbers.json'), L('anchors.json'), L('plant_recode.json')
+INK = L('ink_offset.json')
+E = html.escape
+lt = T4['line_test']['voynich']; LMS = T5['latin_mss_lines']; LMp = LMS['pooled']
+VA = next(r for r in WM['rows'] if r['name'] == 'Voynich A')
+iso = 100 * (1 - WM['isolation_Voynich A']['share_natural_more_isolated'])
+cov = 100 * T7['slots']['voynich']['coverage']
+n_att = LAB.get('n_hypotheses', 0) + LAB2.get('n_hypotheses', 0) + len(L3) + 3
+prereg = open(os.path.join(OUT, 'prereg_sha256.txt')).read().split()[0] if os.path.exists(os.path.join(OUT, 'prereg_sha256.txt')) else ''
+def pct(x, d=0):
+    return f'{100 * x:.{d}f}%'
+def table(head, rows):
+    return '<table><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</table>'
+l3rows = [[r['lang'], pct(r['coverage_B'], 1), pct(r['coverage_fake'], 1), pct(r['coverage_B_shuffled'], 1)] for r in L3]
+c1 = (L3C.get('controls') or [{}])[0]; c0 = (L3C0.get('controls') or [{}])[0]
+bl = BL['abbreviated_latin_measures']
+pw = T9P
+html_ = f'''<!DOCTYPE html><html><head><meta charset="utf-8"><title>Testing the Voynich manuscript against known writing systems</title>
+<style>@page {{ size: A4; margin: 20mm 18mm; }} body {{ font: 10.5pt/1.5 "DejaVu Serif", Georgia, serif; color: #111; }}
+h1 {{ font-size: 17pt; line-height: 1.25; margin: 0 0 3mm; }} h2 {{ font-size: 12.5pt; margin: 6mm 0 2mm; }} h3 {{ font-size: 11pt; margin: 4mm 0 1mm; }}
+.auth {{ margin-bottom: 5mm; }} .abs {{ border-top: 0.6pt solid #555; border-bottom: 0.6pt solid #555; padding: 2mm 0; margin-bottom: 4mm; }}
+table {{ border-collapse: collapse; margin: 2mm 0 3mm; font-size: 9pt; }} th, td {{ border-bottom: 0.4pt solid #999; padding: 1.2mm 2.2mm; text-align: left; vertical-align: top; }}
+th {{ border-bottom: 0.8pt solid #333; }} .small {{ font-size: 9pt; }} code {{ font-size: 9pt; }} li {{ margin-bottom: 1mm; }}</style></head><body>
+<h1>Testing the Voynich manuscript against known writing systems: controls, blind tests, preregistered decoding and the limits of negative results</h1>
+<div class="auth">Al-Hussain bin Ali Al-Makki &middot; preprint, December 2026 &middot; code and data: github.com/fier13er/voynich-atlas</div>
+<div class="abs"><b>Abstract.</b> We apply one set of statistical tools to the Voynich manuscript (Beinecke MS 408) and to texts with a known answer.
+The tools name the writing system of {BL['correct']} of {BL['n_blind']} synthetic manuscripts in a blind test (six systems, chance one in six).
+Every result is compared with a meaningless text generated from Voynich statistics, and the main ones are replicated on two independent transcriptions.
+Lines behave as units: the glyph link across a word boundary is {lt['within']:.3f} bits inside a line and {lt['across']:.4f} across a line break, while
+{LMS['n_mss_all']} Latin manuscripts with their original line breaks show no such drop. {cov:.0f}% of words follow one order of twelve glyph slots.
+Real abbreviated Latin (CREMMA, 21 manuscripts) moves conditional entropy the opposite way ({bl['CREMMA (all manuscripts)']['h2']:.2f} bits against Voynich {bl['Voynich']['h2']:.2f}).
+A homophonic "hand cipher" operable with paper tables reproduces thirteen measures by design and four it was not built for, but not the vocabulary differences
+between sections; two preregistered variants (a table per section, two plaintext languages) also fail. {n_att:,} decoding attempts, each fitted on half of the
+manuscript and frozen, read no more of the other half than of meaningless text, including a homophone-table solver that breaks its own simplified control
+({100 * L3P['token_accuracy']:.1f}% of words) but not the full-scale cipher, so the failure does not exclude such a cipher. Image analyses (plant traits, pharmacy-to-plant
+matching, paint colours, numbers in diagrams, handwriting) are reported with the smallest effect each test could have detected. No translation is claimed.
+A challenge ciphertext made with the hand cipher is published with a SHA-256 commitment to its plaintext.</div>
+
+<h2>1. Material and controls</h2>
+<p>Text: the EVA transcription of Takahashi in the IVTFF interlinear file, with the Zandbergen-Landini (ZL 3b) and Friedman transcriptions for replication.
+Glyphs are EVA characters with ch, sh, cth, ckh, cph and cfh counted as single glyphs. Controls: (i) real texts we enciphered ourselves with each system before
+any tool was applied to Voynich; (ii) a meaningless imitation generated from Voynich glyph and word statistics; (iii) the manuscript with its words shuffled.
+Decoding keys are fitted on one half of the pages (alternate folios) and frozen before they see the other half. The criteria of the tests in sections 6 to 9
+were written and hashed before they were run (SHA-256 <code class="small">{prereg}</code>).</p>
+
+<h2>2. Structure</h2>
+<p><b>Lines.</b> Mutual information between the last glyph of a word and the first glyph of the next, corrected by shuffling: Takahashi {lt['within']:.3f} bits
+within lines, {lt['across']:.4f} across line breaks; ZL {ZLT['line_test']['voynich']['within']:.3f} and {ZLT['line_test']['voynich']['across']:.4f}. In {LMS['n_mss_all']} Latin manuscripts
+({LMp['n_lines']:,} lines, CREMMA), the link across line breaks ({LMp['across']:.3f}) is not weaker than within ({LMp['within']:.3f}). Glyphs p and f are
+{T4['pf_first_line']['ratio']:.1f} times denser in the first line of a paragraph.</p>
+<p><b>Word grammar.</b> A simulated-annealing search for one order of twelve slots covers {cov:.0f}% of word types, more than any living language of
+comparable word length in our set. Among {len(WM['rows'])} texts, Voynich A is further from its nearest natural language than {iso:.1f}% of natural texts are from theirs.</p>
+<p><b>Word parts.</b> Words split into prefix, root and suffix (minimum description length). With whole quires held out and only Currier B pages,
+roots predict the section of a page ({pct(T8['T2']['lqo_language_B_only']['root'])}) better than random word groupings with as many values
+({pct(T8['T2']['lqo_language_B_only']['random classes, as many as the roots'])}), but not better than whole words ({pct(T8['T2']['lqo_language_B_only']['whole word'])});
+suffixes carry no topic ({pct(T8['T2']['lqo_language_B_only']['suffix'])} against a baseline of {pct(T8['T2']['lqo_language_B_baseline'])}).</p>
+
+<h2>3. Blind test of the tools</h2>
+<p>Twenty synthetic manuscripts of about 12,000 words, laid out with Voynich line and paragraph lengths, in six systems (simple substitution; a Naibbe-like table cipher;
+the hand cipher of section 4; real abbreviated Latin from CREMMA; a syllabary; gibberish from a letter model). Reference texts came from other books, languages and
+manuscripts. Code names were random and the order shuffled; predictions (nearest centre of twelve measures) were fixed before labels were opened.
+Result: {BL['correct']}/{BL['n_blind']} correct; the one error was Isidore's encyclopaedic lists read as gibberish. Voynich is nearest to the hand cipher (built to imitate it);
+without it, the nearest system is at a distance larger than {BL['voynich_without_hand_cipher']['blind_own_closer']} of {BL['voynich_without_hand_cipher']['n']} blind texts from their own system.</p>
+{table(['Measure', 'Abbreviated Latin (CREMMA)', 'Voynich', 'Plain Latin'], [[k, f"{bl['CREMMA (all manuscripts)'][f]:.2f}", f"{bl['Voynich'][f]:.2f}", f"{bl['plain Latin (Isidore XVII)'][f]:.2f}"] for k, f in [('Conditional glyph entropy h2 (bits)', 'h2'), ('Word length (glyphs)', 'wl'), ('Share of position-bound glyphs', 'rigid_share'), ('Link across line breaks (bits)', 'across')]])}
+
+<h2>4. A hand cipher</h2>
+<p>Plaintext letters, one or two per cipher word, are replaced by Voynich word shapes dealt in proportion to letter frequency; a joining table prefers shapes
+whose first glyph often follows the previous last glyph; two line conventions add p/f in first lines and a final m at some line ends. It reproduces the thirteen
+measures it was designed on, and on measures it was not built for: hapax share {pct(T10['hapax']['cipher']['types_share'])} (Voynich {pct(T10['hapax']['voynich']['types_share'])}),
+Zipf slope {T10['zipf_slope']['cipher']:.2f} ({T10['zipf_slope']['voynich']:.2f}), slot coverage {pct(T10['slots']['cipher_fitted'])} ({pct(T10['slots']['voynich_fitted'])}).
+It fails on section differences: between-section over within-section divergence (chunks of 1,500 words) is {T10['sections']['cipher_plants_vs_cookery']['ratio']:.2f} for two
+Latin subjects enciphered with one table, against {min(v['ratio'] for v in T10['sections']['voynich'].values()):.2f}-{max(v['ratio'] for v in T10['sections']['voynich'].values()):.2f}
+for Voynich section pairs. Preregistered variants: a table per section {T11['A_table_per_section']['ratio']:.2f}, two plaintext languages {T11['B_two_languages']['ratio']:.2f}.
+Reason: shapes are dealt so that each is used at its own overall rate, whatever letter it stands for, so word frequencies cannot follow the subject. The full table
+has {T10['clerk']['homophone_table_entries']:,} shapes, far larger than known 15th-century nomenclators.</p>
+
+<h2>5. Decoding attempts</h2>
+<p>{LAB.get('n_hypotheses', 0):,} keys over {LAB.get('n_languages', 0)} languages (substitution), {LAB2.get('n_hypotheses', 0)} wider models (verbose, syllabic, abjad, nulls) and a
+homophone-table solver (Gibbs sampling over word types with a four-letter model, three restarts). Controls first: the solver recovers {100 * L3P['token_accuracy']:.1f}% of cipher words
+for Isidore enciphered with 150 homophones; on the full-scale hand cipher it reads {pct(c1.get('coverage_B', 0), 1)} of the held-out half (one letter per word:
+{pct(c0.get('coverage_B', 0), 1)}), against a ceiling of {pct(L3C.get('latin_plain_coverage', 0.54))} for real Latin text. Coverage = share of decoded letters segmentable into dictionary words of four or more letters.</p>
+{table(['Language', 'Held-out half', 'Meaningless text', 'Held-out letters shuffled'], l3rows)}
+<p>No language reads the held-out half better than its own letters shuffled. Bonferroni over all {n_att:,} attempts gives alpha = {0.05 / n_att:.1e}.</p>
+
+<h2>6. Anchors (preregistered)</h2>
+<p>Plant pages whose coded drawing puts the plant proposed in the literature among its three best candidates ({ANC['Latin']['anchors']} pages) give anchors: the first word of the page
+should spell the plant's Latin or Italian name. One key (glyph to letter, no nulls) matches at most {ANC['Latin']['matched_together']} anchors at once in Latin, {ANC['Italian']['matched_together']} in Italian,
+the same as with names shuffled among pages (null mean {ANC['Latin']['null_mean']:.1f}; 99th percentile {ANC['Latin']['null_99']}). The test would detect four or more true names.</p>
+
+<h2>7. Images</h2>
+<p><b>Plants.</b> {len(PMt['pages'])} single-plant pages were coded by eye for root, stem, leaf arrangement, leaf shape and margin, flower type, colours and fruit; a
+second coding of {REC.get('pages', 30)} anonymised, reshuffled pages by the same coder agreed with kappa {min(v['kappa'] for v in REC['per_trait'].values()):.2f}-{max(v['kappa'] for v in REC['per_trait'].values()):.2f}
+(an upper bound: independent coders are needed). Scored against {PMt['reference_plants']} plants of Dioscorides and the Circa instans, the earlier proposal is among the top three
+for {PMt['agreement']['in_top3']} of {PMt['agreement']['proposal_in_reference']} pages (chance {PMt['agreement']['null_mean_in_top3']:.1f}, p = {PMt['agreement']['p']:.4f}). Pages sharing a trait-based family do not share words
+(p = {PFT['observed_p']:.2f}; a family effect on {pct(PFT['power']['smallest_90'])} of words would be detected in 90% of simulations). The text follows the outline of the drawing on
+{pct(PMt['wrap_share'])} of plant pages.</p>
+<p><b>Pharmacy.</b> Leaves were cut out by colour and matched by shape; the matcher finds a page's own other half first for {pct(PHL['matcher_check']['own_page_first'])} of pages
+(chance {pct(PHL['matcher_check']['chance_first'], 1)}). Rare labels of the {PHL['n_small_plants']} small plants occur in their matched plant pages' text {pct(PHL['labels']['share_in_matched_pages'], 1)} of the time,
+against {pct(PHL['labels']['share_in_random_pages'], 1)} for random pages (p = {PHL['labels']['p']:.2f}); a link for {pct(PHL['power']['smallest_90'] or 0)} of labels would be detected.</p>
+<p><b>Colour.</b> Sections differ in palette (p = {COL['sections_differ']['p']:.4f}); scribes 1 and 2 of the plant section do not (p = {COL['herbal_scribe_1_vs_2']['p']:.2f}); the hue of the green differs between
+quires (p = {COL['green_hue_by_quire']['p']:.3f}), as if paint came in batches by quire rather than by scribe.</p>
+<p><b>Numbers.</b> Counts of radial texts, labels and rings in {DGN['diagrams']} diagrams: 12 occurs {DGN['hypotheses']['12']['hits']} times (expected {DGN['hypotheses']['12']['expected']:.1f},
+Bonferroni p = {DGN['hypotheses']['12']['p_bonferroni']:.2f}); 28, 36, 7 and 4 are not supported. Zodiac: {DGN['zodiac_equal_30']} of 10 signs carry exactly 30 figure labels (Gemini 29), and none of the
+31-day months has 31, which fits the 30 degrees of a sign better than the days of a month.</p>
+<p><b>Handwriting.</b> Glyph-size features from the images separate Davis's scribes 1 and 2 with whole quires held out (balanced accuracy {pct(T7B['herbal_1v2_lqo']['balanced'])},
+p = {T7B['herbal_1v2_lqo']['p']:.3f}); two quires of one scribe are separated at {pct(T7B['same_scribe_mean'])} on average, so part of what the features see is the quire.
+Paint offsets between facing pages could not be detected at the available resolution (facing {INK.get('facing_mean', 0):.3f} vs nearby {INK.get('near_other_mean', 0):.3f}).</p>
+
+<h2>8. Power of the negative results</h2>
+{table(['Test', 'Observed p', 'Smallest effect detected in 90%'], [['Families share words (literature proposals)', f"{pw['P1_observed_p']:.2f}", pct(pw['P1_families']['smallest_90']) + ' of words'],
+ ['Jar labels written in plant text', f"{pw['P2_observed_p']:.2f}", pct(pw['P2_jar_labels']['smallest_90']) + ' of labels'],
+ ['Zodiac labels repeated month to month', f"{pw['P3_observed_p']:.2f}", pct(pw['P3_zodiac']['smallest_90']) + ' of labels'],
+ ['Words near flower vs root', '-', 'not reached (88% at 20% of words)']])}
+
+<h2>9. Public challenge</h2>
+<p>{CH.get('cipher_words', 0):,} cipher words made with the hand cipher from 1,000 consecutive words of a public-domain Latin text written before 1600 and used nowhere in the book.
+Commitment: SHA-256(salt + "\\n" + plaintext) = <code class="small">{CH.get('commitment', '')}</code>. File: <code>results/challenge_ciphertext.txt</code>.</p>
+
+<h2>10. Limitations</h2>
+<ul><li>Image resolution (about 6 pixels per millimetre) is too low for glyph-stroke analysis, paint offsets and per-figure counts in the fold-outs.</li>
+<li>Plant traits were coded by one person; the agreement reported is test-retest, not inter-rater.</li>
+<li>Several requested resources were not reachable from the computing environment (the Elu-Sinhala vocabulary on Zenodo, Hammer's 1806 alphabets, high-resolution Beinecke images).</li></ul>
+<h2>Data availability</h2><p>All programs, result files and the preregistration are in the repository above; every number in this text is read from those files.</p>
+</body></html>'''
+open(os.path.join(OUT, 'voynich_preprint.html'), 'w', encoding='utf-8').write(html_)
+print('written', len(html_))

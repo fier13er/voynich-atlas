@@ -1,0 +1,4841 @@
+{
+ "pages": {
+  "f1v": {
+   "traits": {
+    "root": "R",
+    "stem": "Br",
+    "arr": "O",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "wy",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Vinca minor",
+     "arabic": "عناقية الصغرى",
+     "family": "Apocynaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Anagallis arvensis",
+     "arabic": "عين الجمل",
+     "family": "Primulaceae",
+     "score": 0.83
+    },
+    {
+     "latin": "Hypericum perforatum",
+     "arabic": "العرن (الهيوفاريقون)",
+     "family": "Hypericaceae",
+     "score": 0.75
+    }
+   ],
+   "proposal": "Atropa belladonna",
+   "proposal_rank": 40,
+   "proposal_in_reference": true,
+   "gap12": 0.045
+  },
+  "f2r": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "comp",
+    "fcol": "wy",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Matricaria chamomilla",
+     "arabic": "البابونج",
+     "family": "Asteraceae",
+     "score": 1.0
+    },
+    {
+     "latin": "Centaurea centaurium",
+     "arabic": "القنطريون الكبير",
+     "family": "Asteraceae",
+     "score": 0.83
+    },
+    {
+     "latin": "Cnicus benedictus",
+     "arabic": "الشوك المبارك",
+     "family": "Asteraceae",
+     "score": 0.83
+    }
+   ],
+   "proposal": "Centaurea cyanus",
+   "proposal_rank": 2,
+   "proposal_in_reference": true,
+   "gap12": 0.17
+  },
+  "f2v": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "One",
+    "leaf": "rnd",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Nymphaea",
+     "arabic": "النيلوفر",
+     "family": "Nymphaeaceae",
+     "score": 0.9
+    },
+    {
+     "latin": "Asarum europaeum",
+     "arabic": "الأسارون",
+     "family": "Aristolochiaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Convallaria majalis",
+     "arabic": "زنبق الوادي",
+     "family": "Asparagaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Colocasia / Nymphaea",
+   "proposal_rank": 1,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f3r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "pinn",
+    "margin": "T",
+    "flower": "none",
+    "fcol": "n",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Dryopteris filix-mas",
+     "arabic": "السرخس الذكر",
+     "family": "Dryopteridaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Geum urbanum",
+     "arabic": "حشيشة المبارك",
+     "family": "Rosaceae",
+     "score": 0.675
+    },
+    {
+     "latin": "Agrimonia eupatoria",
+     "arabic": "الغافث",
+     "family": "Rosaceae",
+     "score": 0.66
+    }
+   ],
+   "proposal": "Origanum dictamnus",
+   "proposal_rank": 134,
+   "proposal_in_reference": true,
+   "gap12": 0.055
+  },
+  "f3v": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Geranium robertianum",
+     "arabic": "إبرة الراعي",
+     "family": "Geraniaceae",
+     "score": 0.705
+    },
+    {
+     "latin": "Leonurus cardiaca",
+     "arabic": "ذيل الأسد",
+     "family": "Lamiaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Aquilegia vulgaris",
+     "arabic": "الأقلاجيا (العائق)",
+     "family": "Ranunculaceae",
+     "score": 0.625
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.005
+  },
+  "f4r": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "O",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "r",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Saponaria officinalis",
+     "arabic": "عرق الحلاوة (الصابونية)",
+     "family": "Caryophyllaceae",
+     "score": 0.88
+    },
+    {
+     "latin": "Thymus",
+     "arabic": "الصعتر",
+     "family": "Lamiaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Rosmarinus officinalis",
+     "arabic": "إكليل الجبل",
+     "family": "Lamiaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Hypericum",
+   "proposal_rank": 10,
+   "proposal_in_reference": true,
+   "gap12": 0.005
+  },
+  "f4v": {
+   "traits": {
+    "root": "U",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Symphytum officinale",
+     "arabic": "السنفيتون",
+     "family": "Boraginaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Anchusa",
+     "arabic": "شنجار",
+     "family": "Boraginaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Lilium candidum",
+     "arabic": "الزنبق الأبيض",
+     "family": "Liliaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Convolvulus scammonia",
+   "proposal_rank": 12,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f5r": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "Bas",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Pulmonaria officinalis",
+     "arabic": "حشيشة الرئة",
+     "family": "Boraginaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Mandragora officinarum",
+     "arabic": "اليبروح (اللفاح)",
+     "family": "Solanaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Iris",
+     "arabic": "السوسن",
+     "family": "Iridaceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Paris quadrifolia",
+   "proposal_rank": 9,
+   "proposal_in_reference": true,
+   "gap12": 0.05
+  },
+  "f5v": {
+   "traits": {
+    "root": "U",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "single",
+    "fcol": "r",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Malva sylvestris",
+     "arabic": "الخبيزة",
+     "family": "Malvaceae",
+     "score": 0.9
+    },
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Potentilla erecta",
+     "arabic": "التورمنتيل",
+     "family": "Rosaceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Geranium",
+   "proposal_rank": 4,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f6r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "bell",
+    "fcol": "r",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Papaver rhoeas",
+     "arabic": "شقائق الحقل",
+     "family": "Papaveraceae",
+     "score": 0.755
+    },
+    {
+     "latin": "Nigella sativa",
+     "arabic": "الحبة السوداء",
+     "family": "Ranunculaceae",
+     "score": 0.705
+    },
+    {
+     "latin": "Paeonia officinalis",
+     "arabic": "الفاوانيا",
+     "family": "Paeoniaceae",
+     "score": 0.675
+    }
+   ],
+   "proposal": "Aristolochia",
+   "proposal_rank": 48,
+   "proposal_in_reference": true,
+   "gap12": 0.05
+  },
+  "f6v": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Delphinium staphisagria",
+     "arabic": "زبيب الجبل",
+     "family": "Ranunculaceae",
+     "score": 0.83
+    },
+    {
+     "latin": "Ricinus communis",
+     "arabic": "الخروع",
+     "family": "Euphorbiaceae",
+     "score": 0.78
+    },
+    {
+     "latin": "Bryonia dioica",
+     "arabic": "الفاشرا (الكرمة البيضاء)",
+     "family": "Cucurbitaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Ricinus communis",
+   "proposal_rank": 2,
+   "proposal_in_reference": true,
+   "gap12": 0.05
+  },
+  "f7r": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "One",
+    "leaf": "palm",
+    "margin": "E",
+    "flower": "none",
+    "fcol": "n",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Polypodium vulgare",
+     "arabic": "البسفايج",
+     "family": "Polypodiaceae",
+     "score": 0.575
+    },
+    {
+     "latin": "Adiantum capillus-veneris",
+     "arabic": "كزبرة البئر",
+     "family": "Pteridaceae",
+     "score": 0.575
+    },
+    {
+     "latin": "Asplenium scolopendrium",
+     "arabic": "لسان الأيل",
+     "family": "Aspleniaceae",
+     "score": 0.575
+    }
+   ],
+   "proposal": "Paeonia",
+   "proposal_rank": 63,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f7v": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "Bas",
+    "leaf": "ov",
+    "margin": "T",
+    "flower": "single",
+    "fcol": "r",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Althaea officinalis",
+     "arabic": "الختمية",
+     "family": "Malvaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Cyclamen",
+     "arabic": "بخور مريم",
+     "family": "Primulaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Mandragora officinarum",
+     "arabic": "اليبروح (اللفاح)",
+     "family": "Solanaceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": "Polygonum",
+   "proposal_rank": 15,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f8r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "hrt",
+    "margin": "T",
+    "flower": "none",
+    "fcol": "n",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Viola tricolor",
+     "arabic": "البنفسج ثلاثي الألوان",
+     "family": "Violaceae",
+     "score": 0.645
+    },
+    {
+     "latin": "Althaea officinalis",
+     "arabic": "الختمية",
+     "family": "Malvaceae",
+     "score": 0.6
+    },
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.56
+    }
+   ],
+   "proposal": "Atriplex hastata",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.045
+  },
+  "f8v": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "rb",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Symphytum officinale",
+     "arabic": "السنفيتون",
+     "family": "Boraginaceae",
+     "score": 0.88
+    },
+    {
+     "latin": "Anchusa",
+     "arabic": "شنجار",
+     "family": "Boraginaceae",
+     "score": 0.78
+    },
+    {
+     "latin": "Lilium candidum",
+     "arabic": "الزنبق الأبيض",
+     "family": "Liliaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Silene",
+   "proposal_rank": 4,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f9r": {
+   "traits": {
+    "root": "T",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "spike",
+    "fcol": "r",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Fumaria officinalis",
+     "arabic": "الشاهترج",
+     "family": "Papaveraceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Aconitum napellus",
+     "arabic": "خانق الذئب",
+     "family": "Ranunculaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Delphinium staphisagria",
+     "arabic": "زبيب الجبل",
+     "family": "Ranunculaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Delphinium",
+   "proposal_rank": 3,
+   "proposal_in_reference": true,
+   "gap12": 0.075
+  },
+  "f9v": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "O",
+    "leaf": "dis",
+    "margin": "T",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Geranium robertianum",
+     "arabic": "إبرة الراعي",
+     "family": "Geraniaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Scabiosa / Knautia",
+     "arabic": "الجربية",
+     "family": "Caprifoliaceae",
+     "score": 0.74
+    },
+    {
+     "latin": "Verbena officinalis",
+     "arabic": "رعي الحمام",
+     "family": "Verbenaceae",
+     "score": 0.68
+    }
+   ],
+   "proposal": "Viola tricolor",
+   "proposal_rank": 9,
+   "proposal_in_reference": true,
+   "gap12": 0.01
+  },
+  "f10r": {
+   "traits": {
+    "root": "U",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Centaurea cyanus",
+     "arabic": "القنطريون العنبري",
+     "family": "Asteraceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Calendula officinalis",
+     "arabic": "الآذريون",
+     "family": "Asteraceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.785
+    }
+   ],
+   "proposal": "Scabiosa",
+   "proposal_rank": 51,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f10v": {
+   "traits": {
+    "root": "R",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Pulmonaria officinalis",
+     "arabic": "حشيشة الرئة",
+     "family": "Boraginaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Symphytum officinale",
+     "arabic": "السنفيتون",
+     "family": "Boraginaceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Helleborus",
+   "proposal_rank": 130,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f11r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "T",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Bryophyllum / Sedum telephium",
+     "arabic": "التليفيون",
+     "family": "Crassulaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Mentha pulegium",
+     "arabic": "الفوذنج",
+     "family": "Lamiaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Sedum",
+     "arabic": "الحي العالم",
+     "family": "Crassulaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Silene",
+   "proposal_rank": 154,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f11v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Vinca minor",
+     "arabic": "عناقية الصغرى",
+     "family": "Apocynaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Anagallis arvensis",
+     "arabic": "عين الجمل",
+     "family": "Primulaceae",
+     "score": 0.77
+    },
+    {
+     "latin": "Mandragora officinarum",
+     "arabic": "اليبروح (اللفاح)",
+     "family": "Solanaceae",
+     "score": 0.755
+    }
+   ],
+   "proposal": "Leonurus",
+   "proposal_rank": 129,
+   "proposal_in_reference": true,
+   "gap12": 0.005
+  },
+  "f13r": {
+   "traits": {
+    "root": "U",
+    "stem": "S",
+    "arr": "Bas",
+    "leaf": "rnd",
+    "margin": "L",
+    "flower": "spike",
+    "fcol": "bw",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Rheum",
+     "arabic": "الراوند",
+     "family": "Polygonaceae",
+     "score": 0.9
+    },
+    {
+     "latin": "Colocasia esculenta",
+     "arabic": "القلقاس",
+     "family": "Araceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Menyanthes trifoliata",
+     "arabic": "البرسيم المائي",
+     "family": "Menyanthaceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": "Tussilago farfara",
+   "proposal_rank": 13,
+   "proposal_in_reference": true,
+   "gap12": 0.2
+  },
+  "f13v": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Sedum",
+     "arabic": "الحي العالم",
+     "family": "Crassulaceae",
+     "score": 0.9
+    },
+    {
+     "latin": "Parietaria officinalis",
+     "arabic": "حشيشة الجدار",
+     "family": "Urticaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Gnaphalium",
+     "arabic": "الأذان",
+     "family": "Asteraceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Sedum",
+   "proposal_rank": 1,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f14r": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "Bas",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "rb",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Iris",
+     "arabic": "السوسن",
+     "family": "Iridaceae",
+     "score": 0.95
+    },
+    {
+     "latin": "Crocus sativus",
+     "arabic": "الزعفران",
+     "family": "Iridaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Narcissus",
+     "arabic": "النرجس",
+     "family": "Amaryllidaceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Sagittaria",
+   "proposal_rank": 48,
+   "proposal_in_reference": true,
+   "gap12": 0.125
+  },
+  "f14v": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "Bas",
+    "leaf": "dis",
+    "margin": "T",
+    "flower": "cluster",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Artemisia absinthium",
+     "arabic": "الأفسنتين",
+     "family": "Asteraceae",
+     "score": 0.675
+    },
+    {
+     "latin": "Helleborus niger",
+     "arabic": "الخربق الأسود",
+     "family": "Ranunculaceae",
+     "score": 0.675
+    },
+    {
+     "latin": "Achillea millefolium",
+     "arabic": "ذيل الفأر (الأخيليا)",
+     "family": "Asteraceae",
+     "score": 0.65
+    }
+   ],
+   "proposal": "Botrychium",
+   "proposal_rank": 49,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f15r": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "single",
+    "fcol": "by",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Nigella sativa",
+     "arabic": "الحبة السوداء",
+     "family": "Ranunculaceae",
+     "score": 0.925
+    },
+    {
+     "latin": "Papaver rhoeas",
+     "arabic": "شقائق الحقل",
+     "family": "Papaveraceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Paeonia officinalis",
+     "arabic": "الفاوانيا",
+     "family": "Paeoniaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Carduus / Cirsium",
+   "proposal_rank": 25,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f15v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "spike",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Menyanthes trifoliata",
+     "arabic": "البرسيم المائي",
+     "family": "Menyanthaceae",
+     "score": 0.855
+    },
+    {
+     "latin": "Plantago major",
+     "arabic": "لسان الحمل",
+     "family": "Plantaginaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Veratrum album",
+     "arabic": "الخربق الأبيض",
+     "family": "Melanthiaceae",
+     "score": 0.78
+    }
+   ],
+   "proposal": "Lilium",
+   "proposal_rank": 64,
+   "proposal_in_reference": true,
+   "gap12": 0.055
+  },
+  "f16r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "T",
+    "flower": "spike",
+    "fcol": "r",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Aconitum napellus",
+     "arabic": "خانق الذئب",
+     "family": "Ranunculaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Artemisia vulgaris",
+     "arabic": "البرنجاسف",
+     "family": "Asteraceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Fumaria officinalis",
+     "arabic": "الشاهترج",
+     "family": "Papaveraceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Cannabis sativa",
+   "proposal_rank": 16,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f16v": {
+   "traits": {
+    "root": "B",
+    "stem": "M",
+    "arr": "One",
+    "leaf": "none",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "br",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Crocus sativus",
+     "arabic": "الزعفران",
+     "family": "Iridaceae",
+     "score": 0.51
+    },
+    {
+     "latin": "Centaurea cyanus",
+     "arabic": "القنطريون العنبري",
+     "family": "Asteraceae",
+     "score": 0.475
+    },
+    {
+     "latin": "Arnica montana",
+     "arabic": "الأرنيكا",
+     "family": "Asteraceae",
+     "score": 0.475
+    }
+   ],
+   "proposal": "Eryngium",
+   "proposal_rank": 24,
+   "proposal_in_reference": true,
+   "gap12": 0.035
+  },
+  "f17r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Rosmarinus officinalis",
+     "arabic": "إكليل الجبل",
+     "family": "Lamiaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Lavandula",
+     "arabic": "الخزامى",
+     "family": "Lamiaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Hyssopus officinalis",
+     "arabic": "الزوفا",
+     "family": "Lamiaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.0
+  },
+  "f17v": {
+   "traits": {
+    "root": "U",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "hrt",
+    "margin": "E",
+    "flower": "spike",
+    "fcol": "r",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Arum maculatum",
+     "arabic": "اللوف",
+     "family": "Araceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Tamus communis",
+     "arabic": "كرمة السفاح السوداء",
+     "family": "Dioscoreaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Dracunculus vulgaris",
+     "arabic": "اللوف الحيي",
+     "family": "Araceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Tamus communis",
+   "proposal_rank": 2,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f18r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "br",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Calendula officinalis",
+     "arabic": "الآذريون",
+     "family": "Asteraceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Centaurea cyanus",
+     "arabic": "القنطريون العنبري",
+     "family": "Asteraceae",
+     "score": 0.755
+    },
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Calendula officinalis",
+   "proposal_rank": 1,
+   "proposal_in_reference": true,
+   "gap12": 0.05
+  },
+  "f18v": {
+   "traits": {
+    "root": "R",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "comp",
+    "fcol": "wr",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Matricaria chamomilla",
+     "arabic": "البابونج",
+     "family": "Asteraceae",
+     "score": 0.763
+    },
+    {
+     "latin": "Centaurea centaurium",
+     "arabic": "القنطريون الكبير",
+     "family": "Asteraceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Potentilla erecta",
+     "arabic": "التورمنتيل",
+     "family": "Rosaceae",
+     "score": 0.71
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.013
+  },
+  "f19r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "Bas",
+    "leaf": "pinn",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Fragaria vesca",
+     "arabic": "الفراولة البرية",
+     "family": "Rosaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Mandragora officinarum",
+     "arabic": "اليبروح (اللفاح)",
+     "family": "Solanaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Iris",
+     "arabic": "السوسن",
+     "family": "Iridaceae",
+     "score": 0.63
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.045
+  },
+  "f19v": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Iris",
+     "arabic": "السوسن",
+     "family": "Iridaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Crocus sativus",
+     "arabic": "الزعفران",
+     "family": "Iridaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Anchusa",
+     "arabic": "شنجار",
+     "family": "Boraginaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.025
+  },
+  "f20r": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "pinn",
+    "margin": "E",
+    "flower": "spike",
+    "fcol": "br",
+    "fruit": "1",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Dracunculus vulgaris",
+     "arabic": "اللوف الحيي",
+     "family": "Araceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Glycyrrhiza glabra",
+     "arabic": "عرق السوس",
+     "family": "Fabaceae",
+     "score": 0.755
+    },
+    {
+     "latin": "Nasturtium officinale",
+     "arabic": "القرة",
+     "family": "Brassicaceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": "Arctostaphylos",
+   "proposal_rank": 11,
+   "proposal_in_reference": true,
+   "gap12": 0.045
+  },
+  "f20v": {
+   "traits": {
+    "root": "B",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "umb",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Allium sativum",
+     "arabic": "الثوم",
+     "family": "Amaryllidaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Allium cepa",
+     "arabic": "البصل",
+     "family": "Amaryllidaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Euphorbia",
+     "arabic": "اليتوع",
+     "family": "Euphorbiaceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": "Tragopogon",
+   "proposal_rank": 8,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f21r": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "y",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Sedum",
+     "arabic": "الحي العالم",
+     "family": "Crassulaceae",
+     "score": 1.0
+    },
+    {
+     "latin": "Parietaria officinalis",
+     "arabic": "حشيشة الجدار",
+     "family": "Urticaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Gnaphalium",
+     "arabic": "الأذان",
+     "family": "Asteraceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Herniaria",
+   "proposal_rank": 14,
+   "proposal_in_reference": true,
+   "gap12": 0.125
+  },
+  "f21v": {
+   "traits": {
+    "root": "U",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "pinn",
+    "margin": "L",
+    "flower": "bell",
+    "fcol": "br",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Aquilegia vulgaris",
+     "arabic": "الأقلاجيا (العائق)",
+     "family": "Ranunculaceae",
+     "score": 0.9
+    },
+    {
+     "latin": "Geum urbanum",
+     "arabic": "حشيشة المبارك",
+     "family": "Rosaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Daucus carota",
+     "arabic": "الجزر البري",
+     "family": "Apiaceae",
+     "score": 0.65
+    }
+   ],
+   "proposal": "Sedum",
+   "proposal_rank": 65,
+   "proposal_in_reference": true,
+   "gap12": 0.2
+  },
+  "f22r": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "rnd",
+    "margin": "E",
+    "flower": "spike",
+    "fcol": "rb",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Origanum dictamnus",
+     "arabic": "المشكطرامشير",
+     "family": "Lamiaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Arctostaphylos uva-ursi",
+     "arabic": "عنب الدب",
+     "family": "Ericaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Lupinus",
+     "arabic": "الترمس",
+     "family": "Fabaceae",
+     "score": 0.69
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.0
+  },
+  "f22v": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "by",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Viola tricolor",
+     "arabic": "البنفسج ثلاثي الألوان",
+     "family": "Violaceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Physalis alkekengi",
+     "arabic": "الكاكنج",
+     "family": "Solanaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Sedum",
+   "proposal_rank": 18,
+   "proposal_in_reference": true,
+   "gap12": 0.02
+  },
+  "f23r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Aconitum napellus",
+     "arabic": "خانق الذئب",
+     "family": "Ranunculaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Artemisia absinthium",
+     "arabic": "الأفسنتين",
+     "family": "Asteraceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Bryonia dioica",
+     "arabic": "الفاشرا (الكرمة البيضاء)",
+     "family": "Cucurbitaceae",
+     "score": 0.75
+    }
+   ],
+   "proposal": "Veronica",
+   "proposal_rank": 57,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f23v": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "rnd",
+    "margin": "T",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Viola tricolor",
+     "arabic": "البنفسج ثلاثي الألوان",
+     "family": "Violaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.71
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.12
+  },
+  "f24r": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "hrt",
+    "margin": "L",
+    "flower": "comp",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Matricaria chamomilla",
+     "arabic": "البابونج",
+     "family": "Asteraceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Bellis perennis",
+     "arabic": "الأقحوان الصغير",
+     "family": "Asteraceae",
+     "score": 0.675
+    },
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.63
+    }
+   ],
+   "proposal": "Lychnis",
+   "proposal_rank": 117,
+   "proposal_in_reference": true,
+   "gap12": 0.05
+  },
+  "f24v": {
+   "traits": {
+    "root": "U",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "rnd",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Tamus communis",
+     "arabic": "كرمة السفاح السوداء",
+     "family": "Dioscoreaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Sedum",
+     "arabic": "الحي العالم",
+     "family": "Crassulaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Parietaria officinalis",
+     "arabic": "حشيشة الجدار",
+     "family": "Urticaceae",
+     "score": 0.675
+    }
+   ],
+   "proposal": "Lychnis",
+   "proposal_rank": 161,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f25r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "ov",
+    "margin": "T",
+    "flower": "single",
+    "fcol": "r",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Anagallis arvensis",
+     "arabic": "عين الجمل",
+     "family": "Primulaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Silene / Lychnis",
+     "arabic": "السيلين",
+     "family": "Caryophyllaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Betonica officinalis",
+     "arabic": "البطونيقا",
+     "family": "Lamiaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Parietaria / Urtica",
+   "proposal_rank": 26,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f25v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "Bas",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "none",
+    "fcol": "n",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Asplenium scolopendrium",
+     "arabic": "لسان الأيل",
+     "family": "Aspleniaceae",
+     "score": 0.88
+    },
+    {
+     "latin": "Polypodium vulgare",
+     "arabic": "البسفايج",
+     "family": "Polypodiaceae",
+     "score": 0.68
+    },
+    {
+     "latin": "Adiantum capillus-veneris",
+     "arabic": "كزبرة البئر",
+     "family": "Pteridaceae",
+     "score": 0.68
+    }
+   ],
+   "proposal": "Plantago",
+   "proposal_rank": 5,
+   "proposal_in_reference": true,
+   "gap12": 0.2
+  },
+  "f26r": {
+   "traits": {
+    "root": "T",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "rnd",
+    "margin": "T",
+    "flower": "spike",
+    "fcol": "b",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Delphinium staphisagria",
+     "arabic": "زبيب الجبل",
+     "family": "Ranunculaceae",
+     "score": 0.785
+    },
+    {
+     "latin": "Lupinus",
+     "arabic": "الترمس",
+     "family": "Fabaceae",
+     "score": 0.71
+    },
+    {
+     "latin": "Lunaria annua",
+     "arabic": "الفضية",
+     "family": "Brassicaceae",
+     "score": 0.675
+    }
+   ],
+   "proposal": "Gnaphalium",
+   "proposal_rank": 85,
+   "proposal_in_reference": true,
+   "gap12": 0.075
+  },
+  "f26v": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "pinn",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Nasturtium officinale",
+     "arabic": "القرة",
+     "family": "Brassicaceae",
+     "score": 0.9
+    },
+    {
+     "latin": "Glycyrrhiza glabra",
+     "arabic": "عرق السوس",
+     "family": "Fabaceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Gnaphalium",
+     "arabic": "الأذان",
+     "family": "Asteraceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": "Verbena",
+   "proposal_rank": 61,
+   "proposal_in_reference": true,
+   "gap12": 0.095
+  },
+  "f27r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "T",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Viola tricolor",
+     "arabic": "البنفسج ثلاثي الألوان",
+     "family": "Violaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Anchusa",
+     "arabic": "شنجار",
+     "family": "Boraginaceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Althaea officinalis",
+     "arabic": "الختمية",
+     "family": "Malvaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Datura",
+   "proposal_rank": 32,
+   "proposal_in_reference": true,
+   "gap12": 0.02
+  },
+  "f27v": {
+   "traits": {
+    "root": "U",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "T",
+    "flower": "comp",
+    "fcol": "rb",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Centaurea cyanus",
+     "arabic": "القنطريون العنبري",
+     "family": "Asteraceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Dipsacus",
+     "arabic": "مشط الراعي",
+     "family": "Caprifoliaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.075
+  },
+  "f28r": {
+   "traits": {
+    "root": "U",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "ov",
+    "margin": "L",
+    "flower": "spike",
+    "fcol": "wr",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Betonica officinalis",
+     "arabic": "البطونيقا",
+     "family": "Lamiaceae",
+     "score": 0.745
+    },
+    {
+     "latin": "Polygonum bistorta",
+     "arabic": "البستورتا",
+     "family": "Polygonaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Rheum",
+     "arabic": "الراوند",
+     "family": "Polygonaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Rumex",
+   "proposal_rank": 46,
+   "proposal_in_reference": true,
+   "gap12": 0.02
+  },
+  "f28v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "spike",
+    "fcol": "n",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Orchis",
+     "arabic": "الخصى (السحلبية)",
+     "family": "Orchidaceae",
+     "score": 0.755
+    },
+    {
+     "latin": "Plantago major",
+     "arabic": "لسان الحمل",
+     "family": "Plantaginaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Urginea maritima",
+     "arabic": "العنصل",
+     "family": "Asparagaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Arnica",
+   "proposal_rank": 44,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f29r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "Bas",
+    "leaf": "ov",
+    "margin": "T",
+    "flower": "spike",
+    "fcol": "r",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Polygonum bistorta",
+     "arabic": "البستورتا",
+     "family": "Polygonaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Arum maculatum",
+     "arabic": "اللوف",
+     "family": "Araceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Betonica officinalis",
+     "arabic": "البطونيقا",
+     "family": "Lamiaceae",
+     "score": 0.68
+    }
+   ],
+   "proposal": "Arctium",
+   "proposal_rank": 76,
+   "proposal_in_reference": true,
+   "gap12": 0.03
+  },
+  "f29v": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "dis",
+    "margin": "T",
+    "flower": "bell",
+    "fcol": "gb",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Aquilegia vulgaris",
+     "arabic": "الأقلاجيا (العائق)",
+     "family": "Ranunculaceae",
+     "score": 0.625
+    },
+    {
+     "latin": "Valeriana officinalis",
+     "arabic": "الناردين البري",
+     "family": "Caprifoliaceae",
+     "score": 0.6
+    },
+    {
+     "latin": "Verbena officinalis",
+     "arabic": "رعي الحمام",
+     "family": "Verbenaceae",
+     "score": 0.575
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.025
+  },
+  "f30r": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Symphytum officinale",
+     "arabic": "السنفيتون",
+     "family": "Boraginaceae",
+     "score": 0.905
+    },
+    {
+     "latin": "Anchusa",
+     "arabic": "شنجار",
+     "family": "Boraginaceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Lilium candidum",
+     "arabic": "الزنبق الأبيض",
+     "family": "Liliaceae",
+     "score": 0.75
+    }
+   ],
+   "proposal": "Menyanthes trifoliata",
+   "proposal_rank": 90,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f30v": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "pinn",
+    "margin": "T",
+    "flower": "cluster",
+    "fcol": "w",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Sambucus nigra",
+     "arabic": "البيلسان",
+     "family": "Adoxaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Sambucus ebulus",
+     "arabic": "الخمان الصغير",
+     "family": "Adoxaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Valeriana officinalis",
+     "arabic": "الناردين البري",
+     "family": "Caprifoliaceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Lithospermum",
+   "proposal_rank": 76,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f31r": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "T",
+    "flower": "comp",
+    "fcol": "wy",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Hieracium",
+     "arabic": "بوق الصقر",
+     "family": "Asteraceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Calendula officinalis",
+     "arabic": "الآذريون",
+     "family": "Asteraceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Hyoscyamus",
+   "proposal_rank": 50,
+   "proposal_in_reference": true,
+   "gap12": 0.12
+  },
+  "f31v": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "comp",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Matricaria chamomilla",
+     "arabic": "البابونج",
+     "family": "Asteraceae",
+     "score": 0.925
+    },
+    {
+     "latin": "Centaurea centaurium",
+     "arabic": "القنطريون الكبير",
+     "family": "Asteraceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Coriandrum sativum",
+     "arabic": "الكزبرة",
+     "family": "Apiaceae",
+     "score": 0.765
+    }
+   ],
+   "proposal": "Heracleum",
+   "proposal_rank": 14,
+   "proposal_in_reference": true,
+   "gap12": 0.12
+  },
+  "f32r": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Parietaria officinalis",
+     "arabic": "حشيشة الجدار",
+     "family": "Urticaceae",
+     "score": 0.9
+    },
+    {
+     "latin": "Sedum",
+     "arabic": "الحي العالم",
+     "family": "Crassulaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Gnaphalium",
+     "arabic": "الأذان",
+     "family": "Asteraceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Mentha",
+   "proposal_rank": 33,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f32v": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Aconitum napellus",
+     "arabic": "خانق الذئب",
+     "family": "Ranunculaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Malva sylvestris",
+     "arabic": "الخبيزة",
+     "family": "Malvaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.705
+    }
+   ],
+   "proposal": "Malva",
+   "proposal_rank": 2,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f33r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "hrt",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "gw",
+    "fruit": "1",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Arctium lappa",
+     "arabic": "الأرقطيون",
+     "family": "Asteraceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Ruscus aculeatus",
+     "arabic": "الآس البري",
+     "family": "Asparagaceae",
+     "score": 0.71
+    },
+    {
+     "latin": "Physalis alkekengi",
+     "arabic": "الكاكنج",
+     "family": "Solanaceae",
+     "score": 0.685
+    }
+   ],
+   "proposal": "Mandragora",
+   "proposal_rank": 62,
+   "proposal_in_reference": true,
+   "gap12": 0.065
+  },
+  "f33v": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "comp",
+    "fcol": "by",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Matricaria chamomilla",
+     "arabic": "البابونج",
+     "family": "Asteraceae",
+     "score": 0.808
+    },
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.785
+    },
+    {
+     "latin": "Hedera helix",
+     "arabic": "اللبلاب",
+     "family": "Araliaceae",
+     "score": 0.71
+    }
+   ],
+   "proposal": "Knautia / Scabiosa",
+   "proposal_rank": 14,
+   "proposal_in_reference": true,
+   "gap12": 0.023
+  },
+  "f34r": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "T",
+    "flower": "comp",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Cichorium intybus",
+     "arabic": "الهندباء",
+     "family": "Asteraceae",
+     "score": 0.83
+    },
+    {
+     "latin": "Eryngium campestre",
+     "arabic": "القرصعنة",
+     "family": "Apiaceae",
+     "score": 0.83
+    },
+    {
+     "latin": "Cynara cardunculus",
+     "arabic": "الخرشوف البري",
+     "family": "Asteraceae",
+     "score": 0.805
+    }
+   ],
+   "proposal": "Scabiosa",
+   "proposal_rank": 13,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f34v": {
+   "traits": {
+    "root": "R",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "rnd",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "wy",
+    "fruit": "1",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Physalis alkekengi",
+     "arabic": "الكاكنج",
+     "family": "Solanaceae",
+     "score": 0.71
+    },
+    {
+     "latin": "Arctium lappa",
+     "arabic": "الأرقطيون",
+     "family": "Asteraceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Capparis spinosa",
+     "arabic": "الكبر",
+     "family": "Capparaceae",
+     "score": 0.685
+    }
+   ],
+   "proposal": "Eryngium",
+   "proposal_rank": 57,
+   "proposal_in_reference": true,
+   "gap12": 0.01
+  },
+  "f35r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "One",
+    "leaf": "rnd",
+    "margin": "T",
+    "flower": "single",
+    "fcol": "br",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Nymphaea",
+     "arabic": "النيلوفر",
+     "family": "Nymphaeaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Viola odorata",
+     "arabic": "البنفسج",
+     "family": "Violaceae",
+     "score": 0.68
+    },
+    {
+     "latin": "Viola tricolor",
+     "arabic": "البنفسج ثلاثي الألوان",
+     "family": "Violaceae",
+     "score": 0.658
+    }
+   ],
+   "proposal": "Leonurus",
+   "proposal_rank": 67,
+   "proposal_in_reference": true,
+   "gap12": 0.05
+  },
+  "f35v": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Bryonia dioica",
+     "arabic": "الفاشرا (الكرمة البيضاء)",
+     "family": "Cucurbitaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Delphinium staphisagria",
+     "arabic": "زبيب الجبل",
+     "family": "Ranunculaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Hedera helix",
+     "arabic": "اللبلاب",
+     "family": "Araliaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Uva quercina",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.075
+  },
+  "f36r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Potentilla erecta",
+     "arabic": "التورمنتيل",
+     "family": "Rosaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Malva sylvestris",
+     "arabic": "الخبيزة",
+     "family": "Malvaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Geranium",
+   "proposal_rank": 8,
+   "proposal_in_reference": true,
+   "gap12": 0.02
+  },
+  "f36v": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "E",
+    "flower": "spike",
+    "fcol": "y",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Artemisia vulgaris",
+     "arabic": "البرنجاسف",
+     "family": "Asteraceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Lupinus",
+     "arabic": "الترمس",
+     "family": "Fabaceae",
+     "score": 0.705
+    },
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": "Cannabis indica",
+   "proposal_rank": 23,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f37r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "r",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Cynoglossum officinale",
+     "arabic": "لسان الكلب",
+     "family": "Boraginaceae",
+     "score": 0.93
+    },
+    {
+     "latin": "Rumex",
+     "arabic": "الحماض",
+     "family": "Polygonaceae",
+     "score": 0.83
+    },
+    {
+     "latin": "Gnaphalium",
+     "arabic": "الأذان",
+     "family": "Asteraceae",
+     "score": 0.75
+    }
+   ],
+   "proposal": "Sambucus ebulus",
+   "proposal_rank": 133,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f37v": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "rnd",
+    "margin": "T",
+    "flower": "single",
+    "fcol": "br",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Geranium robertianum",
+     "arabic": "إبرة الراعي",
+     "family": "Geraniaceae",
+     "score": 0.665
+    },
+    {
+     "latin": "Anagallis arvensis",
+     "arabic": "عين الجمل",
+     "family": "Primulaceae",
+     "score": 0.655
+    },
+    {
+     "latin": "Althaea officinalis",
+     "arabic": "الختمية",
+     "family": "Malvaceae",
+     "score": 0.65
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.01
+  },
+  "f38r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "One",
+    "leaf": "dis",
+    "margin": "T",
+    "flower": "single",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Helleborus niger",
+     "arabic": "الخربق الأسود",
+     "family": "Ranunculaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Fragaria vesca",
+     "arabic": "الفراولة البرية",
+     "family": "Rosaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Anemone coronaria",
+     "arabic": "شقائق النعمان",
+     "family": "Ranunculaceae",
+     "score": 0.675
+    }
+   ],
+   "proposal": "Aster",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.03
+  },
+  "f38v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Centaurea cyanus",
+     "arabic": "القنطريون العنبري",
+     "family": "Asteraceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Calendula officinalis",
+     "arabic": "الآذريون",
+     "family": "Asteraceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.765
+    }
+   ],
+   "proposal": "Cynara",
+   "proposal_rank": 11,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f39r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "Bas",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Pulmonaria officinalis",
+     "arabic": "حشيشة الرئة",
+     "family": "Boraginaceae",
+     "score": 0.9
+    },
+    {
+     "latin": "Colchicum autumnale",
+     "arabic": "السورنجان",
+     "family": "Colchicaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Iris",
+     "arabic": "السوسن",
+     "family": "Iridaceae",
+     "score": 0.75
+    }
+   ],
+   "proposal": "Colchicum / Crocus",
+   "proposal_rank": 2,
+   "proposal_in_reference": true,
+   "gap12": 0.125
+  },
+  "f39v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "umb",
+    "fcol": "bw",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Parietaria officinalis",
+     "arabic": "حشيشة الجدار",
+     "family": "Urticaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Sedum",
+     "arabic": "الحي العالم",
+     "family": "Crassulaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Centaurium erythraea",
+     "arabic": "القنطريون الصغير",
+     "family": "Gentianaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Primula",
+   "proposal_rank": 33,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f40r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "comp",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Scabiosa / Knautia",
+     "arabic": "الجربية",
+     "family": "Caprifoliaceae",
+     "score": 0.905
+    },
+    {
+     "latin": "Cynara cardunculus",
+     "arabic": "الخرشوف البري",
+     "family": "Asteraceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Matricaria chamomilla",
+     "arabic": "البابونج",
+     "family": "Asteraceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Primula",
+   "proposal_rank": 97,
+   "proposal_in_reference": true,
+   "gap12": 0.175
+  },
+  "f40v": {
+   "traits": {
+    "root": "U",
+    "stem": "M",
+    "arr": "Bas",
+    "leaf": "palm",
+    "margin": "T",
+    "flower": "comp",
+    "fcol": "rb",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Tussilago farfara",
+     "arabic": "حشيشة السعال",
+     "family": "Asteraceae",
+     "score": 0.71
+    },
+    {
+     "latin": "Helleborus niger",
+     "arabic": "الخربق الأسود",
+     "family": "Ranunculaceae",
+     "score": 0.685
+    },
+    {
+     "latin": "Carduus / Cirsium",
+     "arabic": "الشوك",
+     "family": "Asteraceae",
+     "score": 0.625
+    }
+   ],
+   "proposal": "Helianthus tuberosus",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.025
+  },
+  "f41r": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "none",
+    "fcol": "n",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Verbena officinalis",
+     "arabic": "رعي الحمام",
+     "family": "Verbenaceae",
+     "score": 0.705
+    },
+    {
+     "latin": "Scabiosa / Knautia",
+     "arabic": "الجربية",
+     "family": "Caprifoliaceae",
+     "score": 0.705
+    },
+    {
+     "latin": "Anethum graveolens",
+     "arabic": "الشبت",
+     "family": "Apiaceae",
+     "score": 0.58
+    }
+   ],
+   "proposal": "Cnicus / Carduus",
+   "proposal_rank": 16,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f41v": {
+   "traits": {
+    "root": "U",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "umb",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Foeniculum vulgare",
+     "arabic": "الشمر",
+     "family": "Apiaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Coriandrum sativum",
+     "arabic": "الكزبرة",
+     "family": "Apiaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Conium maculatum",
+     "arabic": "الشوكران",
+     "family": "Apiaceae",
+     "score": 0.825
+    }
+   ],
+   "proposal": "Daucus carota",
+   "proposal_rank": 10,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f42r": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "r",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Physalis alkekengi",
+     "arabic": "الكاكنج",
+     "family": "Solanaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Anagallis arvensis",
+     "arabic": "عين الجمل",
+     "family": "Primulaceae",
+     "score": 0.755
+    }
+   ],
+   "proposal": "Ranunculus",
+   "proposal_rank": 51,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f42v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "y",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Anagallis arvensis",
+     "arabic": "عين الجمل",
+     "family": "Primulaceae",
+     "score": 0.77
+    },
+    {
+     "latin": "Paris quadrifolia",
+     "arabic": "عنب الثعلب الرباعي",
+     "family": "Melanthiaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Arnica montana",
+     "arabic": "الأرنيكا",
+     "family": "Asteraceae",
+     "score": 0.715
+    }
+   ],
+   "proposal": "Aquilegia",
+   "proposal_rank": 127,
+   "proposal_in_reference": true,
+   "gap12": 0.04
+  },
+  "f43r": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "wy",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Calendula officinalis",
+     "arabic": "الآذريون",
+     "family": "Asteraceae",
+     "score": 0.855
+    },
+    {
+     "latin": "Sedum",
+     "arabic": "الحي العالم",
+     "family": "Crassulaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Gnaphalium",
+   "proposal_rank": 11,
+   "proposal_in_reference": true,
+   "gap12": 0.105
+  },
+  "f43v": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "L",
+    "flower": "spike",
+    "fcol": "bw",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Gnaphalium",
+     "arabic": "الأذان",
+     "family": "Asteraceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Echium vulgare",
+     "arabic": "لسان الحية",
+     "family": "Boraginaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Veronica officinalis",
+     "arabic": "الفيرونيكا",
+     "family": "Plantaginaceae",
+     "score": 0.65
+    }
+   ],
+   "proposal": "Polygonum bistorta",
+   "proposal_rank": 63,
+   "proposal_in_reference": true,
+   "gap12": 0.02
+  },
+  "f44r": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Lithospermum officinale",
+     "arabic": "الحب الصخري",
+     "family": "Boraginaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Iris",
+     "arabic": "السوسن",
+     "family": "Iridaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Narcissus",
+     "arabic": "النرجس",
+     "family": "Amaryllidaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Veratrum",
+   "proposal_rank": 25,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f44v": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "ov",
+    "margin": "L",
+    "flower": "bell",
+    "fcol": "rw",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Althaea officinalis",
+     "arabic": "الختمية",
+     "family": "Malvaceae",
+     "score": 0.65
+    },
+    {
+     "latin": "Hyoscyamus niger",
+     "arabic": "البنج الأسود",
+     "family": "Solanaceae",
+     "score": 0.625
+    },
+    {
+     "latin": "Datura stramonium",
+     "arabic": "الداتورة",
+     "family": "Solanaceae",
+     "score": 0.625
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.025
+  },
+  "f45r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "hrt",
+    "margin": "E",
+    "flower": "spike",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Glycyrrhiza glabra",
+     "arabic": "عرق السوس",
+     "family": "Fabaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Veratrum album",
+     "arabic": "الخربق الأبيض",
+     "family": "Melanthiaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Convolvulus arvensis",
+     "arabic": "اللبلاب الحقلي",
+     "family": "Convolvulaceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": "Glycyrrhiza",
+   "proposal_rank": 1,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f45v": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "ov",
+    "margin": "T",
+    "flower": "spike",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Veronica officinalis",
+     "arabic": "الفيرونيكا",
+     "family": "Plantaginaceae",
+     "score": 0.78
+    },
+    {
+     "latin": "Salvia officinalis",
+     "arabic": "المريمية",
+     "family": "Lamiaceae",
+     "score": 0.755
+    },
+    {
+     "latin": "Veratrum album",
+     "arabic": "الخربق الأبيض",
+     "family": "Melanthiaceae",
+     "score": 0.75
+    }
+   ],
+   "proposal": "Teucrium",
+   "proposal_rank": 5,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f46r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Centaurea cyanus",
+     "arabic": "القنطريون العنبري",
+     "family": "Asteraceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Lithospermum officinale",
+     "arabic": "الحب الصخري",
+     "family": "Boraginaceae",
+     "score": 0.735
+    },
+    {
+     "latin": "Gnaphalium",
+     "arabic": "الأذان",
+     "family": "Asteraceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Asclepias",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.04
+  },
+  "f46v": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "Bas",
+    "leaf": "lan",
+    "margin": "T",
+    "flower": "comp",
+    "fcol": "bw",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Bellis perennis",
+     "arabic": "الأقحوان الصغير",
+     "family": "Asteraceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Hieracium",
+     "arabic": "بوق الصقر",
+     "family": "Asteraceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Dipsacus",
+     "arabic": "مشط الراعي",
+     "family": "Caprifoliaceae",
+     "score": 0.705
+    }
+   ],
+   "proposal": "Anchusa",
+   "proposal_rank": 21,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f47r": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "rnd",
+    "margin": "L",
+    "flower": "none",
+    "fcol": "n",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Althaea officinalis",
+     "arabic": "الختمية",
+     "family": "Malvaceae",
+     "score": 0.62
+    },
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.58
+    },
+    {
+     "latin": "Malva sylvestris",
+     "arabic": "الخبيزة",
+     "family": "Malvaceae",
+     "score": 0.555
+    }
+   ],
+   "proposal": "Medeola",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.04
+  },
+  "f47v": {
+   "traits": {
+    "root": "T",
+    "stem": "M",
+    "arr": "Bas",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Mandragora officinarum",
+     "arabic": "اليبروح (اللفاح)",
+     "family": "Solanaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Pulmonaria officinalis",
+     "arabic": "حشيشة الرئة",
+     "family": "Boraginaceae",
+     "score": 0.8
+    }
+   ],
+   "proposal": "Anchusa",
+   "proposal_rank": 5,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f48r": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "comp",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Matricaria chamomilla",
+     "arabic": "البابونج",
+     "family": "Asteraceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.76
+    },
+    {
+     "latin": "Centaurea centaurium",
+     "arabic": "القنطريون الكبير",
+     "family": "Asteraceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Hyoscyamus",
+   "proposal_rank": 93,
+   "proposal_in_reference": true,
+   "gap12": 0.09
+  },
+  "f48v": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "single",
+    "fcol": "by",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.825
+    },
+    {
+     "latin": "Matricaria chamomilla",
+     "arabic": "البابونج",
+     "family": "Asteraceae",
+     "score": 0.768
+    },
+    {
+     "latin": "Nigella sativa",
+     "arabic": "الحبة السوداء",
+     "family": "Ranunculaceae",
+     "score": 0.755
+    }
+   ],
+   "proposal": "Geum",
+   "proposal_rank": 6,
+   "proposal_in_reference": true,
+   "gap12": 0.057
+  },
+  "f49r": {
+   "traits": {
+    "root": "U",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "rnd",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "br",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Convolvulus scammonia",
+     "arabic": "السقمونيا",
+     "family": "Convolvulaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Convolvulus arvensis",
+     "arabic": "اللبلاب الحقلي",
+     "family": "Convolvulaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Asarum europaeum",
+     "arabic": "الأسارون",
+     "family": "Aristolochiaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Convolvulus",
+   "proposal_rank": 1,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f49v": {
+   "traits": {
+    "root": "U",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "rnd",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Nymphaea",
+     "arabic": "النيلوفر",
+     "family": "Nymphaeaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Cyclamen",
+     "arabic": "بخور مريم",
+     "family": "Primulaceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Vinca minor",
+     "arabic": "عناقية الصغرى",
+     "family": "Apocynaceae",
+     "score": 0.695
+    }
+   ],
+   "proposal": "Lunaria",
+   "proposal_rank": 155,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f50r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "ov",
+    "margin": "T",
+    "flower": "comp",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Dipsacus",
+     "arabic": "مشط الراعي",
+     "family": "Caprifoliaceae",
+     "score": 0.83
+    },
+    {
+     "latin": "Salvia officinalis",
+     "arabic": "المريمية",
+     "family": "Lamiaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Hieracium",
+     "arabic": "بوق الصقر",
+     "family": "Asteraceae",
+     "score": 0.75
+    }
+   ],
+   "proposal": "Cynara",
+   "proposal_rank": 14,
+   "proposal_in_reference": true,
+   "gap12": 0.055
+  },
+  "f50v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "Bas",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Pulmonaria officinalis",
+     "arabic": "حشيشة الرئة",
+     "family": "Boraginaceae",
+     "score": 0.88
+    },
+    {
+     "latin": "Mandragora officinarum",
+     "arabic": "اليبروح (اللفاح)",
+     "family": "Solanaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Convallaria majalis",
+     "arabic": "زنبق الوادي",
+     "family": "Asparagaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Umbelliferae",
+   "proposal_rank": 111,
+   "proposal_in_reference": true,
+   "gap12": 0.15
+  },
+  "f51r": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "umb",
+    "fcol": "rw",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Coriandrum sativum",
+     "arabic": "الكزبرة",
+     "family": "Apiaceae",
+     "score": 0.925
+    },
+    {
+     "latin": "Conium maculatum",
+     "arabic": "الشوكران",
+     "family": "Apiaceae",
+     "score": 0.925
+    },
+    {
+     "latin": "Anethum graveolens",
+     "arabic": "الشبت",
+     "family": "Apiaceae",
+     "score": 0.9
+    }
+   ],
+   "proposal": "Mandragora",
+   "proposal_rank": 156,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f51v": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "spike",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Echium vulgare",
+     "arabic": "لسان الحية",
+     "family": "Boraginaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Glycyrrhiza glabra",
+     "arabic": "عرق السوس",
+     "family": "Fabaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Lavandula",
+     "arabic": "الخزامى",
+     "family": "Lamiaceae",
+     "score": 0.755
+    }
+   ],
+   "proposal": "Lycopsis",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.025
+  },
+  "f52r": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Anchusa",
+     "arabic": "شنجار",
+     "family": "Boraginaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Symphytum officinale",
+     "arabic": "السنفيتون",
+     "family": "Boraginaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Aristolochia",
+   "proposal_rank": 59,
+   "proposal_in_reference": true,
+   "gap12": 0.1
+  },
+  "f52v": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "rnd",
+    "margin": "T",
+    "flower": "none",
+    "fcol": "n",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Althaea officinalis",
+     "arabic": "الختمية",
+     "family": "Malvaceae",
+     "score": 0.67
+    },
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.63
+    },
+    {
+     "latin": "Malva sylvestris",
+     "arabic": "الخبيزة",
+     "family": "Malvaceae",
+     "score": 0.605
+    }
+   ],
+   "proposal": "Acanthus",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.04
+  },
+  "f53r": {
+   "traits": {
+    "root": "X",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "T",
+    "flower": "comp",
+    "fcol": "rw",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Centaurea cyanus",
+     "arabic": "القنطريون العنبري",
+     "family": "Asteraceae",
+     "score": 0.7
+    },
+    {
+     "latin": "Inula helenium",
+     "arabic": "الراسن",
+     "family": "Asteraceae",
+     "score": 0.675
+    },
+    {
+     "latin": "Carduus / Cirsium",
+     "arabic": "الشوك",
+     "family": "Asteraceae",
+     "score": 0.65
+    }
+   ],
+   "proposal": "Inula helenium",
+   "proposal_rank": 2,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f53v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "lan",
+    "margin": "T",
+    "flower": "comp",
+    "fcol": "rb",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Dipsacus",
+     "arabic": "مشط الراعي",
+     "family": "Caprifoliaceae",
+     "score": 0.88
+    },
+    {
+     "latin": "Silene / Lychnis",
+     "arabic": "السيلين",
+     "family": "Caryophyllaceae",
+     "score": 0.685
+    },
+    {
+     "latin": "Hieracium",
+     "arabic": "بوق الصقر",
+     "family": "Asteraceae",
+     "score": 0.65
+    }
+   ],
+   "proposal": "Hieracium",
+   "proposal_rank": 3,
+   "proposal_in_reference": true,
+   "gap12": 0.195
+  },
+  "f54r": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "pinn",
+    "margin": "T",
+    "flower": "spike",
+    "fcol": "gr",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Agrimonia eupatoria",
+     "arabic": "الغافث",
+     "family": "Rosaceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Fumaria officinalis",
+     "arabic": "الشاهترج",
+     "family": "Papaveraceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Glycyrrhiza glabra",
+     "arabic": "عرق السوس",
+     "family": "Fabaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Carduus",
+   "proposal_rank": 16,
+   "proposal_in_reference": true,
+   "gap12": 0.075
+  },
+  "f54v": {
+   "traits": {
+    "root": "U",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "lan",
+    "margin": "E",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Symphytum officinale",
+     "arabic": "السنفيتون",
+     "family": "Boraginaceae",
+     "score": 0.925
+    },
+    {
+     "latin": "Lilium candidum",
+     "arabic": "الزنبق الأبيض",
+     "family": "Liliaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Anchusa",
+     "arabic": "شنجار",
+     "family": "Boraginaceae",
+     "score": 0.825
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.075
+  },
+  "f55r": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "single",
+    "fcol": "rb",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Malva sylvestris",
+     "arabic": "الخبيزة",
+     "family": "Malvaceae",
+     "score": 0.805
+    },
+    {
+     "latin": "Geranium robertianum",
+     "arabic": "إبرة الراعي",
+     "family": "Geraniaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.07
+  },
+  "f55v": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "lan",
+    "margin": "T",
+    "flower": "spike",
+    "fcol": "br",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Salvia officinalis",
+     "arabic": "المريمية",
+     "family": "Lamiaceae",
+     "score": 0.72
+    },
+    {
+     "latin": "Veronica officinalis",
+     "arabic": "الفيرونيكا",
+     "family": "Plantaginaceae",
+     "score": 0.695
+    },
+    {
+     "latin": "Betonica officinalis",
+     "arabic": "البطونيقا",
+     "family": "Lamiaceae",
+     "score": 0.675
+    }
+   ],
+   "proposal": "Colocasia ?",
+   "proposal_rank": 51,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f56r": {
+   "traits": {
+    "root": "X",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "none",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Borago officinalis",
+     "arabic": "لسان الثور",
+     "family": "Boraginaceae",
+     "score": 0.675
+    },
+    {
+     "latin": "Anchusa",
+     "arabic": "شنجار",
+     "family": "Boraginaceae",
+     "score": 0.675
+    },
+    {
+     "latin": "Cuscuta",
+     "arabic": "الكشوث",
+     "family": "Convolvulaceae",
+     "score": 0.65
+    }
+   ],
+   "proposal": "Borago officinalis",
+   "proposal_rank": 1,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f56v": {
+   "traits": {
+    "root": "U",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "single",
+    "fcol": "bw",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Anemone coronaria",
+     "arabic": "شقائق النعمان",
+     "family": "Ranunculaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Scabiosa / Knautia",
+     "arabic": "الجربية",
+     "family": "Caprifoliaceae",
+     "score": 0.735
+    },
+    {
+     "latin": "Geranium robertianum",
+     "arabic": "إبرة الراعي",
+     "family": "Geraniaceae",
+     "score": 0.675
+    }
+   ],
+   "proposal": "Aristolochia",
+   "proposal_rank": 143,
+   "proposal_in_reference": true,
+   "gap12": 0.015
+  },
+  "f57r": {
+   "traits": {
+    "root": "R",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "L",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Aquilegia vulgaris",
+     "arabic": "الأقلاجيا (العائق)",
+     "family": "Ranunculaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Potentilla erecta",
+     "arabic": "التورمنتيل",
+     "family": "Rosaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Ranunculus",
+     "arabic": "الحوذان",
+     "family": "Ranunculaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Geranium",
+   "proposal_rank": 11,
+   "proposal_in_reference": true,
+   "gap12": 0.05
+  },
+  "f65r": {
+   "traits": {
+    "root": "U",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "palm",
+    "margin": "T",
+    "flower": "umb",
+    "fcol": "w",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Coriandrum sativum",
+     "arabic": "الكزبرة",
+     "family": "Apiaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Conium maculatum",
+     "arabic": "الشوكران",
+     "family": "Apiaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Achillea millefolium",
+     "arabic": "ذيل الفأر (الأخيليا)",
+     "family": "Asteraceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Geranium",
+   "proposal_rank": 77,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f65v": {
+   "traits": {
+    "root": "F",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "gb",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Tragopogon",
+     "arabic": "لحية التيس",
+     "family": "Asteraceae",
+     "score": 0.78
+    },
+    {
+     "latin": "Centaurea cyanus",
+     "arabic": "القنطريون العنبري",
+     "family": "Asteraceae",
+     "score": 0.755
+    },
+    {
+     "latin": "Helichrysum stoechas",
+     "arabic": "الحشيشة الذهبية",
+     "family": "Asteraceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": "Anthemis / Matricaria",
+   "proposal_rank": 8,
+   "proposal_in_reference": true,
+   "gap12": 0.025
+  },
+  "f66v": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "bell",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Verbena officinalis",
+     "arabic": "رعي الحمام",
+     "family": "Verbenaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Scabiosa / Knautia",
+     "arabic": "الجربية",
+     "family": "Caprifoliaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Aquilegia vulgaris",
+     "arabic": "الأقلاجيا (العائق)",
+     "family": "Ranunculaceae",
+     "score": 0.625
+    }
+   ],
+   "proposal": "Aristolochia",
+   "proposal_rank": 105,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f87r": {
+   "traits": {
+    "root": "T",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "bw",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Gentiana lutea",
+     "arabic": "الجنطيانا",
+     "family": "Gentianaceae",
+     "score": 0.795
+    },
+    {
+     "latin": "Herniaria glabra",
+     "arabic": "حشيشة الفتق",
+     "family": "Caryophyllaceae",
+     "score": 0.745
+    },
+    {
+     "latin": "Sempervivum",
+     "arabic": "حي العالم الكبير",
+     "family": "Crassulaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.05
+  },
+  "f87v": {
+   "traits": {
+    "root": "T",
+    "stem": "M",
+    "arr": "Bas",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "umb",
+    "fcol": "r",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Foeniculum vulgare",
+     "arabic": "الشمر",
+     "family": "Apiaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Coriandrum sativum",
+     "arabic": "الكزبرة",
+     "family": "Apiaceae",
+     "score": 0.725
+    },
+    {
+     "latin": "Conium maculatum",
+     "arabic": "الشوكران",
+     "family": "Apiaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Primula, Tanacetum, Achillea",
+   "proposal_rank": 13,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f90v2": {
+   "traits": {
+    "root": "T",
+    "stem": "Br",
+    "arr": "A",
+    "leaf": "pinn",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "wg",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Daucus carota",
+     "arabic": "الجزر البري",
+     "family": "Apiaceae",
+     "score": 0.71
+    },
+    {
+     "latin": "Apium graveolens",
+     "arabic": "الكرفس",
+     "family": "Apiaceae",
+     "score": 0.71
+    },
+    {
+     "latin": "Pimpinella anisum",
+     "arabic": "الأنيسون",
+     "family": "Apiaceae",
+     "score": 0.71
+    }
+   ],
+   "proposal": "Osmunda regalis",
+   "proposal_rank": 64,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f90v1": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "A",
+    "leaf": "pinn",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Aquilegia vulgaris",
+     "arabic": "الأقلاجيا (العائق)",
+     "family": "Ranunculaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Geum urbanum",
+     "arabic": "حشيشة المبارك",
+     "family": "Rosaceae",
+     "score": 0.775
+    },
+    {
+     "latin": "Glycyrrhiza glabra",
+     "arabic": "عرق السوس",
+     "family": "Fabaceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Heracleum sphondylium",
+   "proposal_rank": 53,
+   "proposal_in_reference": true,
+   "gap12": 0.0
+  },
+  "f93r": {
+   "traits": {
+    "root": "F",
+    "stem": "S",
+    "arr": "O",
+    "leaf": "ov",
+    "margin": "E",
+    "flower": "comp",
+    "fcol": "y",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Arnica montana",
+     "arabic": "الأرنيكا",
+     "family": "Asteraceae",
+     "score": 0.78
+    },
+    {
+     "latin": "Calendula officinalis",
+     "arabic": "الآذريون",
+     "family": "Asteraceae",
+     "score": 0.755
+    },
+    {
+     "latin": "Hieracium",
+     "arabic": "بوق الصقر",
+     "family": "Asteraceae",
+     "score": 0.75
+    }
+   ],
+   "proposal": "Helianthus annuus",
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.025
+  },
+  "f93v": {
+   "traits": {
+    "root": "U",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "r",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Cynoglossum officinale",
+     "arabic": "لسان الكلب",
+     "family": "Boraginaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Tamus communis",
+     "arabic": "كرمة السفاح السوداء",
+     "family": "Dioscoreaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Helichrysum stoechas",
+     "arabic": "الحشيشة الذهبية",
+     "family": "Asteraceae",
+     "score": 0.7
+    }
+   ],
+   "proposal": null,
+   "proposal_rank": null,
+   "proposal_in_reference": false,
+   "gap12": 0.0
+  },
+  "f94r": {
+   "traits": {
+    "root": "T",
+    "stem": "M",
+    "arr": "Bas",
+    "leaf": "pinn",
+    "margin": "L",
+    "flower": "cluster",
+    "fcol": "b",
+    "fruit": "1",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Raphanus",
+     "arabic": "الفجل",
+     "family": "Brassicaceae",
+     "score": 0.675
+    },
+    {
+     "latin": "Rubus",
+     "arabic": "العليق",
+     "family": "Rosaceae",
+     "score": 0.6
+    },
+    {
+     "latin": "Fragaria vesca",
+     "arabic": "الفراولة البرية",
+     "family": "Rosaceae",
+     "score": 0.555
+    }
+   ],
+   "proposal": "Botrychium",
+   "proposal_rank": 57,
+   "proposal_in_reference": true,
+   "gap12": 0.075
+  },
+  "f95v2": {
+   "traits": {
+    "root": "F",
+    "stem": "Br",
+    "arr": "O",
+    "leaf": "ov",
+    "margin": "T",
+    "flower": "umb",
+    "fcol": "w",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Solanum nigrum",
+     "arabic": "عنب الثعلب",
+     "family": "Solanaceae",
+     "score": 0.75
+    },
+    {
+     "latin": "Melissa officinalis",
+     "arabic": "الترنجان",
+     "family": "Lamiaceae",
+     "score": 0.73
+    },
+    {
+     "latin": "Sambucus nigra",
+     "arabic": "البيلسان",
+     "family": "Adoxaceae",
+     "score": 0.73
+    }
+   ],
+   "proposal": "Actaea",
+   "proposal_rank": 68,
+   "proposal_in_reference": true,
+   "gap12": 0.02
+  },
+  "f95v1": {
+   "traits": {
+    "root": "R",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "dis",
+    "margin": "L",
+    "flower": "spike",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "0"
+   },
+   "top3": [
+    {
+     "latin": "Artemisia vulgaris",
+     "arabic": "البرنجاسف",
+     "family": "Asteraceae",
+     "score": 0.875
+    },
+    {
+     "latin": "Aconitum napellus",
+     "arabic": "خانق الذئب",
+     "family": "Ranunculaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Artemisia absinthium",
+     "arabic": "الأفسنتين",
+     "family": "Asteraceae",
+     "score": 0.775
+    }
+   ],
+   "proposal": "Artemisia absinthium",
+   "proposal_rank": 1,
+   "proposal_in_reference": true,
+   "gap12": 0.075
+  },
+  "f96r": {
+   "traits": {
+    "root": "R",
+    "stem": "S",
+    "arr": "W",
+    "leaf": "lin",
+    "margin": "E",
+    "flower": "single",
+    "fcol": "b",
+    "fruit": "0",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Iris",
+     "arabic": "السوسن",
+     "family": "Iridaceae",
+     "score": 0.925
+    },
+    {
+     "latin": "Crocus sativus",
+     "arabic": "الزعفران",
+     "family": "Iridaceae",
+     "score": 0.8
+    },
+    {
+     "latin": "Narcissus",
+     "arabic": "النرجس",
+     "family": "Amaryllidaceae",
+     "score": 0.725
+    }
+   ],
+   "proposal": "Dipsacus / Calendula",
+   "proposal_rank": 40,
+   "proposal_in_reference": true,
+   "gap12": 0.125
+  },
+  "f96v": {
+   "traits": {
+    "root": "U",
+    "stem": "M",
+    "arr": "A",
+    "leaf": "hrt",
+    "margin": "E",
+    "flower": "cluster",
+    "fcol": "r",
+    "fruit": "1",
+    "wrap": "1"
+   },
+   "top3": [
+    {
+     "latin": "Tamus communis",
+     "arabic": "كرمة السفاح السوداء",
+     "family": "Dioscoreaceae",
+     "score": 1.0
+    },
+    {
+     "latin": "Smilax aspera",
+     "arabic": "العشبة (الفشاغ)",
+     "family": "Smilacaceae",
+     "score": 0.85
+    },
+    {
+     "latin": "Lunaria annua",
+     "arabic": "الفضية",
+     "family": "Brassicaceae",
+     "score": 0.825
+    }
+   ],
+   "proposal": "Smilax / Chenopodium",
+   "proposal_rank": 2,
+   "proposal_in_reference": true,
+   "gap12": 0.15
+  }
+ },
+ "reference_plants": 168,
+ "agreement": {
+  "pages_with_proposal": 109,
+  "proposal_in_reference": 100,
+  "in_top3": 16,
+  "in_top10": 29,
+  "median_rank": 25,
+  "null_mean_in_top3": 2.4905,
+  "null_95": 5,
+  "p": 0.0004997501249375312
+ },
+ "top_family": {
+  "f1v": "Apocynaceae",
+  "f2r": "Asteraceae",
+  "f2v": "Nymphaeaceae",
+  "f3r": "Dryopteridaceae",
+  "f3v": "Geraniaceae",
+  "f4r": "Caryophyllaceae",
+  "f4v": "Boraginaceae",
+  "f5r": "Boraginaceae",
+  "f5v": "Malvaceae",
+  "f6r": "Papaveraceae",
+  "f6v": "Ranunculaceae",
+  "f7r": "Polypodiaceae",
+  "f7v": "Malvaceae",
+  "f8r": "Violaceae",
+  "f8v": "Boraginaceae",
+  "f9r": "Papaveraceae",
+  "f9v": "Geraniaceae",
+  "f10r": "Asteraceae",
+  "f10v": "Boraginaceae",
+  "f11r": "Crassulaceae",
+  "f11v": "Apocynaceae",
+  "f13r": "Polygonaceae",
+  "f13v": "Crassulaceae",
+  "f14r": "Iridaceae",
+  "f14v": "Asteraceae",
+  "f15r": "Ranunculaceae",
+  "f15v": "Menyanthaceae",
+  "f16r": "Ranunculaceae",
+  "f16v": "Iridaceae",
+  "f17r": "Lamiaceae",
+  "f17v": "Araceae",
+  "f18r": "Asteraceae",
+  "f18v": "Asteraceae",
+  "f19r": "Rosaceae",
+  "f19v": "Iridaceae",
+  "f20r": "Araceae",
+  "f20v": "Amaryllidaceae",
+  "f21r": "Crassulaceae",
+  "f21v": "Ranunculaceae",
+  "f22r": "Lamiaceae",
+  "f22v": "Boraginaceae",
+  "f23r": "Ranunculaceae",
+  "f23v": "Violaceae",
+  "f24r": "Asteraceae",
+  "f24v": "Dioscoreaceae",
+  "f25r": "Primulaceae",
+  "f25v": "Aspleniaceae",
+  "f26r": "Ranunculaceae",
+  "f26v": "Brassicaceae",
+  "f27r": "Violaceae",
+  "f27v": "Asteraceae",
+  "f28r": "Lamiaceae",
+  "f28v": "Orchidaceae",
+  "f29r": "Polygonaceae",
+  "f29v": "Ranunculaceae",
+  "f30r": "Boraginaceae",
+  "f30v": "Adoxaceae",
+  "f31r": "Asteraceae",
+  "f31v": "Asteraceae",
+  "f32r": "Urticaceae",
+  "f32v": "Ranunculaceae",
+  "f33r": "Asteraceae",
+  "f33v": "Asteraceae",
+  "f34r": "Asteraceae",
+  "f34v": "Solanaceae",
+  "f35r": "Nymphaeaceae",
+  "f35v": "Cucurbitaceae",
+  "f36r": "Rosaceae",
+  "f36v": "Asteraceae",
+  "f37r": "Boraginaceae",
+  "f37v": "Geraniaceae",
+  "f38r": "Ranunculaceae",
+  "f38v": "Asteraceae",
+  "f39r": "Boraginaceae",
+  "f39v": "Urticaceae",
+  "f40r": "Caprifoliaceae",
+  "f40v": "Asteraceae",
+  "f41r": "Verbenaceae",
+  "f41v": "Apiaceae",
+  "f42r": "Solanaceae",
+  "f42v": "Primulaceae",
+  "f43r": "Asteraceae",
+  "f43v": "Asteraceae",
+  "f44r": "Boraginaceae",
+  "f44v": "Malvaceae",
+  "f45r": "Fabaceae",
+  "f45v": "Plantaginaceae",
+  "f46r": "Asteraceae",
+  "f46v": "Asteraceae",
+  "f47r": "Malvaceae",
+  "f47v": "Solanaceae",
+  "f48r": "Asteraceae",
+  "f48v": "Ranunculaceae",
+  "f49r": "Convolvulaceae",
+  "f49v": "Nymphaeaceae",
+  "f50r": "Caprifoliaceae",
+  "f50v": "Boraginaceae",
+  "f51r": "Apiaceae",
+  "f51v": "Boraginaceae",
+  "f52r": "Boraginaceae",
+  "f52v": "Malvaceae",
+  "f53r": "Asteraceae",
+  "f53v": "Caprifoliaceae",
+  "f54r": "Rosaceae",
+  "f54v": "Boraginaceae",
+  "f55r": "Ranunculaceae",
+  "f55v": "Lamiaceae",
+  "f56r": "Boraginaceae",
+  "f56v": "Ranunculaceae",
+  "f57r": "Ranunculaceae",
+  "f65r": "Apiaceae",
+  "f65v": "Asteraceae",
+  "f66v": "Verbenaceae",
+  "f87r": "Gentianaceae",
+  "f87v": "Apiaceae",
+  "f90v2": "Apiaceae",
+  "f90v1": "Ranunculaceae",
+  "f93r": "Asteraceae",
+  "f93v": "Boraginaceae",
+  "f94r": "Brassicaceae",
+  "f95v2": "Solanaceae",
+  "f95v1": "Asteraceae",
+  "f96r": "Iridaceae",
+  "f96v": "Dioscoreaceae"
+ },
+ "family_counts": {
+  "Asteraceae": 24,
+  "Boraginaceae": 15,
+  "Ranunculaceae": 14,
+  "Malvaceae": 5,
+  "Apiaceae": 5,
+  "Iridaceae": 4,
+  "Lamiaceae": 4,
+  "Solanaceae": 4,
+  "Nymphaeaceae": 3,
+  "Geraniaceae": 3,
+  "Violaceae": 3,
+  "Crassulaceae": 3,
+  "Rosaceae": 3,
+  "Caprifoliaceae": 3,
+  "Apocynaceae": 2,
+  "Papaveraceae": 2,
+  "Polygonaceae": 2,
+  "Araceae": 2,
+  "Dioscoreaceae": 2,
+  "Primulaceae": 2,
+  "Brassicaceae": 2,
+  "Urticaceae": 2,
+  "Verbenaceae": 2,
+  "Dryopteridaceae": 1,
+  "Caryophyllaceae": 1,
+  "Polypodiaceae": 1,
+  "Menyanthaceae": 1,
+  "Amaryllidaceae": 1,
+  "Aspleniaceae": 1,
+  "Orchidaceae": 1,
+  "Adoxaceae": 1,
+  "Cucurbitaceae": 1,
+  "Fabaceae": 1,
+  "Plantaginaceae": 1,
+  "Convolvulaceae": 1,
+  "Gentianaceae": 1
+ },
+ "wrap_share": 0.7258064516129032,
+ "trait_counts": {
+  "root": {
+   "F": 52,
+   "R": 31,
+   "T": 19,
+   "U": 18,
+   "B": 2,
+   "X": 2
+  },
+  "stem": {
+   "S": 59,
+   "M": 40,
+   "Br": 25
+  },
+  "arr": {
+   "A": 75,
+   "O": 17,
+   "Bas": 15,
+   "W": 12,
+   "One": 5
+  },
+  "leaf": {
+   "ov": 30,
+   "palm": 19,
+   "lan": 18,
+   "dis": 17,
+   "rnd": 13,
+   "pinn": 10,
+   "lin": 9,
+   "hrt": 6,
+   "none": 2
+  },
+  "margin": {
+   "E": 59,
+   "L": 34,
+   "T": 31
+  },
+  "flower": {
+   "single": 30,
+   "comp": 26,
+   "spike": 19,
+   "bell": 18,
+   "cluster": 17,
+   "none": 7,
+   "umb": 7
+  },
+  "fcol": {
+   "b": 46,
+   "r": 14,
+   "w": 12,
+   "n": 8,
+   "br": 8,
+   "rb": 7,
+   "bw": 6,
+   "wy": 5,
+   "by": 4,
+   "y": 4,
+   "rw": 3,
+   "wr": 2,
+   "gb": 2,
+   "gw": 1,
+   "gr": 1,
+   "wg": 1
+  },
+  "fruit": {
+   "0": 106,
+   "1": 18
+  },
+  "wrap": {
+   "1": 90,
+   "0": 34
+  }
+ }
+}

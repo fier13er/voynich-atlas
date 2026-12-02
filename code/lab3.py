@@ -31,15 +31,26 @@ STRIP = re.compile('[̀-ͯ]')
 def letters_of(text):
     t = unicodedata.normalize('NFD', text.lower())
     t = STRIP.sub('', t)
-    return [w for w in re.findall(r'[a-z]+', t)]
+    ascii_share = len(re.findall(r'[a-z]', t)) / max(1, len(re.findall(r'[^\W\d_]', t)))
+    if ascii_share > 0.5:
+        return [w for w in re.findall(r'[a-z]+', t)]
+    # Hebrew, Arabic, Greek: any letter; vowel points and accents were removed above; Greek final sigma joins sigma
+    t = t.replace('ς', 'σ')
+    return [w for w in re.findall(r'[^\W\d_]+', t)]
 def lang_words(name):
     p = os.path.join(DATA, name + '.txt')
     if os.path.exists(p):
         return letters_of(open(p, encoding='utf-8').read())[:250000]
     EB = os.path.join(EXT4, 'ebible')
     meta = {r['code']: r for r in csv.DictReader(open(os.path.join(EB, 'metadata/lang_details.tsv'), encoding='utf-8'), delimiter='\t')}
-    code = {'Occitan': 'oci', 'Catalan': 'cat', 'Czech': 'ces', 'Portuguese': 'por', 'Hungarian': 'hun', 'Dutch': 'nld', 'Polish': 'pol', 'Romanian': 'ron'}.get(name)
+    if name == 'Hebrew':                      # Maimonides (Mishneh Torah) and Genesis, unvocalised
+        yh = os.path.join(os.path.dirname(EXT4.rstrip('/')), 'ext', 'yale/Corpora/Historical_texts')
+        return letters_of(open(os.path.join(yh, 'Hebrew_Mishneh'), encoding='utf-8', errors='ignore').read() + ' ' +
+                          open(os.path.join(yh, 'Hebrew_Bereshit'), encoding='utf-8', errors='ignore').read())[:250000]
+    code = {'Occitan': 'oci', 'Catalan': 'cat', 'Czech': 'ces', 'Portuguese': 'por', 'Hungarian': 'hun', 'Dutch': 'nld', 'Polish': 'pol', 'Romanian': 'ron', 'Greek': 'grc'}.get(name)
     fs = sorted(glob.glob(os.path.join(EB, f'corpus/{code}-*.txt'))) if code else []
+    if code == 'grc' and os.path.exists(os.path.join(EB, 'corpus/grc-grcbyz.txt')):
+        fs = [os.path.join(EB, 'corpus/grc-grcbyz.txt')]            # Byzantine text
     if not fs:
         wk = os.path.join(os.path.dirname(EXT4.rstrip('/')), 'ext', 'yale/Corpora/Wikipedia_texts/full', name)
         if os.path.exists(wk):

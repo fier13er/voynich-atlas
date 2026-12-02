@@ -300,7 +300,7 @@ def deep_page(p, f, I, title_ar, lev=0):
     tw = top_words_chart(f, I) if lev < 1 else ''
     mid = (f'<div class="row2"><div class="c50">{tw}</div><div class="c50">{ctx_html}</div></div>' if tw else ctx_html)
     return (f'<section class="fp pc s{I}" data-f="{E(f)}#c">{corners}{band(f, I, "قراءة موسّعة: " + E(title_ar))}<div class="deep">'
-            f'<h3>ما الذي ترجّحه الأدلة هنا؟</h3>{"".join(f"<p>{x}</p>" for x in hyp)}{evidence_html(p, f, I)}{pm}{mid}'
+            f'<h3>ما الذي ترجّحه الأدلة هنا؟</h3>{"".join(f"<p>{x}</p>" for x in hyp)}{evidence_html(p, f, I)}{plant_box(f) if I == "H" and lev < 4 else ""}{pm}{mid}'
             + (anatomy(f, I) if lev < 2 else '')
             + (first_line_gloss(f) if lev < 3 else '')
             + (compare_nearest(f, I) if lev < 1 else '')
@@ -330,6 +330,44 @@ def side_fact(f, I):
 
 # ---------------------------------------------------------------- the derived language (chapter 16) and the evidence behind each reading
 import csv as _csv
+# trait coding of the drawings and the three nearest plants (chapter 15, section 11)
+_PMT = json.load(open(os.path.join(OUT, 'plant_match.json'), encoding='utf-8')) if os.path.exists(os.path.join(OUT, 'plant_match.json')) else {'pages': {}}
+_PRG = {}
+exec(open(os.path.join(HERE, 'plant_ref.py'), encoding='utf-8').read(), _PRG)
+_PREF = {r['latin']: r for r in _PRG['load']()}
+_TAR = {'root': ('الجذر', {'T': 'وتدي', 'B': 'بصلي', 'R': 'جذمور أفقي', 'U': 'درني', 'F': 'ليفي', 'X': 'غير مألوف'}),
+        'arr': ('الأوراق', {'A': 'متبادلة', 'O': 'متقابلة', 'W': 'في تاج أو سوار', 'Bas': 'وردة قاعدية', 'One': 'ورقة واحدة'}),
+        'leaf': ('شكلها', {'lin': 'شريطية', 'lan': 'رمحية', 'ov': 'بيضوية', 'rnd': 'مستديرة', 'hrt': 'قلبية أو سهمية', 'palm': 'كفية مفصصة', 'pinn': 'مركبة ريشية', 'dis': 'عميقة التقطيع', 'none': 'لا أوراق'}),
+        'margin': ('حافتها', {'E': 'ملساء', 'T': 'مسننة', 'L': 'مفصصة'}),
+        'flower': ('الزهرة', {'umb': 'خيمية', 'comp': 'رأس مركّب', 'bell': 'جرسية', 'spike': 'سنبلة', 'single': 'مفردة', 'cluster': 'عنقود', 'none': 'بلا زهرة'}),
+        'fruit': ('ثمر ظاهر', {'1': 'نعم', '0': 'لا'})}
+_COL = {'b': 'أزرق', 'r': 'أحمر', 'w': 'أبيض', 'y': 'أصفر أو بني', 'g': 'أخضر', 'n': ''}
+def plant_box(f):
+    d = _PMT['pages'].get(f)
+    if not d:
+        return ''
+    t = d['traits']
+    tr = '، '.join(f'{_TAR[k][0]} {_TAR[k][1].get(t[k], t[k])}' for k in ('root', 'arr', 'leaf', 'margin', 'flower')) + ('، وفيها ثمر ظاهر' if t['fruit'] == '1' else '')
+    col = ' و'.join(x for x in (_COL.get(c, '') for c in t['fcol']) if x)
+    tops = ''.join(f'<li>{E(c["arabic"])} <span class="lat">{E(c["latin"])}</span> <b>{c["score"]:.2f}</b></li>' for c in d['top3'])
+    prop = ''
+    if d.get('proposal'):
+        r = d.get('proposal_rank')
+        ref = next((x for x in _PREF.values() if any(g in x['latin'].lower() for g in d['proposal'].lower().replace('/', ' ').split() if len(g) > 3)), None)
+        if r and r <= 3:
+            hit = d['top3'][r - 1]['latin']
+            if hit.lower() == d['proposal'].lower():
+                prop = f'الاقتراح القديم ({E(d["proposal"])}) في المرتبة {r}: يتفق مع الرسم.'
+            else:
+                prop = f'الاقتراح القديم ({E(d["proposal"])}) من جنس المرشح {r} ({E(hit)}): يتفق مع الرسم في الجنس.'
+        elif ref:
+            diff = [(_TAR[k][0], _TAR[k][1].get(ref[k], ref[k]), _TAR[k][1].get(t[k], t[k])) for k in ('root', 'arr', 'leaf', 'flower') if ref[k] != t[k]]
+            why = '؛ '.join(f'{a} فيها {b} وفي الرسم {c}' for a, b, c in diff[:3])
+            prop = f'الاقتراح القديم ({E(d["proposal"])}) في المرتبة {r} من {_PMT.get("reference_plants", len(_PREF))}' + (f': {why}.' if why else '.')
+        else:
+            prop = f'الاقتراح القديم ({E(d["proposal"])}) ليس في قائمة المقارنة.'
+    return (f'<div class="pbox"><h4>صفات الرسم وأقرب النباتات</h4><p>{tr}' + (f'، ولون الزهرة {col}' if col else '') + '.</p>'
+            f'<ol class="ptop">{tops}</ol><p class="pp">{prop}</p></div>')
 LEXA = {}
 _lp = os.path.join(OUT, 'voynich_lexicon.csv')
 if os.path.exists(_lp):

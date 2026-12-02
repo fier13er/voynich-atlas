@@ -87,3 +87,24 @@ SHA-256(salt + "\n" + plaintext). Anyone who recovers the plaintext can be check
 - `code/tests10.py`: the hand cipher on measures it was not built for (hapax, Zipf, slots, section differences).
 - `code/tests7b.py`: handwriting with whole quires held out and a same-scribe two-quire control.
 - `code/ink_offset.py`: mirrored paint offsets between facing pages.
+
+## Preregistered image and anchor tests (round 6)
+The plan, criteria and thresholds were written in `prereg/PREREGISTRATION.md` and committed (with its SHA-256) before any of these ran.
+- `code/plant_codes.py`, `code/plant_recode.py`: trait coding of all 124 herbal drawings (root, stem, leaf arrangement, leaf shape and
+  margin, flower type, colours, fruit) and a blind recode of 30 shuffled pages for test-retest kappa.
+- `code/plant_ref.py`, `code/plant_match.py`: 168 reference medicinal plants (Dioscorides, Circa instans, 15th-century herbals);
+  weighted trait similarity, top 3 per page, agreement with earlier proposals at genus level against a shuffle null.
+- `code/plant_family_test.py`: the chapter-5 family test with trait-derived families, with power.
+- `code/pharma_link.py`: leaf-shape matching of pharmacy plants to herbal pages (validated on split herbal pages), then the
+  label-in-text test against random pages.
+- `code/colours.py`: paint classes (HSV, pen strokes removed) by section, scribe and quire.
+- `code/diagram_numbers.py`: counts of radial texts, star labels and rings in 15 diagrams; tests for 28, 36, 12, 7 and 4.
+- `code/anchors.py`: exhaustive one-key search for plant names in the first words of 16 anchor pages (Latin, Italian, both),
+  frozen on half and tested on the other half, against shuffled names.
+- `code/tests11.py`: per-section tables and bilingual plaintext for the hand cipher.
+- `code/handwork.py`, `code/check_hand.py`: a printable worksheet for enciphering a page by hand, to time it and count errors.
+- `code/preprint.py`: the English preprint.
+- `docs/REPRODUCTION_BRIEF.md`: what an independent programmer should re-implement, and the numbers to match.
+- `docs/FORUM_POST_voynich_ninja.md`: the challenge announcement.
+
+The challenge plaintext, its salt and the key of the expert atlas are not in this repository.

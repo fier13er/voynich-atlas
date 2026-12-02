@@ -1,4 +1,4 @@
-def build(plain_src):
+def build(plain_src, deal_seed=None):
     # what a cipher clerk could keep on the desk: (1) a homophone table built like a nomenclator, (2) a small "joining" table
     # saying which word beginnings follow which endings, (3) two line conventions (fresh start on each line; p/f for t/k in the
     # first line of a paragraph; an m-ending at the end of a line) - all of them simple lookups, no arithmetic.
@@ -27,6 +27,8 @@ def build(plain_src):
     for t, w in zip(rare_first, pool[::-1]):        # every token gets at least one shape (rare tokens take rare shapes)
         H[t].append(w); have[t] += vf[w] / vtot
     pool = pool[:len(pool) - len(rare_first)]
+    if deal_seed is not None:            # another clerk, another table: the same shapes dealt in another order
+        rd = random.Random(deal_seed); pool = pool[:]; rd.shuffle(pool)
     for w in pool:
         t = max(need, key=lambda t_: need[t_] - have[t_])
         H[t].append(w); have[t] += vf[w] / vtot
@@ -68,6 +70,8 @@ def build(plain_src):
                             elif prev is not None:
                                 x *= link.get((prev, g0), 0.05) ** 1.4
                         wts.append(x)
+                    if not sum(wts):                 # no candidate fits here: take any of them by its frequency
+                        wts = [vf[w] or 1 for w in cand]
                     w = rr.choices(cand, weights=wts)[0]
                     if line_rules and rr.random() < (0.55 if li == 0 else 0.03):
                         w = to_pf(w)

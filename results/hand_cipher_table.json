@@ -1,0 +1,1358 @@
+{
+ "table": {
+  "i": [
+   "daiin",
+   "dar",
+   "okaiin",
+   "otedy",
+   "okeedy",
+   "air",
+   "sheky",
+   "qoeedy",
+   "g",
+   "tchody",
+   "oteeol",
+   "oko",
+   "chodaly",
+   "okalor",
+   "cthan"
+  ],
+  "u": [
+   "ol",
+   "or",
+   "dal",
+   "cheol",
+   "otal",
+   "shor",
+   "sheor",
+   "cheal",
+   "ary",
+   "chkain",
+   "cheodain",
+   "aror",
+   "ykeeedy",
+   "qokoldy"
+  ],
+  "a": [
+   "chedy",
+   "chey",
+   "dy",
+   "okeey",
+   "okal",
+   "shy",
+   "sheody",
+   "shcthy",
+   "chocthy",
+   "chkar",
+   "olchy",
+   "raraiin",
+   "ok",
+   "oeear"
+  ],
+  "e": [
+   "aiin",
+   "chol",
+   "qokaiin",
+   "qoky",
+   "sho",
+   "cheor",
+   "cthey",
+   "chees",
+   "okchor",
+   "qoar",
+   "okcho",
+   "ctheody",
+   "chokeol",
+   "dydy"
+  ],
+  "t": [
+   "shedy",
+   "qokain",
+   "shol",
+   "y",
+   "chody",
+   "chear",
+   "ches",
+   "dan",
+   "yshey",
+   "ksho",
+   "chokey"
+  ],
+  "r": [
+   "qokeedy",
+   "s",
+   "qokar",
+   "otar",
+   "oteedy",
+   "lkaiin",
+   "qokeody",
+   "aly",
+   "orol"
+  ],
+  "s": [
+   "qokeey",
+   "chor",
+   "chdy",
+   "okar",
+   "dair",
+   "qokeol",
+   "ykeedy",
+   "lshey",
+   "shocthy"
+  ],
+  "n": [
+   "ar",
+   "al",
+   "otaiin",
+   "okedy",
+   "qoteedy",
+   "kedy",
+   "olkedy",
+   "chdar",
+   "qodar"
+  ],
+  "m": [
+   "shey",
+   "cheey",
+   "chckhy",
+   "qotedy",
+   "sal",
+   "olkaiin",
+   "qokaly"
+  ],
+  "o": [
+   "qokedy",
+   "qol",
+   "lchedy",
+   "otain",
+   "checkhy",
+   "olor",
+   "lchdy"
+  ],
+  "c": [
+   "dain",
+   "okain",
+   "cthy",
+   "raiin",
+   "olaiin",
+   "daly"
+  ],
+  "l": [
+   "qokal",
+   "saiin",
+   "sheol",
+   "cheedy",
+   "choty"
+  ],
+  "d": [
+   "sheey",
+   "dol",
+   "cheody",
+   "qokchdy"
+  ],
+  "p": [
+   "chy",
+   "oteey",
+   "shckhy",
+   "chos"
+  ],
+  "tu": [
+   "qokey",
+   "cheo"
+  ],
+  "um": [
+   "qokol",
+   "okeol"
+  ],
+  "er": [
+   "oty",
+   "ykaiin"
+  ],
+  "b": [
+   "oky",
+   "o"
+  ],
+  "us": [
+   "ain",
+   "qotol"
+  ],
+  "qu": [
+   "qoty",
+   "ykeey"
+  ],
+  "is": [
+   "sheedy",
+   "oly"
+  ],
+  "in": [
+   "qotaiin",
+   "okey"
+  ],
+  "g": [
+   "chcthy",
+   "chaiin"
+  ],
+  "q": [
+   "r",
+   "cthor"
+  ],
+  "te": [
+   "dor",
+   "shdy"
+  ],
+  "nt": [
+   "otol",
+   "tar"
+  ],
+  "ri": [
+   "sar",
+   "qodaiin"
+  ],
+  "ra": [
+   "sol",
+   "otey"
+  ],
+  "ae": [
+   "okol",
+   "aiiin"
+  ],
+  "en": [
+   "qokchy",
+   "keey"
+  ],
+  "it": [
+   "sain",
+   "lkeey"
+  ],
+  "at": [
+   "char",
+   "taiin"
+  ],
+  "ta": [
+   "kaiin",
+   "l"
+  ],
+  "ic": [
+   "qotain",
+   "olkeey"
+  ],
+  "ti": [
+   "qotchy",
+   "ody"
+  ],
+  "es": [
+   "qotar",
+   "otor"
+  ],
+  "di": [
+   "cthol",
+   "sy"
+  ],
+  "or": [
+   "cho",
+   "oraiin"
+  ],
+  "ur": [
+   "cheky"
+  ],
+  "f": [
+   "qotal"
+  ],
+  "re": [
+   "odaiin"
+  ],
+  "et": [
+   "shody"
+  ],
+  "st": [
+   "sor"
+  ],
+  "li": [
+   "keedy"
+  ],
+  "an": [
+   "kar"
+  ],
+  "si": [
+   "kain"
+  ],
+  "ue": [
+   "chal"
+  ],
+  "h": [
+   "tol"
+  ],
+  "uo": [
+   "lchey"
+  ],
+  "iu": [
+   "chodaiin"
+  ],
+  "ui": [
+   "sheo"
+  ],
+  "ci": [
+   "ytaiin"
+  ],
+  "em": [
+   "lor"
+  ],
+  "am": [
+   "lol"
+  ],
+  "se": [
+   "otchy"
+  ],
+  "ar": [
+   "tedy"
+  ],
+  "od": [
+   "lshedy"
+  ],
+  "ni": [
+   "lkeedy"
+  ],
+  "ia": [
+   "olkeedy"
+  ],
+  "ma": [
+   "qoteey"
+  ],
+  "cu": [
+   "ckhy"
+  ],
+  "ca": [
+   "qokchedy"
+  ],
+  "ru": [
+   "olchedy"
+  ],
+  "un": [
+   "kol"
+  ],
+  "su": [
+   "qokor"
+  ],
+  "as": [
+   "dshedy"
+  ],
+  "sa": [
+   "sheckhy"
+  ],
+  "la": [
+   "lkain"
+  ],
+  "de": [
+   "ykar"
+  ],
+  "na": [
+   "tchedy"
+  ],
+  "ua": [
+   "ckhey"
+  ],
+  "mi": [
+   "d"
+  ],
+  "al": [
+   "cheos"
+  ],
+  "ec": [
+   "olchey"
+  ],
+  "me": [
+   "qotor"
+  ],
+  "ol": [
+   "chl"
+  ],
+  "ne": [
+   "oldy"
+  ],
+  "au": [
+   "dchedy"
+  ],
+  "im": [
+   "rain"
+  ],
+  "on": [
+   "dchor"
+  ],
+  "ce": [
+   "oaiin"
+  ],
+  "x": [
+   "okeeey"
+  ],
+  "ea": [
+   "ytar"
+  ],
+  "mu": [
+   "ycheey"
+  ],
+  "nd": [
+   "ky"
+  ],
+  "ro": [
+   "qotey"
+  ],
+  "ut": [
+   "tor"
+  ],
+  "ul": [
+   "ykedy"
+  ],
+  "oc": [
+   "kchol"
+  ],
+  "ac": [
+   "ched"
+  ],
+  "nu": [
+   "cthar"
+  ],
+  "el": [
+   "shaiin"
+  ],
+  "om": [
+   "shear"
+  ],
+  "ct": [
+   "kchor"
+  ],
+  "ss": [
+   "tchy"
+  ],
+  "no": [
+   "ydaiin"
+  ],
+  "ad": [
+   "kchey"
+  ],
+  "bu": [
+   "tal"
+  ],
+  "sc": [
+   "lky"
+  ],
+  "os": [
+   "rar"
+  ],
+  "ap": [
+   "chokaiin"
+  ],
+  "pe": [
+   "ychor"
+  ],
+  "io": [
+   "ty"
+  ],
+  "rb": [
+   "qody"
+  ],
+  "ib": [
+   "ory"
+  ],
+  "le": [
+   "qotchor"
+  ],
+  "co": [
+   "ycheol"
+  ],
+  "pr": [
+   "ly"
+  ],
+  "sp": [
+   "cthaiin"
+  ],
+  "gr": [
+   "ytain"
+  ],
+  "il": [
+   "chodar"
+  ],
+  "ll": [
+   "qotchol"
+  ],
+  "id": [
+   "ry"
+  ],
+  "lo": [
+   "chckhdy"
+  ],
+  "ed": [
+   "shky"
+  ],
+  "ab": [
+   "tair"
+  ],
+  "lu": [
+   "ychedy"
+  ],
+  "mo": [
+   "qodain"
+  ],
+  "po": [
+   "ckheey"
+  ],
+  "du": [
+   "shedaiin"
+  ],
+  "pa": [
+   "ckhor"
+  ],
+  "ex": [
+   "keeo"
+  ],
+  "eo": [
+   "ykeody"
+  ],
+  "tr": [
+   "cheeol"
+  ],
+  "uc": [
+   "cheockhy"
+  ],
+  "aa": [
+   "qok"
+  ],
+  "ba": [
+   "lkl"
+  ],
+  "nc": [
+   "tody"
+  ],
+  "ns": [
+   "lsheey"
+  ],
+  "sq": [
+   "tshedy"
+  ],
+  "ei": [
+   "lkchey"
+  ],
+  "y": [
+   "daiidy"
+  ],
+  "pi": [
+   "chd"
+  ],
+  "do": [
+   "chcthedy"
+  ],
+  "mp": [
+   "qockhol"
+  ],
+  "op": [
+   "ycheeo"
+  ],
+  "ag": [
+   "alkain"
+  ],
+  "ie": [
+   "ochor"
+  ],
+  "pu": [
+   "tcheey"
+  ],
+  "tq": [
+   "kshey"
+  ],
+  "aq": [
+   "chary"
+  ],
+  "eu": [
+   "orchey"
+  ],
+  "da": [
+   "oeees"
+  ],
+  "ha": [
+   "doiir"
+  ],
+  "ee": [
+   "soiiin"
+  ],
+  "ep": [
+   "chkchy"
+  ],
+  "rs": [
+   "ykchol"
+  ],
+  "ms": [
+   "ykcho"
+  ],
+  "fr": [
+   "olr"
+  ],
+  "ge": [
+   "olkchedy"
+  ],
+  "to": [
+   "qoteeol"
+  ],
+  "ip": [
+   "chekey"
+  ],
+  "mc": [
+   "arar"
+  ],
+  "bi": [
+   "octhey"
+  ],
+  "rt": [
+   "oltedy"
+  ],
+  "bo": [
+   "orair"
+  ],
+  "mm": [
+   "qolkain"
+  ],
+  "so": [
+   "ldar"
+  ],
+  "ii": [
+   "kcheey"
+  ],
+  "ig": [
+   "chaly"
+  ],
+  "th": [
+   "qokeeedy"
+  ],
+  "be": [
+   "cheoty"
+  ],
+  "gn": [
+   "chetain"
+  ],
+  "lt": [
+   "olal"
+  ],
+  "eq": [
+   "cheedar"
+  ],
+  "gi": [
+   "chot"
+  ],
+  "ud": [
+   "cthod"
+  ],
+  "ir": [
+   "dshol"
+  ],
+  "gu": [
+   "chotain"
+  ],
+  "fe": [
+   "solchey"
+  ],
+  "ng": [
+   "shoikhy"
+  ],
+  "sf": [
+   "olkchdy"
+  ],
+  "mq": [
+   "okaral"
+  ],
+  "fo": [
+   "qoedy"
+  ],
+  "oq": [
+   "shs"
+  ],
+  "sn": [
+   "yd"
+  ],
+  "ot": [
+   "otcheey"
+  ],
+  "md": [
+   "chetaiin"
+  ],
+  "rg": [
+   "sheokey"
+  ],
+  "ga": [
+   "sodal"
+  ],
+  "he": [
+   "sarar"
+  ],
+  "rp": [
+   "kedar"
+  ],
+  "ts": [
+   "sheet"
+  ],
+  "ai": [
+   "chetedy"
+  ],
+  "rq": [
+   "keedal"
+  ],
+  "ho": [
+   "choshy"
+  ],
+  "tc": [
+   "qotchody"
+  ],
+  "sh": [
+   "lcheody"
+  ],
+  "rc": [
+   "keear"
+  ],
+  "mn": [
+   "qoteeos"
+  ],
+  "pp": [
+   "alky"
+  ],
+  "tm": [
+   "kokaiin"
+  ],
+  "rr": [
+   "koshey"
+  ],
+  "fi": [
+   "chtor"
+  ],
+  "fl": [
+   "oltchey"
+  ],
+  "br": [
+   "chokeo"
+  ],
+  "mf": [
+   "qotchoiin"
+  ],
+  "ef": [
+   "sheyr"
+  ],
+  "hu": [
+   "sorain"
+  ],
+  "tf": [
+   "chodey"
+  ],
+  "hi": [
+   "keoy"
+  ],
+  "sd": [
+   "oleeol"
+  ],
+  "pl": [
+   "oteodar"
+  ],
+  "tp": [
+   "shotaiin"
+  ],
+  "td": [
+   "yshol"
+  ],
+  "iq": [
+   "qocho"
+  ],
+  "mg": [
+   "chtchy"
+  ],
+  "tt": [
+   "otoy"
+  ],
+  "sg": [
+   "odeey"
+  ],
+  "rm": [
+   "okas"
+  ],
+  "xi": [
+   "ykaiir"
+  ],
+  "mh": [
+   "checkhdy"
+  ],
+  "sl": [
+   "chtedy"
+  ],
+  "tn": [
+   "kchdal"
+  ],
+  "cr": [
+   "shokeey"
+  ],
+  "pt": [
+   "tchod"
+  ],
+  "yr": [
+   "alkey"
+  ],
+  "np": [
+   "oqokain"
+  ],
+  "mt": [
+   "cheolkeedy"
+  ],
+  "ou": [
+   "shdair"
+  ],
+  "tl": [
+   "tdain"
+  ],
+  "fa": [
+   "dairar"
+  ],
+  "up": [
+   "tedair"
+  ],
+  "af": [
+   "ytedar"
+  ],
+  "uu": [
+   "oedy"
+  ],
+  "rn": [
+   "qokeear"
+  ],
+  "ub": [
+   "ssheey"
+  ],
+  "eg": [
+   "olkeechdy"
+  ],
+  "ml": [
+   "orchedar"
+  ],
+  "mr": [
+   "dardyr"
+  ],
+  "sm": [
+   "cheockhdy"
+  ],
+  "fu": [
+   "okeeeosaiin"
+  ],
+  "ds": [
+   "chorar"
+  ],
+  "eb": [
+   "otchedar"
+  ],
+  "ch": [
+   "dchedaiin"
+  ],
+  "rh": [
+   "qototeeey"
+  ],
+  "sr": [
+   "choloro"
+  ],
+  "oe": [
+   "qoolkeedy"
+  ],
+  "og": [
+   "airorlchy"
+  ],
+  "oi": [
+   "rcheeo"
+  ],
+  "ob": [
+   "lkeodain"
+  ],
+  "ah": [
+   "chcthed"
+  ],
+  "ps": [
+   "qotolchd"
+  ],
+  "lb": [
+   "dolkeedy"
+  ],
+  "dr": [
+   "oteeedchey"
+  ],
+  "dd": [
+   "keedor"
+  ],
+  "of": [
+   "ykechey"
+  ],
+  "if": [
+   "chchdy"
+  ],
+  "nn": [
+   "darailchedy"
+  ],
+  "nf": [
+   "oeeady"
+  ],
+  "nm": [
+   "chsho"
+  ],
+  "cc": [
+   "ykhy"
+  ],
+  "rf": [
+   "otlaiin"
+  ],
+  "xc": [
+   "ksheoary"
+  ],
+  "rd": [
+   "cholkched"
+  ],
+  "cy": [
+   "qoetar"
+  ],
+  "xp": [
+   "llsan"
+  ],
+  "mb": [
+   "arorochees"
+  ],
+  "xe": [
+   "shdalky"
+  ],
+  "df": [
+   "lksho"
+  ],
+  "gl": [
+   "olchedyo"
+  ],
+  "ym": [
+   "dsheodar"
+  ],
+  "xt": [
+   "qokecheos"
+  ],
+  "dm": [
+   "rchar"
+  ],
+  "ix": [
+   "qokchar"
+  ],
+  "xu": [
+   "lchea"
+  ],
+  "oa": [
+   "chokeeey"
+  ],
+  "cl": [
+   "qoek"
+  ],
+  "dh": [
+   "oranol"
+  ],
+  "yp": [
+   "sorols"
+  ],
+  "ph": [
+   "chkshy"
+  ],
+  "dc": [
+   "qotohy"
+  ],
+  "ao": [
+   "qolcheor"
+  ],
+  "lq": [
+   "tcheodl"
+  ],
+  "go": [
+   "qorshy"
+  ],
+  "tg": [
+   "arolky"
+  ],
+  "eh": [
+   "qotad"
+  ],
+  "sy": [
+   "qetdain"
+  ],
+  "k": [
+   "ykeeochody"
+  ],
+  "my": [
+   "ykcheodain"
+  ],
+  "ty": [
+   "otchd"
+  ],
+  "ug": [
+   "oleed"
+  ],
+  "xa": [
+   "qokchdain"
+  ],
+  "nq": [
+   "cheoor"
+  ],
+  "nl": [
+   "tchosos"
+  ],
+  "lm": [
+   "qotchs"
+  ],
+  "dp": [
+   "olchees"
+  ],
+  "cs": [
+   "ysheed"
+  ],
+  "lg": [
+   "rchees"
+  ],
+  "xq": [
+   "okeeokain"
+  ],
+  "bs": [
+   "qockheedy"
+  ],
+  "ih": [
+   "aroteey"
+  ],
+  "dl": [
+   "lkechdy"
+  ],
+  "lc": [
+   "rokeedy"
+  ],
+  "sb": [
+   "raithy"
+  ],
+  "tb": [
+   "lchain"
+  ],
+  "yc": [
+   "qotalchedy"
+  ],
+  "dq": [
+   "lxor"
+  ],
+  "hy": [
+   "xoiin"
+  ],
+  "uk": [
+   "sheolkeedy"
+  ],
+  "nh": [
+   "lkeeshdy"
+  ],
+  "ox": [
+   "rosy"
+  ],
+  "oo": [
+   "lshes"
+  ],
+  "ls": [
+   "qoteeotchy"
+  ],
+  "xd": [
+   "rchl"
+  ],
+  "ff": [
+   "lkeedor"
+  ],
+  "dn": [
+   "qokeeeos"
+  ],
+  "cm": [
+   "lraly"
+  ],
+  "cn": [
+   "sheot"
+  ],
+  "xs": [
+   "ycheedaiin"
+  ],
+  "ry": [
+   "chlor"
+  ],
+  "cf": [
+   "rchedar"
+  ],
+  "ux": [
+   "iirchal"
+  ],
+  "xh": [
+   "rodain"
+  ],
+  "xl": [
+   "rolsheedy"
+  ],
+  "ly": [
+   "chddy"
+  ],
+  "yl": [
+   "sheckeey"
+  ],
+  "dg": [
+   "lchckhy"
+  ],
+  "nx": [
+   "alches"
+  ],
+  "cd": [
+   "tshar"
+  ],
+  "rl": [
+   "lkeedol"
+  ],
+  "gy": [
+   "ltchdy"
+  ],
+  "bl": [
+   "chkaidararal"
+  ],
+  "dt": [
+   "otainos"
+  ],
+  "z": [
+   "losdy"
+  ],
+  "ik": [
+   "cheokeeo"
+  ],
+  "cg": [
+   "llchs"
+  ],
+  "ke": [
+   "lror"
+  ],
+  "cp": [
+   "ycheealkaiin"
+  ],
+  "oh": [
+   "dcheodl"
+  ],
+  "ka": [
+   "kolchey"
+  ],
+  "ko": [
+   "qotoeetchy"
+  ],
+  "ki": [
+   "qotchdal"
+  ],
+  "xo": [
+   "ototar"
+  ],
+  "uq": [
+   "rchos"
+  ],
+  "ax": [
+   "ykchedain"
+  ],
+  "hr": [
+   "llory"
+  ],
+  "lp": [
+   "osheeky"
+  ],
+  "ys": [
+   "aralary"
+  ],
+  "yo": [
+   "ykoloin"
+  ],
+  "by": [
+   "rotydy"
+  ],
+  "bh": [
+   "oteedar"
+  ],
+  "xm": [
+   "rteol"
+  ],
+  "yd": [
+   "okeolshey"
+  ],
+  "lf": [
+   "lrain"
+  ],
+  "gc": [
+   "dtal"
+  ],
+  "xy": [
+   "orchcthdy"
+  ],
+  "ks": [
+   "okalain"
+  ],
+  "bq": [
+   "lg"
+  ],
+  "ln": [
+   "salo"
+  ],
+  "xn": [
+   "chalkeey"
+  ],
+  "xg": [
+   "shechol"
+  ],
+  "rk": [
+   "lshalshy"
+  ],
+  "gm": [
+   "qotalshy"
+  ],
+  "cb": [
+   "lkeeal"
+  ],
+  "gd": [
+   "ollain"
+  ],
+  "dy": [
+   "dlr"
+  ],
+  "bd": [
+   "cheds"
+  ],
+  "xf": [
+   "arsheg"
+  ],
+  "sx": [
+   "yrshey"
+  ],
+  "nz": [
+   "qoklain"
+  ],
+  "db": [
+   "sheekly"
+  ],
+  "yn": [
+   "chery"
+  ],
+  "iz": [
+   "lcheylchy"
+  ],
+  "hl": [
+   "dlar"
+  ],
+  "hn": [
+   "syokeedy"
+  ],
+  "mk": [
+   "aleey"
+  ],
+  "kl": [
+   "okydy"
+  ],
+  "py": [
+   "lkechy"
+  ],
+  "zi": [
+   "chedkaly"
+  ],
+  "za": [
+   "sykar"
+  ],
+  "tx": [
+   "okeolan"
+  ],
+  "nr": [
+   "lkan"
+  ]
+ },
+ "pieces": [
+  "ma",
+  "l",
+  "ua",
+  "a",
+  "gr",
+  "es",
+  "t",
+  "is",
+  "s",
+  "iu",
+  "em",
+  "al",
+  "ua",
+  "u",
+  "is",
+  "cu",
+  "ss",
+  "ed",
+  "al",
+  "t",
+  "ha",
+  "ea",
+  "qu",
+  "o",
+  "di",
+  "n",
+  "al",
+  "t",
+  "um",
+  "s",
+  "ur",
+  "g",
+  "i",
+  "t",
+  "ui",
+  "sc",
+  "u",
+  "sq",
+  "ui",
+  "a",
+  "g",
+  "l",
+  "u",
+  "ti",
+  "no",
+  "s",
+  "ae",
+  "s",
+  "to",
+  "r",
+  "i",
+  "g",
+  "a",
+  "n",
+  "um",
+  "qu",
+  "o",
+  "d",
+  "la",
+  "t",
+  "i",
+  "n",
+  "ec",
+  "ol",
+  "en",
+  "ai",
+  "nt",
+  "er",
+  "pr",
+  "e",
+  "t",
+  "at",
+  "ur",
+  "pr",
+  "o",
+  "p",
+  "te",
+  "r",
+  "qu",
+  "od",
+  "i",
+  "nf",
+  "us",
+  "um",
+  "co",
+  "lo",
+  "re",
+  "tu",
+  "i",
+  "nu",
+  "mt",
+  "it",
+  "im",
+  "a"
+ ],
+ "passage": "malva agrestis sive malvaviscus sed althaea quod in altum surgit viscus quia glutinosa est origanum quod latine colena interpretatur propter quod infusum coloret vinum titimallum vocabulum sumpsit quod comam foliorum ad "
+}

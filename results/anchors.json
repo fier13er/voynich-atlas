@@ -1,0 +1,158 @@
+{
+ "anchors": {
+  "f2r": {
+   "first_word": "kydainy",
+   "proposal": "Centaurea cyanus"
+  },
+  "f2v": {
+   "first_word": "kooiin",
+   "proposal": "Colocasia / Nymphaea"
+  },
+  "f6v": {
+   "first_word": "koar",
+   "proposal": "Ricinus communis"
+  },
+  "f9r": {
+   "first_word": "tydlo",
+   "proposal": "Delphinium"
+  },
+  "f13v": {
+   "first_word": "koair",
+   "proposal": "Sedum"
+  },
+  "f17v": {
+   "first_word": "pchodol",
+   "proposal": "Tamus communis"
+  },
+  "f18r": {
+   "first_word": "pdrairdy",
+   "proposal": "Calendula officinalis"
+  },
+  "f32v": {
+   "first_word": "kcheodaiin",
+   "proposal": "Malva"
+  },
+  "f39r": {
+   "first_word": "tedo",
+   "proposal": "Colchicum / Crocus"
+  },
+  "f45r": {
+   "first_word": "pykydal",
+   "proposal": "Glycyrrhiza"
+  },
+  "f49r": {
+   "first_word": "poshol",
+   "proposal": "Convolvulus"
+  },
+  "f53r": {
+   "first_word": "kodam",
+   "proposal": "Inula helenium"
+  },
+  "f53v": {
+   "first_word": "tshor",
+   "proposal": "Hieracium"
+  },
+  "f56r": {
+   "first_word": "otchal",
+   "proposal": "Borago officinalis"
+  },
+  "f95v1": {
+   "first_word": "tolteedy",
+   "proposal": "Artemisia absinthium"
+  },
+  "f96v": {
+   "first_word": "psheoas",
+   "proposal": "Smilax / Chenopodium"
+  }
+ },
+ "Latin": {
+  "anchors": 16,
+  "matched_together": 2,
+  "key": {
+   "k": "h",
+   "o": "e",
+   "d": "l",
+   "a": "e",
+   "m": "n",
+   "t": "h",
+   "sh": "i",
+   "r": "r"
+  },
+  "chosen": [
+   [
+    "f53r",
+    "helenium"
+   ],
+   [
+    "f53v",
+    "hieracium"
+   ]
+  ],
+  "null_mean": 2.018,
+  "null_99": 3,
+  "p": 0.9740518962075848,
+  "heldout_hits": 0,
+  "heldout_null_share_ge": 0.0,
+  "success": false
+ },
+ "Italian": {
+  "anchors": 16,
+  "matched_together": 2,
+  "key": {
+   "k": "r",
+   "o": "i",
+   "a": "c",
+   "r": "i",
+   "t": "s",
+   "y": "t",
+   "d": "a",
+   "l": "f"
+  },
+  "chosen": [
+   [
+    "f6v",
+    "ricino"
+   ],
+   [
+    "f9r",
+    "stafisagria"
+   ]
+  ],
+  "null_mean": 1.928,
+  "null_99": 3,
+  "p": 0.8922155688622755,
+  "heldout_hits": 0,
+  "heldout_null_share_ge": 0.0,
+  "success": false
+ },
+ "both": {
+  "anchors": 16,
+  "matched_together": 2,
+  "key": {
+   "k": "r",
+   "o": "i",
+   "a": "c",
+   "r": "i",
+   "t": "s",
+   "y": "t",
+   "d": "a",
+   "l": "f"
+  },
+  "chosen": [
+   [
+    "f6v",
+    "ricinus"
+   ],
+   [
+    "f9r",
+    "stafisagria"
+   ]
+  ],
+  "null_mean": 2.14,
+  "null_99": 3,
+  "p": 0.9920159680638723,
+  "heldout_hits": 0,
+  "heldout_null_share_ge": 0.0,
+  "success": false
+ }
+}

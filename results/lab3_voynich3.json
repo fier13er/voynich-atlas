@@ -1,0 +1,50 @@
+{
+ "steps": 80000,
+ "rows": [
+  {
+   "lang": "Hebrew",
+   "seed": 0,
+   "coverage_B": 0.05223819301848049,
+   "coverage_fake": 0.04216062781766572,
+   "unknown_B": 0.2697336852207294,
+   "plain_coverage": 0.6696,
+   "sample_B": "אמרה ו ו י ר ו י ב י ר ו ב י ב א א ב ה ר ו ב ב ו ש ד ל ר ו ל ל צ ג ב ה ש ת ו א ו פ ל ל ו בבאר ב ד ר א ש א ל א א א ר א ל א ש כ י י א כ פ א ע ע ת ד ו א י א מ י נ ח ה א ולוי ש י ר ו ה ש ו מ ו ל ר ו נ ו ר י א י ח ת ל ב ם ו ל ר ע ר ו ד י י ר ת ו ר ד ר ם ו ר י פ ל ו ת ב ב ו מ א ל י מ ת י שלוש י ר י ל ב ב ר ל ו ו",
+   "sample_fake": "ך ל ב י ל ת ו ו ע ש י ה נ א ה ו ע א ו ה ת ו א ם ל מ שמעו ל נ ש ע ן ו ע מ ר א ו ו ת ה ל ו ו י א ו ש ו ה א ו י י ב י י נ ו ש ה ו י חמור ש ש א ו ו ה ל ו ו מ ם ו ו ע ו ו ו ו ו נ ו ה מ י ו נ ל א ל ו מ מ א ל ר ר ם ב ת ו ם א א ם י ורוח ע י ב ת ת ד ש ע י כ י ה ה י י ו א א ק ל א ב ל ו י י ו ו ל ו ל ר ו ב י ו ואתה ו",
+   "coverage_B_shuffled": 0.10209445585215605
+  },
+  {
+   "lang": "Arabic",
+   "seed": 0,
+   "coverage_B": 0.04271047227926078,
+   "coverage_fake": 0.03105693771915178,
+   "unknown_B": 0.2697336852207294,
+   "plain_coverage": 0.5249,
+   "sample_B": "م ل و ي ا البا ا ل ل ل ب ل ن ا ه ي الله ل ا ر ت ر ح ل ي ه ع و ل لهوا ا ع امرا ا المو ف ا و م ت م ا م ر مولا ع ت ب ه ل ا ي م ل د ن ل ي ا ق ا ت س ا ك م ل م ا ا و ا م ل ا ا ل و ا ذ ا م ا ا قالا ت ي م ا م ل ف ا ر ا ط و م س ل ا ذ ن ا ب ه و ح ا ا ن م م ا ر ي ا ر ا ه لهما ل م و م و ل والا لكما ا",
+   "sample_fake": "م م ل ن ح ل ا ا م ا ن ي ت ف ل ن ف ا ا ا ل ا م ه ا ن و ل ض ا ا ا ه م م ا و ل و م ا ي د م ل ل ن ا كالا ا ل ف ب ه ل ن ع ا ا و ل ا ن ا ل ا و ه ا م ا ا م ا ا ر ا ق ا ا ك ا ا ا ا و م اللسان ا م ا ا ن ن ي م م و ا ه ب ا ت ر م ب ج ن م ا ا و ل ي ب ل د ا ف ا ر ل ل م ن ن ا م ن ح ل م ي ه ل ل ن ا ا م م ا ا ا د ل ا ا ك ج م ا",
+   "coverage_B_shuffled": 0.07490759753593429
+  },
+  {
+   "lang": "Greek",
+   "seed": 0,
+   "coverage_B": 0.014861647097462845,
+   "coverage_fake": 0.015855795710590002,
+   "unknown_B": 0.26966898536819384,
+   "plain_coverage": 0.69245,
+   "sample_B": "ο α τ ε α ε ο α ο τ ι ο ι υ ι ο ο ε ε ο α ι α ι ι ω ν μ α ι η τ η μ γ ρ υ ι π ο μ ο β ο ο α υ ι α ε ι π τ α τ α ι α ο α τ ε ι μ ν σ α ο κ ε β ε ν ρ σ σ ν υ ν ν χ ν ι τ τ α ο ι α ν ρ λ ι ε α ο ο ν α α α α υ α ι ν ν η τ π α ι ν ν ν ο α τ ι ε ο τ ε α α α χ τ σ α τ ο σ α α β ν ο ω ε ε ο α μ π ο ρ ρ ι ι ι ε τ α ι ι α α σ ι",
+   "sample_fake": "υ α ρ ο α σ α ε ε τ ο ε σ υ σ ν η ν α σ σ ο ο ε ι ε ι α α ε ι π μ ε ΑΝΝΑ τ α ο ι α υ α υ ρ ν κ ε ι ο ν κ η α π σ ο ο ω ι ι σ ι ι ι α ο ν ι τ ι α σ υ ο ν τ ε ν ε α ρ σ α σ ν α ν α α α ε α ο ο ο ι σ ε ε υ α ε τ κ ι σ ο ν ο α α ε ο ε α ι ν ο μ σ α α ν η ν ν ο σ υ ι ι ε α η σ ο α μ τ υ ο ο τ ι α σ ι ο τ π ε ο σ ι ν υ ο",
+   "coverage_B_shuffled": 0.040479513917398804
+  },
+  {
+   "lang": "Czech",
+   "seed": 0,
+   "coverage_B": 0.026545781262762396,
+   "coverage_fake": 0.01596009975062344,
+   "unknown_B": 0.2686379928315412,
+   "plain_coverage": 0.84725,
+   "sample_B": "t t r a e t a d o i a a o j a e a v a a s o v a t e l c a o y n c h t c a a s a o l o e i s e i o l l m h r l SLIL v l r l i l l t n a u TELE z k b v d t n c t n t o l o i d t e a e i s n o n e i r e u e o j n b t a i a s v o z d r v e a i m i e d v r b e t e z i e i u a e b v a n o a a e n v s z l i o t a e i a",
+   "sample_fake": "t i a e a k e a k v e i z n e m c d e l k o t d i e s t i i i e n k l v e t r l o d r k o a n j i i z o a o s a l a e o t m s e m o l t o s t e z e a k s v e n b i e k i e a v d DEST y e o s t i i e e n i n r s ENOS v l i u i TELE a u n e u n c j e u e k o o i l h d e LUNA u e e m i e i a r o a o i v m k o",
+   "coverage_B_shuffled": 0.044188515886629094
+  }
+ ],
+ "controls": []
+}

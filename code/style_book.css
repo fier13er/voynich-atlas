@@ -231,3 +231,11 @@ table.gl1 td:nth-child(2) { font-family: monospace; font-size: 8.2pt; }
 .results ol.res { margin: 4mm 0 0; padding-right: 7mm; }
 .results ol.res li { margin-bottom: 2.2mm; text-align: justify; }
 .results .resend { margin-top: 4mm; padding-top: 3mm; border-top: 0.4pt solid #b9a98a; font-weight: 600; }
+/* drawing traits and nearest plants (plant pages) */
+.pbox { margin: 2.4mm 0 2.6mm; padding: 2mm 3mm; border: 0.5pt solid #b9a98a; border-radius: 2mm; font-size: 8.6pt; line-height: 1.5; }
+.pbox h4 { margin: 0 0 1mm; font-size: 9.4pt; }
+.pbox p { margin: 0 0 1mm; }
+.pbox .ptop { margin: 0 0 1mm; padding-right: 5mm; }
+.pbox .ptop li { margin: 0; }
+.pbox .lat { font-style: italic; direction: ltr; unicode-bidi: isolate; color: #6b5a3c; }
+.pbox .pp { color: #5b4a2e; }

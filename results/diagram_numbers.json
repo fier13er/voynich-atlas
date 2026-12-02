@@ -1,0 +1,192 @@
+{
+ "counts": {
+  "f57v": {
+   "Ro": 4,
+   "L0": 5,
+   "Cc": 4
+  },
+  "f67r1": {
+   "Ri": 12,
+   "Cc": 3
+  },
+  "f67r2": {
+   "Ls": 12,
+   "L0": 27
+  },
+  "f67v2": {
+   "Ri": 4,
+   "Ro": 4,
+   "La": 4
+  },
+  "f67v1": {
+   "Ro": 17,
+   "L0": 12
+  },
+  "f68r1": {
+   "Ls": 29,
+   "Cc": 1
+  },
+  "f68r2": {
+   "Ls": 24,
+   "Cc": 2
+  },
+  "f68r3": {
+   "Ri": 8,
+   "Ls": 11,
+   "La": 1,
+   "Cc": 2
+  },
+  "f68v3": {
+   "Ri": 8,
+   "L0": 2,
+   "Cc": 2
+  },
+  "f68v2": {
+   "Ro": 12,
+   "Cc": 1
+  },
+  "f68v1": {
+   "Ro": 8,
+   "Cc": 2
+  },
+  "f69r": {
+   "Ro": 22,
+   "L0": 22,
+   "Cc": 1
+  },
+  "f69v": {
+   "Ri": 28,
+   "Cc": 3
+  },
+  "f70r1": {
+   "Ri": 15,
+   "Cc": 4
+  },
+  "f70r2": {
+   "Cc": 5
+  }
+ },
+ "n_values": 35,
+ "diagrams": 15,
+ "hypotheses": {
+  "28": {
+   "name": "lunar mansions",
+   "hits": 1,
+   "where": [
+    "f69v:Ri"
+   ],
+   "expected": 0.42857142857142855,
+   "p": 0.3502820631504088,
+   "p_bonferroni": 1.0
+  },
+  "36": {
+   "name": "decans",
+   "hits": 0,
+   "where": [],
+   "expected": 0.14285714285714285,
+   "p": 0.9999999999999982,
+   "p_bonferroni": 1.0
+  },
+  "12": {
+   "name": "signs",
+   "hits": 4,
+   "where": [
+    "f67r1:Ri",
+    "f67r2:Ls",
+    "f67v1:L0",
+    "f68v2:Ro"
+   ],
+   "expected": 0.8571428571428571,
+   "p": 0.010281457278498314,
+   "p_bonferroni": 0.05140728639249157
+  },
+  "7": {
+   "name": "planets",
+   "hits": 0,
+   "where": [],
+   "expected": 1.5714285714285714,
+   "p": 1.0000000000000004,
+   "p_bonferroni": 1.0
+  },
+  "4": {
+   "name": "elements",
+   "hits": 6,
+   "where": [
+    "f57v:Ro",
+    "f57v:Cc",
+    "f67v2:Ri",
+    "f67v2:Ro",
+    "f67v2:La",
+    "f70r1:Cc"
+   ],
+   "expected": 2.7142857142857144,
+   "p": 0.05041062634843592,
+   "p_bonferroni": 0.2520531317421796
+  }
+ },
+ "zodiac": [
+  {
+   "pages": "f70v2",
+   "sign": "Pisces",
+   "labels": 30,
+   "month_days": 31
+  },
+  {
+   "pages": "f70v1+f71r",
+   "sign": "Aries",
+   "labels": 30,
+   "month_days": 30
+  },
+  {
+   "pages": "f71v+f72r1",
+   "sign": "Taurus",
+   "labels": 30,
+   "month_days": 31
+  },
+  {
+   "pages": "f72r2",
+   "sign": "Gemini",
+   "labels": 29,
+   "month_days": 30
+  },
+  {
+   "pages": "f72r3",
+   "sign": "Cancer",
+   "labels": 30,
+   "month_days": 31
+  },
+  {
+   "pages": "f72v3",
+   "sign": "Leo",
+   "labels": 30,
+   "month_days": 31
+  },
+  {
+   "pages": "f72v2",
+   "sign": "Virgo",
+   "labels": 30,
+   "month_days": 30
+  },
+  {
+   "pages": "f72v1",
+   "sign": "Libra",
+   "labels": 30,
+   "month_days": 31
+  },
+  {
+   "pages": "f73r",
+   "sign": "Scorpio",
+   "labels": 30,
+   "month_days": 30
+  },
+  {
+   "pages": "f73v",
+   "sign": "Sagittarius",
+   "labels": 30,
+   "month_days": 31
+  }
+ ],
+ "zodiac_equal_30": 9,
+ "zodiac_31_day_months": 6,
+ "zodiac_31_labels_in_31_day_months": 0
+}

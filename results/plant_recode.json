@@ -1,0 +1,41 @@
+{
+ "pages": 30,
+ "per_trait": {
+  "root": {
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "stem": {
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "arr": {
+   "agreement": 0.9333333333333333,
+   "kappa": 0.888888888888889
+  },
+  "leaf": {
+   "agreement": 0.9666666666666667,
+   "kappa": 0.9612903225806451
+  },
+  "margin": {
+   "agreement": 0.9666666666666667,
+   "kappa": 0.949238578680203
+  },
+  "flower": {
+   "agreement": 0.9333333333333333,
+   "kappa": 0.9190283400809717
+  },
+  "fcol": {
+   "agreement": 0.9666666666666667,
+   "kappa": 0.9592944369063772
+  },
+  "fruit": {
+   "agreement": 0.9666666666666667,
+   "kappa": 0.8695652173913044
+  },
+  "wrap": {
+   "agreement": 1.0,
+   "kappa": 1.0
+  }
+ }
+}
