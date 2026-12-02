@@ -299,8 +299,12 @@ def deep_page(p, f, I, title_ar, lev=0):
                 f'{"".join(f"<p>{x}</p>" for x in ctx)}{f"<p class=dw>{warn}</p>" if warn else ""}</div>')
     tw = top_words_chart(f, I) if lev < 1 else ''
     mid = (f'<div class="row2"><div class="c50">{tw}</div><div class="c50">{ctx_html}</div></div>' if tw else ctx_html)
+    if lev >= 5:
+        mid = ''
+    if lev >= 6:
+        ben, qs = [], []
     return (f'<section class="fp pc s{I}" data-f="{E(f)}#c">{corners}{band(f, I, "قراءة موسّعة: " + E(title_ar))}<div class="deep">'
-            f'<h3>ما الذي ترجّحه الأدلة هنا؟</h3>{"".join(f"<p>{x}</p>" for x in hyp)}{evidence_html(p, f, I)}{plant_box(f) if I == "H" and lev < 4 else ""}{pm}{mid}'
+            f'<h3>ما الذي ترجّحه الأدلة هنا؟</h3>{"".join(f"<p>{x}</p>" for x in hyp)}{evidence_html(p, f, I)}{plant_box(f, lev >= 4) if I == "H" else ""}{(zodiac_box(f, lev >= 4) + "".join(zodiac_box(g, lev >= 3, True) for g in ZCOMP.get(f, ()))) if I == "Z" else ""}{pm}{mid}'
             + (anatomy(f, I) if lev < 2 else '')
             + (first_line_gloss(f) if lev < 3 else '')
             + (compare_nearest(f, I) if lev < 1 else '')
@@ -342,32 +346,78 @@ _TAR = {'root': ('الجذر', {'T': 'وتدي', 'B': 'بصلي', 'R': 'جذمو
         'flower': ('الزهرة', {'umb': 'خيمية', 'comp': 'رأس مركّب', 'bell': 'جرسية', 'spike': 'سنبلة', 'single': 'مفردة', 'cluster': 'عنقود', 'none': 'بلا زهرة'}),
         'fruit': ('ثمر ظاهر', {'1': 'نعم', '0': 'لا'})}
 _COL = {'b': 'أزرق', 'r': 'أحمر', 'w': 'أبيض', 'y': 'أصفر أو بني', 'g': 'أخضر', 'n': ''}
-def plant_box(f):
+_PP = {}
+exec(open(os.path.join(HERE, 'plant_prefs.py'), encoding='utf-8').read(), _PP)
+_OLDP = {}
+exec(open(os.path.join(HERE, 'plant_oldid.py'), encoding='utf-8').read(), _OLDP)
+_WHO = {'Petersen': 'بيترسن', "O'Neill": 'أونيل', 'Holm': 'هولم', 'ELV-G': 'إيثيل فوينيتش', 'ELV-B': 'إيثيل فوينيتش', 'ELV': 'إيثيل فوينيتش'}
+_CONF = {3: 'قوي', 2: 'متوسط', 1: 'ضعيف'}
+def old_ids(f):
+    """Earlier identifications grouped by scholar, in Arabic order of mention."""
+    out = {}
+    for who, what in _OLDP['OLD'].get(f, []):
+        k = _WHO.get(who.strip(), who.strip())
+        out.setdefault(k, []).append(what.strip())
+    return '؛ '.join(f'{k}: <span class="lat" dir="ltr">{E(", ".join(v))}</span>' for k, v in out.items())
+def plant_box(f, compact=False):
     d = _PMT['pages'].get(f)
-    if not d:
+    pr = _PP['PREF'].get(f)
+    if not d or not pr:
         return ''
     t = d['traits']
     tr = '، '.join(f'{_TAR[k][0]} {_TAR[k][1].get(t[k], t[k])}' for k in ('root', 'arr', 'leaf', 'margin', 'flower')) + ('، وفيها ثمر ظاهر' if t['fruit'] == '1' else '')
     col = ' و'.join(x for x in (_COL.get(c, '') for c in t['fcol']) if x)
-    tops = ''.join(f'<li>{E(c["arabic"])} <span class="lat">{E(c["latin"])}</span> <b>{c["score"]:.2f}</b></li>' for c in d['top3'])
-    prop = ''
-    if d.get('proposal'):
-        r = d.get('proposal_rank')
-        ref = next((x for x in _PREF.values() if any(g in x['latin'].lower() for g in d['proposal'].lower().replace('/', ' ').split() if len(g) > 3)), None)
-        if r and r <= 3:
-            hit = d['top3'][r - 1]['latin']
-            if hit.lower() == d['proposal'].lower():
-                prop = f'الاقتراح القديم ({E(d["proposal"])}) في المرتبة {r}: يتفق مع الرسم.'
-            else:
-                prop = f'الاقتراح القديم ({E(d["proposal"])}) من جنس المرشح {r} ({E(hit)}): يتفق مع الرسم في الجنس.'
-        elif ref:
-            diff = [(_TAR[k][0], _TAR[k][1].get(ref[k], ref[k]), _TAR[k][1].get(t[k], t[k])) for k in ('root', 'arr', 'leaf', 'flower') if ref[k] != t[k]]
-            why = '؛ '.join(f'{a} فيها {b} وفي الرسم {c}' for a, b, c in diff[:3])
-            prop = f'الاقتراح القديم ({E(d["proposal"])}) في المرتبة {r} من {_PMT.get("reference_plants", len(_PREF))}' + (f': {why}.' if why else '.')
-        else:
-            prop = f'الاقتراح القديم ({E(d["proposal"])}) ليس في قائمة المقارنة.'
-    return (f'<div class="pbox"><h4>صفات الرسم وأقرب النباتات</h4><p>{tr}' + (f'، ولون الزهرة {col}' if col else '') + '.</p>'
-            f'<ol class="ptop">{tops}</ol><p class="pp">{prop}</p></div>')
+    tops = '، '.join(f'{E(c["arabic"])} {c["score"]:.2f}' for c in d['top3'])
+    old = old_ids(f)
+    head = f'<p><b>رجّح السابقون:</b> {old}.</p>' if old else '<p><b>رجّح السابقون:</b> لم يقترح أحد منهم اسماً لهذا الرسم.</p>'
+    if pr['conf']:
+        rel = {'agree': 'ونتفق معهم', 'genus': 'ونتفق معهم في الجنس أو الفصيلة ونخالفهم في النوع', 'differ': 'ونخالفهم',
+               'none': ''}[pr['rel']]
+        mine = (f'<p class="pmine"><b>ونرجّح:</b> {E(pr["ar"])} <span class="lat" dir="ltr">{E(pr["latin"])}</span>'
+                f' <span class="pconf c{pr["conf"]}">ترجيح {_CONF[pr["conf"]]}</span>{("، " + rel) if rel else ""}.</p>')
+        why = '<p><b>لماذا:</b> ' + '؛ '.join(pr['why']) + '.</p>'
+        use = f'<p><b>في الطب الوسيط:</b> {pr["use"]}.</p>' if pr.get('use') and not compact else ''
+    else:
+        mine = '<p class="pmine"><b>ونرجّح:</b> لا نرجّح اسماً؛ الأدلة لا تكفي.</p>'
+        why = '<p><b>ما في الرسم:</b> ' + '؛ '.join(pr['why']) + '.</p>'
+        use = ''
+    ag = f'<p><b>{"وما يضعف ترجيحنا" if pr["conf"] else "لماذا لا نقبل اقتراحاتهم"}:</b> {pr["against"]}.</p>' if pr.get('against') else ''
+    tail = '' if compact else (f'<p class="pp">صفات الرسم: {tr}' + (f'، ولون الزهرة {col}' if col else '') + f'. وأقرب ثلاث نباتات بالصفات: {tops}.</p>')
+    return f'<div class="pbox"><h4>رجّح السابقون، ونرجّح</h4>{head}{mine}{why}{use}{ag}{tail}</div>'
+
+# ---------------------------------------------------------------- the zodiac figures, sign by sign (chapter 8)
+_ZL = json.load(open(os.path.join(OUT, 'zodiac_labels.json'), encoding='utf-8')) if os.path.exists(os.path.join(OUT, 'zodiac_labels.json')) else {'pages': {}}
+# element and qualities, season and humour of the Galenic calendar, and what the drawing adds, per page
+ZINFO = {
+ 'f70v2': ('مائي بارد رطب', 'آخر الشتاء، وفصل البلغم', 'كل الأشخاص في براميل أو أحواض، ولا ثياب. وفي الوسط بين السمكتين نجمتان، فعدد النجوم في الصفحة 31 مع أن الأشخاص 29.'),
+ 'f70v1': ('ناري حار يابس', 'أول الربيع، وفصل الدم الذي يبدأ فيه الفصد', 'نصف البرج فقط في هذه الصفحة (15 شخصاً)، وكثير من النساء بثياب مخططة داخل براميل مزخرفة.'),
+ 'f71r': ('ناري حار يابس', 'أول الربيع، وفصل الدم الذي يبدأ فيه الفصد', 'النصف الثاني من الحمل (15 شخصاً)، بثياب وبراميل أبسط زخرفة من الصفحة الأولى.'),
+ 'f71v': ('ترابي بارد يابس', 'قلب الربيع، فصل الدم', 'نصف البرج (15 شخصاً). البراميل تقل، والثياب باقية.'),
+ 'f72r1': ('ترابي بارد يابس', 'قلب الربيع، فصل الدم', 'النصف الثاني من الثور (15 شخصاً). البراميل في الحلقة الداخلية وحدها، ثم تختفي من المخطوطة بعد هذه الحلقة تقريباً.'),
+ 'f72r2': ('هوائي حار رطب', 'آخر الربيع وأول الصيف', 'أول برج بلا براميل؛ بقيت أربعة أشخاص بثياب، وأحدهم يقف على أنبوب أفقي. وفي الوسط رجل وامرأة بدل التوأمين.'),
+ 'f72r3': ('مائي بارد رطب', 'أول الصيف، وفصل الصفراء', 'ثلاث حلقات (7 و11 و12)، وكل الأشخاص عراة. وتسمياته أبعد التسميات عن البادئتين ok وot.'),
+ 'f72v3': ('ناري حار يابس', 'قلب الصيف: «أيام الكلب» التي نهت كتب الطب الوسيط عن الفصد والدواء فيها', 'حلقتان (12 و18)، والأشخاص عراة.'),
+ 'f72v2': ('ترابي بارد يابس', 'آخر الصيف وأول الخريف، وفصل السوداء', 'حلقتان، ونجمة في الوسط، ونجمة ممحوة؛ ويعود فيها برميل ضحل واحد عودة نادرة.'),
+ 'f72v1': ('هوائي حار رطب', 'الخريف، وفصل السوداء', 'حلقتان (10 و20) تماماً، وفي الوسط ميزان بكفتين.'),
+ 'f73r': ('مائي بارد رطب', 'آخر الخريف', 'ثلاث حلقات (10 و16 و4)، ونجمة في الوسط فوق الحيوان، والحيوان أقرب إلى السحلية منه إلى العقرب.'),
+ 'f73v': ('ناري حار يابس', 'أول الشتاء، وفصل البلغم', 'ثلاث حلقات (10 و16 و4)، والرامي بقوس مستعرض (نشّاب) لا بقوس الأقدمين، واسم الشهر محشور كأنه أُضيف بعد الرسم.')}
+ZCOMP = {'f70v2': ('f70v1',), 'f72r1': ('f72r2', 'f72r3'), 'f72v3': ('f72v2',)}   # fold-out panels without an expanded reading page of their own
+def zodiac_box(f, compact=False, other=False):
+    z = _ZL['pages'].get(f); info = ZINFO.get(f)
+    if not z or not info or f not in DP.ZOD:
+        return ''
+    sign, month, mm, bab, body, note = DP.ZOD[f]
+    rings = ' و'.join(str(x) for x in z['stolfi_bands'])
+    bar = {'all': 'كلهم في براميل أو أحواض', 'some': 'بعضهم في براميل', 'inner': 'أهل الحلقة الداخلية في براميل', 'one': 'برميل واحد أو أنبوب',
+           0: 'لا براميل'}[z['barrels']]
+    dr = {'many': 'وكثير منهم بثياب', 0: 'وكلهم عراة', 4: 'وأربعة منهم بثياب'}[z['dressed']]
+    n_ok, n_ot, n_x = z['ok'], z['ot'], z['other']
+    head = (f'برج {E(sign)} في اللوحة المجاورة ({f})' if other else 'من حول البرج؟ وماذا كانوا يرون فيه؟')
+    return (f'<div class="zbox"><h4>{head}</h4>'
+            f'<p><b>الأشخاص:</b> {sum(z["stolfi_bands"])} في حلقات من الداخل إلى الخارج: {rings}؛ {bar}، {dr}. '
+            f'وتسمياتهم: {n_ot} تبدأ بـ<span class="eva">ot</span> و{n_ok} بـ<span class="eva">ok</span> و{n_x} بغيرهما.</p>'
+            f'<p><b>البرج في طب العصر:</b> {info[0]}، يحكم {body}، وموسمه {info[1]}.' + ('' if other else ' وكان الطبيب لا يفصد العضو الذي يحكمه البرج إذا كان القمر فيه.') + '</p>'
+            + ('' if compact else f'<p><b>ما يضيفه الرسم:</b> {info[2]}</p>') + '</div>')
 LEXA = {}
 _lp = os.path.join(OUT, 'voynich_lexicon.csv')
 if os.path.exists(_lp):

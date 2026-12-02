@@ -239,3 +239,9 @@ table.gl1 td:nth-child(2) { font-family: monospace; font-size: 8.2pt; }
 .pbox .ptop li { margin: 0; }
 .pbox .lat { font-style: italic; direction: ltr; unicode-bidi: isolate; color: #6b5a3c; }
 .pbox .pp { color: #5b4a2e; }
+.pbox .pmine { background: #eef3e6; border-radius: 1.2mm; padding: 0.8mm 1.6mm; }
+.pbox .pconf { font-size: 7.6pt; padding: 0 1.4mm; border-radius: 1mm; color: #fff; white-space: nowrap; }
+.pbox .pconf.c3 { background: #3f6a37; } .pbox .pconf.c2 { background: #8a7a2a; } .pbox .pconf.c1 { background: #9a7b5c; }
+.zbox { margin: 2.4mm 0 2.6mm; padding: 2mm 3mm; border: 0.5pt solid #c9a66b; border-radius: 2mm; font-size: 8.6pt; line-height: 1.5; background: #fbf6ea; }
+.zbox h4 { margin: 0 0 1mm; font-size: 9.4pt; }
+.zbox p { margin: 0 0 1mm; }

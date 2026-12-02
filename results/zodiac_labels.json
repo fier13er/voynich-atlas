@@ -1,0 +1,256 @@
+{
+ "pages": {
+  "f70v2": {
+   "sign": "Pisces",
+   "ar": "الحوت",
+   "month": "mars",
+   "labels": 29,
+   "ok": 9,
+   "ot": 14,
+   "other": 6,
+   "band_sizes": [
+    19,
+    10
+   ],
+   "stolfi_bands": [
+    10,
+    19
+   ],
+   "barrels": "all",
+   "dressed": 0
+  },
+  "f70v1": {
+   "sign": "Aries1",
+   "ar": "الحمل (1)",
+   "month": "abril",
+   "labels": 15,
+   "ok": 3,
+   "ot": 10,
+   "other": 2,
+   "band_sizes": [
+    10,
+    5
+   ],
+   "stolfi_bands": [
+    5,
+    10
+   ],
+   "barrels": "all",
+   "dressed": "many"
+  },
+  "f71r": {
+   "sign": "Aries2",
+   "ar": "الحمل (2)",
+   "month": "abril",
+   "labels": 15,
+   "ok": 2,
+   "ot": 12,
+   "other": 1,
+   "band_sizes": [
+    10,
+    5
+   ],
+   "stolfi_bands": [
+    5,
+    10
+   ],
+   "barrels": "all",
+   "dressed": "many"
+  },
+  "f71v": {
+   "sign": "Taurus1",
+   "ar": "الثور (1)",
+   "month": "may",
+   "labels": 15,
+   "ok": 3,
+   "ot": 5,
+   "other": 7,
+   "band_sizes": [
+    10,
+    5
+   ],
+   "stolfi_bands": [
+    5,
+    10
+   ],
+   "barrels": "some",
+   "dressed": "many"
+  },
+  "f72r1": {
+   "sign": "Taurus2",
+   "ar": "الثور (2)",
+   "month": "may",
+   "labels": 15,
+   "ok": 2,
+   "ot": 6,
+   "other": 7,
+   "band_sizes": [
+    10,
+    5
+   ],
+   "stolfi_bands": [
+    5,
+    10
+   ],
+   "barrels": "inner",
+   "dressed": "many"
+  },
+  "f72r2": {
+   "sign": "Gemini",
+   "ar": "الجوزاء",
+   "month": "yony",
+   "labels": 29,
+   "ok": 16,
+   "ot": 8,
+   "other": 5,
+   "band_sizes": [
+    5,
+    15,
+    9
+   ],
+   "stolfi_bands": [
+    9,
+    16,
+    5
+   ],
+   "barrels": "one",
+   "dressed": 4
+  },
+  "f72r3": {
+   "sign": "Cancer",
+   "ar": "السرطان",
+   "month": "jollet",
+   "labels": 30,
+   "ok": 1,
+   "ot": 2,
+   "other": 27,
+   "band_sizes": [
+    12,
+    11,
+    7
+   ],
+   "stolfi_bands": [
+    7,
+    11,
+    12
+   ],
+   "barrels": 0,
+   "dressed": 0
+  },
+  "f72v3": {
+   "sign": "Leo",
+   "ar": "الأسد",
+   "month": "augst",
+   "labels": 30,
+   "ok": 10,
+   "ot": 6,
+   "other": 14,
+   "band_sizes": [
+    18,
+    12
+   ],
+   "stolfi_bands": [
+    12,
+    18
+   ],
+   "barrels": 0,
+   "dressed": 0
+  },
+  "f72v2": {
+   "sign": "Virgo",
+   "ar": "العذراء",
+   "month": "setembre",
+   "labels": 30,
+   "ok": 7,
+   "ot": 1,
+   "other": 22,
+   "band_sizes": [
+    18,
+    12
+   ],
+   "stolfi_bands": [
+    11,
+    18
+   ],
+   "barrels": "one",
+   "dressed": 0
+  },
+  "f72v1": {
+   "sign": "Libra",
+   "ar": "الميزان",
+   "month": "octembre",
+   "labels": 30,
+   "ok": 9,
+   "ot": 3,
+   "other": 18,
+   "band_sizes": [
+    20,
+    10
+   ],
+   "stolfi_bands": [
+    10,
+    20
+   ],
+   "barrels": 0,
+   "dressed": 0
+  },
+  "f73r": {
+   "sign": "Scorpio",
+   "ar": "العقرب",
+   "month": "nouembre",
+   "labels": 30,
+   "ok": 10,
+   "ot": 8,
+   "other": 12,
+   "band_sizes": [
+    4,
+    16,
+    10
+   ],
+   "stolfi_bands": [
+    10,
+    16,
+    4
+   ],
+   "barrels": 0,
+   "dressed": 0
+  },
+  "f73v": {
+   "sign": "Sagittarius",
+   "ar": "القوس",
+   "month": "decembre",
+   "labels": 30,
+   "ok": 7,
+   "ot": 3,
+   "other": 20,
+   "band_sizes": [
+    4,
+    16,
+    10
+   ],
+   "stolfi_bands": [
+    10,
+    16,
+    4
+   ],
+   "barrels": 0,
+   "dressed": 0
+  }
+ },
+ "runs": {
+  "observed": 77,
+  "null_mean": 74.24,
+  "p_fewer": 0.8039,
+  "p_more": 0.3499,
+  "bands": 28
+ },
+ "pages_differ": {
+  "chi": 27.82,
+  "p": 0.0022
+ },
+ "barrel_signs": {
+  "ok_share_barrel": 0.288,
+  "ok_share_other": 0.659,
+  "p_two_sided": 0.0001
+ }
+}

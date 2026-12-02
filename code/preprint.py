@@ -11,7 +11,11 @@ BL, CH, ZLT = L('blind.json'), L('challenge.json'), L('tests3_zl.json')
 L3C, L3C0, L3P = L('lab3_control.json'), L('lab3_control_p0.json'), L('lab3_diag.json')
 L3 = L('lab3_voynich.json').get('rows', []) + L('lab3_voynich2.json').get('rows', []) + L('lab3_voynich3.json').get('rows', [])
 PMt, PFT, PHL, COL, DGN, ANC, REC = L('plant_match.json'), L('plant_family_test.json'), L('pharma_link.json'), L('colours.json'), L('diagram_numbers.json'), L('anchors.json'), L('plant_recode.json')
-INK = L('ink_offset.json')
+INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json')
+_PP = {}; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plant_prefs.py'), encoding='utf-8').read(), _PP)
+from collections import Counter as _C
+_pc = _C(v['conf'] for v in _PP['PREF'].values()); _rel = _C(v['rel'] for v in _PP['PREF'].values() if v['conf'])
+_cat = _C(_PP['cat'](f) for f in _PP['PREF'] if _PP['PREF'][f]['conf'])
 E = html.escape
 lt = T4['line_test']['voynich']; LMS = T5['latin_mss_lines']; LMp = LMS['pooled']
 VA = next(r for r in WM['rows'] if r['name'] == 'Voynich A')
@@ -117,6 +121,20 @@ Bonferroni p = {DGN['hypotheses']['12']['p_bonferroni']:.2f}); 28, 36, 7 and 4 a
 <p><b>Handwriting.</b> Glyph-size features from the images separate Davis's scribes 1 and 2 with whole quires held out (balanced accuracy {pct(T7B['herbal_1v2_lqo']['balanced'])},
 p = {T7B['herbal_1v2_lqo']['p']:.3f}); two quires of one scribe are separated at {pct(T7B['same_scribe_mean'])} on average, so part of what the features see is the quire.
 Paint offsets between facing pages could not be detected at the available resolution (facing {INK.get('facing_mean', 0):.3f} vs nearby {INK.get('near_other_mean', 0):.3f}).</p>
+
+<p><b>Reasoned identifications.</b> Each of the {len(_PP['PREF'])} plant drawings was reviewed for a diagnostic feature (e.g. the twice-twisted rhizome of
+<i>Bistorta officinalis</i>, the droplet root tubers of <i>Filipendula vulgaris</i>, the lidded urn-shaped capsules of <i>Hyoscyamus niger</i>), for presence and use in
+Dioscorides and the Circa instans, for availability in Europe before 1438, and for drawing conventions (an animal at the root marks the bite a plant cures in the
+Pseudo-Apuleius tradition). A preference is given for {len(_PP['PREF']) - _pc[0]} drawings ({_pc[3]} strong, {_pc[2]} medium, {_pc[1]} weak); it agrees with the
+earlier proposals (Petersen, Holm, O'Neill, E. L. Voynich) in {_rel['agree']}, at genus or family only in {_rel['genus']}, and differs in {_rel['differ']}. Wound herbs
+({_cat['wound']}), strong poisons and narcotics ({_cat['poison']}) and purgatives ({_cat['purge']}) dominate, as in a physician's or apothecary's herbal; Alpine and
+Mediterranean plants occur together; no drawing requires a New World plant. Pages grouped by the main medieval use of the preferred plant do not share words
+(p = {PUT.get('observed_p', 1):.2f}; {pct(PUT.get('power', {}).get('smallest_90') or 0)} shared words would be detected).</p>
+<p><b>Zodiac labels.</b> Barrels occur on Pisces, Aries and Taurus (month names mars, abril, may), apart from a horizontal tube on Gemini and one shallow tub on Virgo, and dresses only on Aries, Taurus and four figures of Gemini.
+The initials of the figure labels change at the same point: among labels beginning ok- or ot-, ok- makes {pct(ZLL['barrel_signs']['ok_share_barrel'])} on the barrel signs and
+{pct(ZLL['barrel_signs']['ok_share_other'])} on the seven signs after them (permutation p = {ZLL['barrel_signs']['p_two_sided']:.4f}); within a ring the initials neither cluster nor
+alternate (runs {ZLL['runs']['observed']}, null {ZLL['runs']['null_mean']:.0f}). Either drawing and labelling habits changed together, although Taurus II and Gemini lie on one
+foldout sheet, or the labels describe what is drawn; a figure-by-figure test needs better images. The rings are not decans (no page has 10/10/10).</p>
 
 <h2>8. Power of the negative results</h2>
 {table(['Test', 'Observed p', 'Smallest effect detected in 90%'], [['Families share words (literature proposals)', f"{pw['P1_observed_p']:.2f}", pct(pw['P1_families']['smallest_90']) + ' of words'],

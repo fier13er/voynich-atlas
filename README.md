@@ -115,3 +115,11 @@ The plan, criteria and thresholds were written in `prereg/PREREGISTRATION.md` an
 - `docs/FORUM_POST_voynich_ninja.md`: the challenge announcement.
 
 The challenge plaintext, its salt and the key of the expert atlas are not in this repository.
+
+## Reasoned plant identifications and the zodiac figures (round 7)
+- `code/plant_oldid.py`: the earlier identifications with their authors (Petersen, Holm, O'Neill, E. L. Voynich), after R. Zandbergen's compilation.
+- `code/plant_prefs.py`: our preferred identification for each of the 124 drawings, with confidence (strong, medium, weak, none), the reasons
+  (diagnostic feature, presence and use in Dioscorides and the Circa instans, availability in Europe before 1438, drawing conventions) and what weakens it.
+- `code/plant_use_test.py`: do pages whose preferred plants share a medieval use share words? (No; power reported.)
+- `code/zodiac_labels.py`: figures per ring, barrels and dresses per sign (after Stolfi's notes), and the label initials ok-/ot- by sign and ring:
+  they change where barrels and dresses stop (permutation p about 0.0001) and do not cluster or alternate within a ring.
