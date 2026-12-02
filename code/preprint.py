@@ -11,7 +11,7 @@ BL, CH, ZLT = L('blind.json'), L('challenge.json'), L('tests3_zl.json')
 L3C, L3C0, L3P = L('lab3_control.json'), L('lab3_control_p0.json'), L('lab3_diag.json')
 L3 = L('lab3_voynich.json').get('rows', []) + L('lab3_voynich2.json').get('rows', []) + L('lab3_voynich3.json').get('rows', [])
 PMt, PFT, PHL, COL, DGN, ANC, REC = L('plant_match.json'), L('plant_family_test.json'), L('pharma_link.json'), L('colours.json'), L('diagram_numbers.json'), L('anchors.json'), L('plant_recode.json')
-INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json'); CMP = L('composite.json'); ZBA = L('zodiac_bath.json'); AN2 = L('anchors2.json')
+INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json'); CMP = L('composite.json'); ZBA = L('zodiac_bath.json'); AN2 = L('anchors2.json'); SGL = L('singulion.json')
 _PP = {}; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plant_prefs.py'), encoding='utf-8').read(), _PP)
 from collections import Counter as _C
 _pc = _C(v['conf'] for v in _PP['PREF'].values()); _rel = _C(v['rel'] for v in _PP['PREF'].values() if v['conf'])
@@ -126,15 +126,19 @@ Paint offsets between facing pages could not be detected at the available resolu
 <i>Bistorta officinalis</i>, the droplet root tubers of <i>Filipendula vulgaris</i>, the lidded urn-shaped capsules of <i>Hyoscyamus niger</i>), for presence and use in
 Dioscorides and the Circa instans, for availability in Europe before 1438, and for drawing conventions (an animal at the root marks the bite a plant cures in the
 Pseudo-Apuleius tradition). A preference is given for {len(_PP['PREF']) - _pc[0]} drawings ({_pc[3]} strong, {_pc[2]} medium, {_pc[1]} weak); it agrees with the
-earlier proposals (Petersen, Holm, O'Neill, E. L. Voynich) in {_rel['agree']}, at genus or family only in {_rel['genus']}, and differs in {_rel['differ']}. Wound herbs
-({_cat['wound']}), strong poisons and narcotics ({_cat['poison']}) and purgatives ({_cat['purge']}) dominate, as in a physician's or apothecary's herbal; Alpine and
-Mediterranean plants occur together; no drawing requires a New World plant. Pages grouped by the main medieval use of the preferred plant do not share words
+earlier proposals (Petersen, Holm, O'Neill, E. L. Voynich) in {_rel['agree']}, at genus or family only in {_rel['genus']}, and differs in {_rel['differ']}. The preferences were made by a
+single rater (Claude, from the images) and have not been checked blind; they await botanists. Because the rules favour plants of the
+pharmacopoeias and exclude New World plants, the medical profile of the preferences and the absence of American plants are products of the
+method, not independent evidence. Pages grouped by the main medieval use of the preferred plant do not share words
 (p = {PUT.get('observed_p', 1):.2f}; {pct(PUT.get('power', {}).get('smallest_90') or 0)} shared words would be detected).</p>
 <p><b>Zodiac labels.</b> Barrels occur on Pisces, Aries and Taurus (month names mars, abril, may), apart from a horizontal tube on Gemini and one shallow tub on Virgo, and dresses only on Aries, Taurus and four figures of Gemini.
 The initials of the figure labels change at the same point: among labels beginning ok- or ot-, ok- makes {pct(ZLL['barrel_signs']['ok_share_barrel'])} on the barrel signs and
 {pct(ZLL['barrel_signs']['ok_share_other'])} on the seven signs after them (permutation p = {ZLL['barrel_signs']['p_two_sided']:.4f}); within a ring the initials neither cluster nor
-alternate (runs {ZLL['runs']['observed']}, null {ZLL['runs']['null_mean']:.0f}). Either drawing and labelling habits changed together, although Taurus II and Gemini lie on one
-foldout sheet, or the labels describe what is drawn; a figure-by-figure test needs better images. The rings are not decans (no page has 10/10/10).</p>
+alternate (runs {ZLL['runs']['observed']}, null {ZLL['runs']['null_mean']:.0f}). Of all eleven cut points, the one at Gemini fits best; it beats a gradual logistic drift along the pages by
+{ZLL['trend_vs_step']['gemini_cut_ll'] - ZLL['trend_vs_step']['logistic_trend_ll']:.1f} log-likelihood units, and a step this strong at any cut is rare after shuffling labels across pages
+(p = {ZLL['trend_vs_step']['p_any_cut']:.4f}). The circular texts written on the same pages do not change (ok- {pct(ZLL['ring_texts']['ok_share_barrel_pages'])} vs
+{pct(ZLL['ring_texts']['ok_share_other_pages'])}, p = {ZLL['ring_texts']['p_two_sided']:.2f}), so the change is specific to the figure labels: either they were written in a separate sitting
+whose habits changed where the drawing changed, or they describe what is drawn; a figure-by-figure test needs better images. The rings are not decans (no page has 10/10/10).</p>
 <p><b>A year beginning in March.</b> The sequence starts with Pisces, labelled mars, as noted on the Voynich Ninja forum in 2025 (Dobri; Mastrangelo):
 only a calendar whose year begins in March starts there. We add that the two missing signs (Capricorn, Aquarius = January, February) are the last
 two months of such a year and the lost folio 74 follows Sagittarius, where they belong; that Padua came under Venice (year from 1 March) in 1405;
@@ -149,6 +153,14 @@ hide the root-leaf link in 42-85% of simulations.</p>
 <p><b>Anchors from the preferred identifications.</b> With Latin and Italian names for {AN2['pages']} plants, any word on the page, and the widest key
 (glyphs may share letters), the best key fitted on half the pages reads the plant's own name on {min(x['train_hits'] for x in AN2['splits'])}-{max(x['train_hits'] for x in AN2['splits'])} of {AN2['splits'][0]['train_pages']} pages, as it does with
 names shuffled; on held-out pages {AN2['mean_test_hits']} against {AN2['mean_null']} by chance (smallest p over {len(AN2['splits'])} splits {AN2['min_p']:.2f}).</p>
+
+<p><b>Bifolia as writing units.</b> Layfield and Davis (2026) propose that the manuscript was made as separate bifolia. If so, the two
+conjugate leaves of a bifolium (separated by the nesting) were written in one go and should resemble each other more than leaves that are
+neighbours in the binding but belong to different bifolia. Excluding central bifolia, conjugate leaves share Currier language and Davis
+scribe in {pct(SGL['all']['conjugate']['same_language'])} of {SGL['all']['conjugate']['pairs']} pairs (as Currier noted), neighbours in {pct(SGL['all']['neighbours']['same_language'])} of {SGL['all']['neighbours']['pairs']}; vocabulary similarity is {SGL['all']['conjugate']['similarity']:.3f}
+vs {SGL['all']['neighbours']['similarity']:.3f} (p = {SGL['all']['p_conj_greater']:.3f}), and in the herbal section {SGL['H']['conjugate']['similarity']:.3f} vs {SGL['H']['neighbours']['similarity']:.3f} (p = {SGL['H']['p_conj_greater']:.4f}). Against neighbours
+of the same language and scribe the difference vanishes overall (p = {SGL['vs_same_hand_neighbours']['p_conj_greater']:.2f}) and stays weak in the herbal (p = {SGL['vs_same_hand_neighbours_H']['p_conj_greater']:.2f}).
+The bifolium is a unit of scribe and language, as the singulion model expects; consecutive writing of its leaves is not shown.</p>
 
 <h2>8. Power of the negative results</h2>
 {table(['Test', 'Observed p', 'Smallest effect detected in 90%'], [['Families share words (literature proposals)', f"{pw['P1_observed_p']:.2f}", pct(pw['P1_families']['smallest_90']) + ' of words'],

@@ -372,7 +372,7 @@ def plant_box(f, compact=False):
     old = old_ids(f)
     head = f'<p><b>رجّح السابقون:</b> {old}.</p>' if old else '<p><b>رجّح السابقون:</b> لم يقترح أحد منهم اسماً لهذا الرسم.</p>'
     if pr['conf']:
-        rel = {'agree': 'ونتفق معهم', 'genus': 'ونتفق معهم في الجنس أو الفصيلة ونخالفهم في النوع', 'differ': 'ونخالفهم',
+        rel = {'agree': 'ويتفق مع ترجيحهم', 'genus': 'ويتفق معهم في الجنس أو الفصيلة ويختلف في النوع', 'differ': 'ويختلف عن ترجيحهم',
                'none': ''}[pr['rel']]
         mine = (f'<p class="pmine"><b>ونرجّح:</b> {E(pr["ar"])} <span class="lat" dir="ltr">{E(pr["latin"])}</span>'
                 f' <span class="pconf c{pr["conf"]}">ترجيح {_CONF[pr["conf"]]}</span>{("، " + rel) if rel else ""}.</p>')

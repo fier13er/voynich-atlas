@@ -252,5 +252,33 @@
   "ok_share_barrel": 0.288,
   "ok_share_other": 0.659,
   "p_two_sided": 0.0001
+ },
+ "trend_vs_step": {
+  "step_ll_by_cut": {
+   "f70v1": -108.14,
+   "f71r": -106.09,
+   "f71v": -101.32,
+   "f72r1": -100.52,
+   "f72r2": -97.99,
+   "f72r3": -103.24,
+   "f72v3": -102.57,
+   "f72v2": -104.03,
+   "f72v1": -106.48,
+   "f73r": -108.08,
+   "f73v": -107.97
+  },
+  "best_cut": "f72r2",
+  "gemini_cut_ll": -97.99,
+  "logistic_trend_ll": -101.38,
+  "trend_slope_per_page": 0.18,
+  "gain_over_no_change": 10.83,
+  "p_any_cut": 0.0002
+ },
+ "ring_texts": {
+  "ok_share_barrel_pages": 0.319,
+  "ok_share_other_pages": 0.364,
+  "n_okot_barrel": 144,
+  "n_okot_other": 176,
+  "p_two_sided": 0.4072
  }
 }

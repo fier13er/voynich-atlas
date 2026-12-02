@@ -1,0 +1,87 @@
+{
+ "leaves": 97,
+ "all": {
+  "conjugate": {
+   "pairs": 34,
+   "similarity": 0.2909,
+   "same_language": 1.0,
+   "same_scribe": 1.0
+  },
+  "neighbours": {
+   "pairs": 68,
+   "similarity": 0.2177,
+   "same_language": 0.706,
+   "same_scribe": 0.706
+  },
+  "diff_conj_minus_neigh": 0.0732,
+  "p_conj_greater": 0.03265
+ },
+ "H": {
+  "conjugate": {
+   "pairs": 22,
+   "similarity": 0.1881,
+   "same_language": 1.0,
+   "same_scribe": 1.0
+  },
+  "neighbours": {
+   "pairs": 43,
+   "similarity": 0.1085,
+   "same_language": 0.581,
+   "same_scribe": 0.581
+  },
+  "diff": 0.0795,
+  "p_conj_greater": 5e-05
+ },
+ "B": {
+  "conjugate": {
+   "pairs": 3,
+   "similarity": 0.637,
+   "same_language": 1.0,
+   "same_scribe": 1.0
+  },
+  "neighbours": {
+   "pairs": 6,
+   "similarity": 0.5761,
+   "same_language": 1.0,
+   "same_scribe": 1.0
+  },
+  "diff": 0.0609,
+  "p_conj_greater": 0.12025
+ },
+ "S": {
+  "conjugate": {
+   "pairs": 5,
+   "similarity": 0.4634,
+   "same_language": 1.0,
+   "same_scribe": 1.0
+  },
+  "neighbours": {
+   "pairs": 10,
+   "similarity": 0.3945,
+   "same_language": 1.0,
+   "same_scribe": 1.0
+  },
+  "diff": 0.0689,
+  "p_conj_greater": 0.0457
+ },
+ "vs_same_hand_neighbours": {
+  "neighbours": {
+   "pairs": 48,
+   "similarity": 0.285,
+   "same_language": 1.0,
+   "same_scribe": 1.0
+  },
+  "diff": 0.0059,
+  "p_conj_greater": 0.4383
+ },
+ "vs_same_hand_neighbours_H": {
+  "neighbours": {
+   "pairs": 25,
+   "similarity": 0.1525,
+   "same_language": 1.0,
+   "same_scribe": 1.0
+  },
+  "diff": 0.0356,
+  "p_conj_greater": 0.04045
+ }
+}

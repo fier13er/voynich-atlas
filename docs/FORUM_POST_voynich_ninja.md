@@ -32,3 +32,22 @@ with all code and result files.
 Preprint: [Zenodo link]   Code and data: https://github.com/fier13er/voynich-atlas
 
 Criticism is welcome, especially on the controls.
+
+
+## Update: new results (December 2026)
+
+1. **Zodiac labels change where the drawings change.** On the barrel signs (Pisces, Aries, Taurus) most figure labels begin ot-; from Gemini on,
+   ok-. Among labels beginning ok-/ot-, ok- is 29% before and 66% after (permutation p = 0.0001).
+   Gemini is the best of the eleven possible cut points, a step there beats a gradual drift, a step this strong anywhere is rare by chance
+   (p = 0.0002), and the circular texts on the same pages do not change (p = 0.41).
+   Either the labels were written in a separate sitting whose habit changed exactly where the drawing changed, or they describe the figures.
+   A figure-by-figure test needs high-resolution images; anyone with them can run `code/zodiac_labels.py`.
+2. **Bifolia are units of scribe and language** (Currier's observation, now with vocabulary): conjugate leaves share language and scribe in
+   all 34 pairs, binding neighbours from different bifolia in 71%; vocabulary is closer for conjugate leaves, most clearly in the
+   herbal section (p = 0.0001), which bears on Layfield and Davis's singulion hypothesis.
+3. **Plant drawings combine their parts more freely than real plants**: root type predicts nothing above it in the drawings, while it predicts
+   leaf, flower and arrangement in 168 real medicinal plants (noise caveats in the paper).
+4. **Negative**: no glyph-to-letter key makes the Latin or Italian names of 87 preferred plant identifications appear in their own pages on
+   held-out pages. Total decoding attempts so far: 4,512, none passing Bonferroni.
+
+Questions welcome; every number can be regenerated from the repository (DOI 10.5281/zenodo.24746123).

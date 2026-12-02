@@ -83,3 +83,56 @@ inner = [c for f, b in allbands for c in b if b is not None]
 json.dump(res, open(os.path.join(OUT, 'zodiac_labels.json'), 'w'), ensure_ascii=False, indent=1)
 for f in res['pages']: print(f, res['pages'][f])
 print(res['runs'], res['pages_differ'], res['barrel_signs'])
+# ---- Is the change a step at Gemini (where barrels stop) or a drift along the pages? And do the ring texts change too?
+import math
+order = [f for f, *_ in PAGES]
+def ll_for(groups):            # Bernoulli log-likelihood with one ok-share per group (MLE)
+    t = 0.0
+    for g in groups:
+        k = sum(1 for c in g if c == 'ok'); n = sum(1 for c in g if c in ('ok', 'ot'))
+        for x, m in ((k, n), ):
+            if 0 < x < m: t += x * math.log(x / m) + (m - x) * math.log(1 - x / m)
+    return t
+lab_by_page = {f: [c for g, b in allbands if g == f for c in b] for f in order}
+cuts = {}
+for i in range(1, len(order)):
+    cuts[order[i]] = round(ll_for([sum((lab_by_page[f] for f in order[:i]), []), sum((lab_by_page[f] for f in order[i:]), [])]), 2)
+# logistic trend in page index (fitted by a fine grid search on the two parameters)
+pts = [(i, 1 if c == 'ok' else 0) for i, f in enumerate(order) for c in lab_by_page[f] if c in ('ok', 'ot')]
+best = None
+for a10 in range(-40, 41):
+    for b100 in range(-60, 61, 2):
+        a, b = a10 / 10, b100 / 100; s = 0
+        for i, y in pts:
+            p = 1 / (1 + math.exp(-(a + b * i))); s += math.log(p if y else 1 - p)
+        if best is None or s > best[0]: best = (s, a, b)
+res['trend_vs_step'] = {'step_ll_by_cut': cuts, 'best_cut': max(cuts, key=cuts.get), 'gemini_cut_ll': cuts['f72r2'],
+                        'logistic_trend_ll': round(best[0], 2), 'trend_slope_per_page': best[2]}
+# the ring texts (circular lines) of the same pages: words beginning ok- or ot-
+ring = defaultdict(list)
+for f in order:
+    for n, typ, txt in lines[f]:
+        if typ.startswith('C'):
+            ring[f] += [cls(w) for w in txt.split('.') if w]
+rb = [c for f in order[:5] for c in ring[f]]; ra = [c for f in order[5:] for c in ring[f]]
+def sh(g): g = [c for c in g if c != 'x']; return (sum(c == 'ok' for c in g) / len(g)) if g else float('nan')
+pool = rb + ra; nb = len(rb); obs = sh(rb) - sh(ra); nd = []
+for _ in range(20000):
+    rng.shuffle(pool); nd.append(sh(pool[:nb]) - sh(pool[nb:]))
+res['ring_texts'] = {'ok_share_barrel_pages': round(sh(rb), 3), 'ok_share_other_pages': round(sh(ra), 3),
+                     'n_okot_barrel': sum(c != 'x' for c in rb), 'n_okot_other': sum(c != 'x' for c in ra),
+                     'p_two_sided': sum(abs(x) >= abs(obs) for x in nd) / len(nd)}
+json.dump(res, open(os.path.join(OUT, 'zodiac_labels.json'), 'w'), ensure_ascii=False, indent=1)
+print(res['trend_vs_step']); print(res['ring_texts'])
+# a step as strong as the one at Gemini, at any cut point, after shuffling labels across pages (page sizes kept)
+base = ll_for([sum((lab_by_page[f] for f in order), [])])
+obs_gain = cuts['f72r2'] - base
+allc = [c for f in order for c in lab_by_page[f]]; sizes = [len(lab_by_page[f]) for f in order]; ng = []
+for _ in range(5000):
+    rng.shuffle(allc); i = 0; pp = []
+    for s_ in sizes: pp.append(allc[i:i + s_]); i += s_
+    ng.append(max(ll_for([sum(pp[:k], []), sum(pp[k:], [])]) for k in range(1, len(order))) - base)
+res['trend_vs_step']['gain_over_no_change'] = round(obs_gain, 2)
+res['trend_vs_step']['p_any_cut'] = sum(x >= obs_gain for x in ng) / len(ng)
+json.dump(res, open(os.path.join(OUT, 'zodiac_labels.json'), 'w'), ensure_ascii=False, indent=1)
+print(res['trend_vs_step']['gain_over_no_change'], res['trend_vs_step']['p_any_cut'])
