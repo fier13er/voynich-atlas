@@ -1,7 +1,11 @@
 # مخطوطة فوينيتش: أطلس مصوّر وتحليل شامل — حزمة إعادة الإنتاج
 # The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis — reproducibility package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746123.svg)](https://doi.org/10.5281/zenodo.24746123)
+
 المؤلف / Author: الحسين بن علي المكي (Al-Hussain bin Ali Al-Makki), 2026
+
+الاستشهاد / Cite as: Al-Makki, Al-Hussain bin Ali (2026). The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis — reproducibility package (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24746123
 
 ## المحتوى / Contents
 - `code/` — كل برامج Python التي أخرجت أرقام الكتاب وأشكاله، وبرنامج بناء الكتاب نفسه.
@@ -50,7 +54,7 @@ python3 -I code/fit.py pass2                   # build the book HTML and fit eve
 - `data_Z/` مثله لنسخة زاندبيرغن ولانديني 3b بعد تحويلها إلى صيغة الملف التداخلي (طريقة التحويل في README عند كل نسخة).
 - `data_F/` نسخة من مجلد `data/` يوضع فيها ملف النسخ نفسه مع قراءات فريدمان (`;F`) بدل تاكاهاشي (`;H`)، لإعادة الاختبارات على نسخة ثانية مستقلة.
 - `code/arabic_agree.py` يصحّح مطابقة العدد والمعدود في النص العربي النهائي، و`code/sentence_lines.py` يضع نقطة في نهاية كل بند.
-- الكود برخصة MIT (`LICENSE`). نص الكتاب وصوره ليست في هذه الحزمة. بيانات الاستشهاد في `CITATION.cff` و`.zenodo.json`، ويُضاف رقم DOI هنا بعد أول إصدار.
+- الكود برخصة MIT (`LICENSE`). نص الكتاب وصوره ليست في هذه الحزمة. بيانات الاستشهاد في `CITATION.cff` و`.zenodo.json`، والنسخة الثابتة في Zenodo: https://doi.org/10.5281/zenodo.24746123
 
 ## Open benchmark (المعيار المفتوح)
 

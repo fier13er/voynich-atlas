@@ -7,6 +7,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-02"
 license: MIT
+doi: "10.5281/zenodo.24746123"
 repository-code: "https://github.com/fier13er/voynich-atlas"
 keywords:
   - Voynich manuscript
