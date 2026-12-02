@@ -352,6 +352,7 @@ _OLDP = {}
 exec(open(os.path.join(HERE, 'plant_oldid.py'), encoding='utf-8').read(), _OLDP)
 _WHO = {'Petersen': 'بيترسن', "O'Neill": 'أونيل', 'Holm': 'هولم', 'ELV-G': 'إيثيل فوينيتش', 'ELV-B': 'إيثيل فوينيتش', 'ELV': 'إيثيل فوينيتش'}
 _CONF = {3: 'قوي', 2: 'متوسط', 1: 'ضعيف'}
+_CMP = json.load(open(os.path.join(OUT, 'composite.json'), encoding='utf-8'))['pages'] if os.path.exists(os.path.join(OUT, 'composite.json')) else {}
 def old_ids(f):
     """Earlier identifications grouped by scholar, in Arabic order of mention."""
     out = {}
@@ -382,8 +383,13 @@ def plant_box(f, compact=False):
         why = '<p><b>ما في الرسم:</b> ' + '؛ '.join(pr['why']) + '.</p>'
         use = ''
     ag = f'<p><b>{"وما يضعف ترجيحنا" if pr["conf"] else "لماذا لا نقبل اقتراحاتهم"}:</b> {pr["against"]}.</p>' if pr.get('against') else ''
+    c = _CMP.get(f)
+    mix = ''
+    if c and c['gain'] >= 0.10 and not compact:
+        an = lambda x: E(_PREF[x]['arabic']) if x in _PREF else E(x)
+        mix = f'<p><b>قراءة مركّبة:</b> جذره وساقه أقرب إلى {an(c["below"])}، وأوراقه وزهرته أقرب إلى {an(c["above"])}؛ يرتفع التطابق {100 * c["gain"]:.0f} نقطة إن عددناه نبتتين (الفصل 10).</p>'
     tail = '' if compact else (f'<p class="pp">صفات الرسم: {tr}' + (f'، ولون الزهرة {col}' if col else '') + f'. وأقرب ثلاث نباتات بالصفات: {tops}.</p>')
-    return f'<div class="pbox"><h4>رجّح السابقون، ونرجّح</h4>{head}{mine}{why}{use}{ag}{tail}</div>'
+    return f'<div class="pbox"><h4>رجّح السابقون، ونرجّح</h4>{head}{mine}{why}{use}{ag}{mix}{tail}</div>'
 
 # ---------------------------------------------------------------- the zodiac figures, sign by sign (chapter 8)
 _ZL = json.load(open(os.path.join(OUT, 'zodiac_labels.json'), encoding='utf-8')) if os.path.exists(os.path.join(OUT, 'zodiac_labels.json')) else {'pages': {}}

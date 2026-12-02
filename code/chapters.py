@@ -160,7 +160,7 @@ NBR['lines'] = dict(T4['line_test']['voynich'])     # one measure for the manusc
 def _cnt(n, sing, plur):
     r = n % 100
     return f'{n} ' + (plur if 3 <= r <= 10 else sing)
-ZLL = _load('zodiac_labels.json'); PUT = _load('plant_use_test.json')
+ZLL = _load('zodiac_labels.json'); PUT = _load('plant_use_test.json'); CMP = _load('composite.json'); ZBA = _load('zodiac_bath.json'); AN2 = _load('anchors2.json')
 PP = {}
 exec(open(os.path.join(HERE, 'plant_prefs.py'), encoding='utf-8').read(), PP)
 POLD = {}
@@ -266,6 +266,16 @@ ch5 = chap(5, 'ما الذي يريد الكاتب قوله؟ قراءة الك�
 <li><b>درس في المنهج:</b> كل فكرة تُختبر بنص بلا معنى، وكل مفتاح يُجرَّب على جزء لم يُبنَ عليه. وهذا الدرس ينفع في كل ادعاء علمي، لا في فوينيتش وحدها.</li>
 <li><b>تحذير عملي:</b> كثير من النباتات المقترحة سامة، والاستعمالات المذكورة في الكتاب تاريخ لا وصفة.</li>
 </ul>
+<h3>صورة الكتاب بعد اختبار رسومه وتسمياته</h3>
+<p>حين نضع نتائج الفصول 8 و10 و15 معاً تظهر صورة أوضح لصاحب الكتاب وزمنه، وكل سطر منها مبني على اختبار مذكور في موضعه:</p>
+<ol>
+<li><b>طبيب أو عطّار.</b> أكثر النباتات التي رجّحنا أسماءها أعشاب جروح ونزف، ثم سموم ومخدّرات قوية، ثم مسهّلات: عدّة الجرّاح والصيدلاني (الفصل 10).</li>
+<li><b>سنة تبدأ في مارس.</b> دائرة الأبراج تبدأ بالحوت وبجانبه mars، والبرجان الناقصان هما آخر شهرين في سنة كهذه، كما كانت سنة البندقية وفلورنسا وبيزا (الفصل 8).</li>
+<li><b>ربيع للفصد والحمّام.</b> البراميل والثياب في أبراج الربيع وحدها، وتسميات أشخاصها تختلف عن تسميات بقية الأبراج (p = {ZLL['barrel_signs']['p_two_sided']:.4f})، وتظهر في نص قسم الحمّامات أكثر قليلاً من غيرها (p = {ZBA['B']['p_greater']:.2f}) (الفصل 8).</li>
+<li><b>نباتات مرسومة بحرية.</b> أجزاء النبتة في الرسم لا يدل بعضها على بعض كما في النباتات الحقيقية، والتركيب من نبتتين يفسّر الرسوم أكثر قليلاً من الصدفة؛ فالرسام إما أكمل الجذور من نموذج ثابت، وإما رسم نباتات متخيّلة كما في كتب الأعشاب الخيميائية (الفصل 10).</li>
+<li><b>تسميات تصف الرسم على الأرجح.</b> حيث يتغير الرسم في الأبراج تتغير التسميات، وهذه من القرائن القليلة على أن لبعض كلمات المخطوطة صلة بما بجانبها (الفصل 8).</li>
+<li><b>لا اسم نبتة يُقرأ بإبدال بسيط.</b> لا مفتاح يُظهر أسماء النباتات المرجّحة في صفحاتها أكثر مما تُظهرها الصدفة (الفصل 15).</li>
+</ol>
 <h3>الخلاصة: الرسالة الأرجح</h3>
 <p class="big">الفرضية التي تفسر أكثر الأدلة معاً: المخطوطة <b>دليل صحة عملي</b> يجيب عن ثلاثة أسئلة: بأي نبتة نعالج، ومتى بحسب النجوم، وكيف بالحمّام والتحضير والوصفة. ونصه مكتوب بنظام يجعل الأسطر وحدات شبه مستقلة، كأنها بنود قائمة أو جدول.</p>
 {note('<b>ما الذي يُسقط هذه الفرضية؟</b> لو ثبت أن النص بلا معنى، كما تقول فرضية غوردون رَغ (Cryptologia، 2004) عن خدعة مصنوعة بشبكة كاردان، أو أن الرسوم لا علاقة لها بالنص. اختباراتنا في الفصل الحادي عشر تُظهر أن النص ليس عشوائياً، وأن أقسامه تختلف في موضوعها، لكنها لا تحسم وحدها بين لغة مشفرة ونظام مصطنع منظم.')}
@@ -417,6 +427,16 @@ ch8 = chap(8, 'الأبراج الاثنا عشر', 'اثنتا عشرة صفح�
 <p>والجديد أن التسميات تتغير في الموضع نفسه. في أبراج البراميل تبدأ أكثر التسميات بـ<span class="eva">ot</span>، فنسبة <span class="eva">ok</span> بين البادئتين {100 * ZLL['barrel_signs']['ok_share_barrel']:.0f}% فقط، وفي الأبراج التي بعدها تنقلب فتصير {100 * ZLL['barrel_signs']['ok_share_other']:.0f}%. واحتمال أن يأتي فرق كهذا بالصدفة {ZLL['barrel_signs']['p_two_sided']:.4f}. أما داخل الحلقة الواحدة فلا تشكّل البادئتان كتلاً متجاورة ولا تتناوبان (عدد التبدلات {ZLL['runs']['observed']}، والصدفة تعطي {ZLL['runs']['null_mean']:.0f}). فالتغير بين الأبراج، لا داخل البرج.</p>
 {stat_tiles([(f"{100 * ZLL['barrel_signs']['ok_share_barrel']:.0f}%", 'نسبة ok في تسميات أبراج البراميل (الحوت والحمل والثور)'), (f"{100 * ZLL['barrel_signs']['ok_share_other']:.0f}%", 'نسبتها في الأبراج السبعة بعدها'), (f"{ZLL['barrel_signs']['p_two_sided']:.4f}", 'احتمال الفرق بالصدفة (خلط التسميات بين الصفحات 20 ألف مرة)')])}
 <p>لهذا تفسيران. الأول أن الرسام والكاتب غيّرا عادتهما معاً في منتصف العمل، فكفّ أحدهما عن البراميل والثياب وتغيّر اختيار الآخر للكلمات في الوقت نفسه. ويضعف هذا التفسير أن صفحة الثور الثانية وصفحة الجوزاء على ورقة مطوية واحدة متصلة، فلا فاصل بينهما من رزمة إلى رزمة. والثاني أن التسميات تتبع ما في الرسم، وهذا إن صح فهو قرينة على أن تسميات الأبراج كلمات لها صلة بما تصفه، لا حشو بلا معنى. الأعداد الحالية لا تحسم بين التفسيرين، لكن الثاني قابل للاختبار: إن صح، وجب أن تتبع التسمية المفردة صفة شخصها (ثوب أو برميل أو تاج) داخل الصفحات الانتقالية نفسها، وهذا يحتاج صوراً أدق نحدد بها صفات كل شخص.</p>
+<h3>سنة تبدأ في مارس</h3>
+<p>تبدأ دائرة الأبراج في المخطوطة بالحوت لا بالحمل، وبجانب الحوت كلمة mars. والتنجيم يبدأ البروج بالحمل دائماً، والتقويم الكنسي يبدأ الشهور بيناير، فلا يبدأ بالحوت إلا تقويم يبدأ سنته في مارس. وقد لاحظ باحثون في منتدى فوينيتش (دوبري في يناير 2025، وشيري ماسترانجيلو في مارس 2025) أن جمهورية البندقية كانت تبدأ سنتها الرسمية في أول مارس، وظلت كذلك حتى سقوطها سنة 1797. ونضيف إلى ملاحظتهم ثلاث قرائن:</p>
+<ol>
+<li><b>البرجان الناقصان في موضعهما.</b> الجدي والدلو، أي يناير وفبراير، هما آخر شهرين في سنة تبدأ في مارس، والورقة المفقودة (74) تقع بعد القوس مباشرة، أي حيث يجب أن يكونا. فالنقص ليس عشوائياً: سقطت آخر ورقة من السنة.</li>
+<li><b>بادوفا صارت بندقية.</b> دخلت بادوفا تحت حكم البندقية سنة 1405، أي في السنوات التي يرجع إليها الرق، وفيها أعيد رسم القاعة الفلكية الكبرى بعد 1420.</li>
+<li><b>الربيع أول السنة.</b> البراميل والثياب في الأبراج الثلاثة الأولى من هذه السنة وحدها، فالربيع هو بداية السنة في هذا التقويم، وموسم الفصد والحمّام في كتب تدبير الصحة.</li>
+</ol>
+<p>وهذا لا يثبت أن المخطوطة كُتبت في البندقية: فلورنسا وبيزا كانتا تبدآن السنة في 25 مارس، وتقاويم كثيرة قديمة بدأت بمارس. لكنه يضيّق الاحتمال إلى تقويم يبدأ سنته في مارس، وهذا كان العرف الرسمي في البندقية وفلورنسا وبيزا في القرن الخامس عشر.</p>
+<h3>هل أشخاص الربيع من أهل الحمّامات؟</h3>
+<p>إن كانت البراميل في أبراج الربيع إشارة إلى الحمّام، فقد تتشارك تسميات هذه الأبراج مفرداتٍ مع نص قسم الحمّامات (القسم البيولوجي) أكثر من تسميات الأبراج الأخرى. فبحثنا عن كل تسمية في نصوص الأقسام: {100 * ZBA['B']['barrel']:.0f}% من تسميات أبراج البراميل تظهر في نص قسم الحمّامات، مقابل {100 * ZBA['B']['other']:.0f}% من تسميات الأبراج الأخرى (p = {ZBA['B']['p_greater']:.3f}). والفرق لا يأتي من البادئة: يبقى حين نخلط التسميات داخل كل بادئة وحدها (p = {ZBA['B_within_initials']['p_greater']:.3f})، ولا يظهر مع نص النباتات (p = {ZBA['H']['p_greater']:.2f}) ولا الوصفات (p = {ZBA['S']['p_greater']:.2f}). هي قرينة ضعيفة لاختبار واحد من اختبارات كثيرة، لكنها في الاتجاه الذي تتوقعه فكرة «حمّام الربيع»: الكلمات التي تُكتب بجانب نساء البراميل تُكتب أيضاً في صفحات النساء في البرك.</p>
 <h3>ماذا كان أهل القرن الخامس عشر يرون في البروج؟</h3>
 <p>كُتبت المخطوطة في زمن كانت فيه السماء جزءاً من الطب والحكم معاً. رقّها مؤرخ بين 1404 و1438، وفي هذه العقود نفسها، بعد حريق الثاني من فبراير 1420، أعاد نيكولو ميريتّو وستيفانو دا فيرارا رسم القاعة الكبرى في قصر العدالة (Palazzo della Ragione) في بادوفا بأكثر من ثلاثمئة لوحة للأبراج والكواكب والشهور وأعمالها، على تعاليم الطبيب الفلكي بيترو دابانو المأخوذة عن أبي معشر البلخي. فالتنجيم في شمال إيطاليا لم يكن علماً سرياً، بل كان يُرسم على جدران المحاكم.</p>
 <p>وفي هذا العلم أربع أفكار تفسّر صفحاتنا:</p>
@@ -510,6 +530,15 @@ differ_rows = [[ev(f), _old_short(f), f'{E(v["ar"])} <span class="lat" dir="ltr"
                if v['conf'] >= 2 and v['rel'] in ('differ', 'genus') and _old_short(f)]
 _catc = Counter(PP['cat'](f) for f in _PR if _PR[f]['conf'])
 cat_bar = [(PP['CAT_AR'][k], n, SC['H']) for k, n in _catc.most_common()]
+
+cmp_rows = [[ev(f), f'<span class="lat" dir="ltr">{E(d["single"])}</span>', f'<span class="lat" dir="ltr">{E(d["below"])}</span>', f'<span class="lat" dir="ltr">{E(d["above"])}</span>', f"+{100 * d['gain']:.0f}"] for f, d in CMP['top'][:8]]
+_RA = CMP['root_association']; _TC = CMP['top_coherence']; _TCR = CMP['top_coherence_reference']
+_pf = lambda x: "p < 0.001" if x < 0.001 else f"p = {x:.3f}"
+assoc_rows = [[t, f"{r[0]:.2f} ({_pf(r[2])})", f"{d[0]:.2f} ({_pf(d[2])})"] for t, r, d in [
+    ('الجذر والورقة', _RA['leaf']['reference'], _RA['leaf']['drawings']), ('الجذر والزهرة', _RA['flower']['reference'], _RA['flower']['drawings']),
+    ('الجذر وترتيب الأوراق', _RA['arr']['reference'], _RA['arr']['drawings']), ('الورقة والزهرة', _TCR['leaf-flower'], _TC['leaf-flower']),
+    ('ترتيب الأوراق والورقة', _TCR['arr-leaf'], _TC['arr-leaf']), ('حافة الورقة وشكلها', _TCR['margin-leaf'], _TC['margin-leaf'])]]
+_CL = CMP['calibration']
 ch10 = chap(10, 'النباتات: ما رجّحه السابقون وما نرجّحه', f'اقترح الباحثون الأوائل أسماء لأكثر رسوم النبات بالنظر وحده. راجعنا الرسوم المئة والأربعة والعشرين رسماً رسماً، ورجّحنا لـ{len(_PR) - _pc[0]} منها اسماً بأسباب من الشكل وكتب الطب والجغرافيا وأعراف الرسم.', f'''
 {fig(hbars(fam_rows, title='أكثر الفصائل في الأسماء المقترحة (عدد الصفحات)', label_w=160), 'توزيع الفصائل.')}
 {stat_tiles([(str(toxc[2]), 'نبتة مقترحة سامة أو خطرة'), (str(toxc[1]), 'تحتاج إلى حذر'), (str(toxc[0]), 'غير سامة في الاستعمال المعتاد')])}
@@ -533,6 +562,16 @@ ch10 = chap(10, 'النباتات: ما رجّحه السابقون وما نر�
 <p>ثانياً: النباتات تجمع الجبل والبحر. ففيها نباتات جبال الألب ومستنقعاتها (الجنطيانا، والخربق الأبيض، والبرسيم المائي، والبستورتة، وسلّم يعقوب)، ونباتات البحر المتوسط (الكبر، والفشغ الخشن، والفوتنج الكريتي، والشونيز، والسوسن الفلورنسي). وهذا الجمع يناسب شمال إيطاليا الذي تلتقي فيه البيئتان، كما يناسب كتاباً نُسخت رسومه عن كتب أعشاب أقدم.</p>
 <p>ثالثاً: لا نحتاج نبتة أمريكية واحدة. الرسوم الأربعة التي تشبه أقراص دوار الشمس (f33v وf40v وf50r وf93r) تركناها بلا اسم، ولم نجد رسماً لا يفسّره إلا نبات من العالم الجديد. وهذا يتفق مع تأريخ الرق.</p>
 <p>رابعاً: هل تتشارك صفحات النباتات ذات الاستعمال الواحد كلماتها؟ أعدنا اختبار الفصائل في الفصل 5 على مجموعات الاستعمال هذه ({PUT['pages']} صفحة في {PUT['groups']} مجموعات)، فلم نجد أثراً (p = {PUT['observed_p']:.2f}). والاختبار كان سيكشف أثراً لو تشاركت هذه الصفحات {100 * PUT['power']['smallest_90']:.0f}% من كلماتها. فإن كانت هذه أسماء النباتات حقاً، فالنص لا يكرر في صفحات السموم كلمة للسمّ، ولا في صفحات الجروح كلمة للجرح.</p>
+
+<h3>هل النبتة مركّبة من نبتتين؟</h3>
+<p>يبدو نبات فوينيتش أحياناً كأنه جذر نبتة تحت أعلى نبتة أخرى. فاختبرنا الفكرة بالأرقام. لكل رسم حسبنا أفضل تطابق مع نبتة واحدة، ثم أفضل تطابق مع نبتتين: واحدة للجذر والساق، وأخرى للأوراق والزهرة والثمر. التركيب يرفع التطابق دائماً لأن فيه حرية أكبر، فالسؤال: هل يرفعه في رسوم فوينيتش أكثر مما يرفعه في رسوم نباتات حقيقية؟ صنعنا رسوماً محاكاة من {PMt['reference_plants']} نبتة حقيقية، وأضفنا إليها أخطاء رسم وترميز بالقدر الذي يجعل تطابقها مع نبتة واحدة مثل تطابق رسوم فوينيتش ({100 * CMP['obs_s1_mean']:.0f}%)، مرة والنبتة الصحيحة في قائمة المقارنة، ومرة وجنسها محذوف منها.</p>
+{stat_tiles([(f"{100 * _CL['with_true']['obs_gain_mean']:.1f}", f"نقاط يكسبها رسم فوينيتش بالتركيب في المتوسط، مقابل {100 * _CL['with_true']['null_gain_mean']:.1f} في الرسوم المحاكاة (p = {_CL['with_true']['p_greater']:.3f})"), (f"{100 * _CL['with_true']['share_gain_ge_0.10_obs']:.0f}%", f"من الرسوم تكسب عشر نقاط أو أكثر، مقابل {100 * _CL['with_true']['share_gain_ge_0.10_null']:.0f}% في المحاكاة"), (f"{_CL['leave_out']['p_greater']:.3f}", 'الاحتمال نفسه حين لا تكون النبتة الصحيحة في القائمة')])}
+<p>والقرينة الأوضح في ترابط أجزاء النبتة. في النباتات الحقيقية يدل كل جزء على غيره: نوع الجذر يدل على شكل الورقة والزهرة وترتيب الأوراق. أما في رسوم فوينيتش فلا يدل الجذر على شيء مما فوقه، ولا تدل الورقة على الزهرة. والجدول يقيس قوة الترابط (المعلومات المتبادلة بالبت) واحتمال أن تأتي بالصدفة:</p>
+{table(['الجزءان', 'في 168 نبتة حقيقية', 'في رسوم فوينيتش'], assoc_rows, 'small')}
+<p>لكن هذا ليس حاسماً: أخطاء الرسم والترميز وحدها تضعف الترابط، وفي محاكاتنا كانت ستُخفي ترابط الجذر بالورقة في {100 * (1 - CMP['noise_power'][str(_CL['leave_out']['q'])]['leaf']):.0f}% إلى {100 * (1 - CMP['noise_power'][str(_CL['with_true']['q'])]['leaf']):.0f}% من المرات. فالقول الأدق: رسوم فوينيتش تجمع أجزاءها كأنها تختارها مستقلة، أكثر مما تفعل النباتات الحقيقية، والفرق متوسط القوة.</p>
+<p>وهذه أوضح الرسوم التي يرتفع تطابقها حين نجعلها نبتتين:</p>
+{table(['الصفحة', 'أقرب نبتة واحدة', 'الجذر والساق أقرب إلى', 'الأوراق والزهرة أقرب إلى', 'المكسب'], cmp_rows, 'small')}
+<p><b>تطعيم أم تركيب؟</b> عرفت إيطاليا التطعيم معرفة واسعة، وكتب فيه بييترو دي كريشينزي البولوني بإسهاب في «منافع الريف» (نحو 1305)، لكنه تطعيم أشجار وكروم، ولا يُطعَّم عشب بعشب على هذا النحو، فالتطعيم الحقيقي احتمال ضعيف. والأقرب احتمالان: أن الرسام رسم الجزء الذي يهمه (الورقة والزهرة) بعناية وأكمل الجذر من نموذج ثابت، أو أن النبتة مركّبة عمداً كما في «كتب الأعشاب الخيميائية» الإيطالية في القرن الخامس عشر التي ترسم نباتات متخيّلة بأسماء رمزية لا مقابل لها في الطبيعة. والاحتمالان يفترقان في اختبار واحد: إن كان الجذر نموذجاً ثابتاً، فستتكرر جذور بعينها تحت نباتات مختلفة، وهذا ما نقترح قياسه بصور أدق.</p>
 {note(f"الترجيح في هذا الفصل رأي مسبَّب، لا تعريف نهائي: رسوم المخطوطة منسوخة ومزخرفة، والثقة القوية لم نمنحها إلا لـ{_pc[3]} رسوم. وتحت كل صفحة نبات في الأطلس مربع «رجّح السابقون، ونرجّح» فيه أسبابنا كاملة وما يضعفها.")}
 <h3>جدول الترجيحات كاملاً</h3>
 {table(['الصفحة', 'رجّح السابقون', 'نرجّح', 'الثقة', 'الاستعمال'], pref_rows, 'cat')}
@@ -920,7 +959,7 @@ ch15 = chap(15, 'تجارب جديدة: الشفرة اليدوية، وقواع
 <h3>9. شروط مسجّلة قبل التشغيل</h3>
 <p>كل اختبار في الأقسام من 10 إلى 15 كُتبت طريقته ومعيار نجاحه في ملف قبل أن يُشغَّل، وحُفظت «بصمته» بخوارزمية SHA-256 في سجل الحزمة بتاريخه، فلا يمكن تعديل المعيار بعد رؤية النتيجة دون أن يظهر ذلك:</p>
 <p class="center" dir="ltr"><span class="small">{_PRE}</span></p>
-<p>وعدد محاولات الفك في هذا الكتاب كله {LAB2['n_hypotheses'] + LAB['n_hypotheses'] + len(_L3R) + 3:,} محاولة (مفاتيح الفصل 14، وجداول المرادفات بـ{_cnt(len(_L3R), 'لغة', 'لغات')}، والمراسي بثلاث صيغ). فإذا أردنا ألا تخدعنا الصدفة مع هذا العدد كله، لا نقبل نتيجة إلا إذا كانت احتمالية الصدفة فيها أقل من واحد على {(LAB2['n_hypotheses'] + LAB['n_hypotheses'] + len(_L3R) + 3) * 20:,} (تصحيح بونفيروني). ولم تقترب أي محاولة من هذا الحد.</p>
+<p>وعدد محاولات الفك في هذا الكتاب كله {LAB2['n_hypotheses'] + LAB['n_hypotheses'] + len(_L3R) + 4:,} محاولة (مفاتيح الفصل 14، وجداول المرادفات بـ{_cnt(len(_L3R), 'لغة', 'لغات')}، والمراسي بثلاث صيغ، ومراسي النباتات المرجّحة). فإذا أردنا ألا تخدعنا الصدفة مع هذا العدد كله، لا نقبل نتيجة إلا إذا كانت احتمالية الصدفة فيها أقل من واحد على {(LAB2['n_hypotheses'] + LAB['n_hypotheses'] + len(_L3R) + 4) * 20:,} (تصحيح بونفيروني). ولم تقترب أي محاولة من هذا الحد.</p>
 <h3>10. المراسي: هل تتهجّى أول كلمة اسم نبتتها؟</h3>
 <p>أقوى طريق لكسر شفرة مجهولة أن تعرف معنى بعض كلماتها مسبقاً. فاخترنا صفحات النبات التي يتفق فيها الرسم (بصفاته في القسم 11) مع الاسم الذي اقترحه الباحثون، فكانت {ANC['Latin']['anchors']} صفحة، وجمعنا لكل نبتة أسماءها اللاتينية والإيطالية الوسيطة (مثل enula وhelenium للراسن، وborago وbuglossa للسان الثور، وliquiritia وregolizia لعرق السوس). ثم بحث الحاسوب بحثاً كاملاً عن مفتاح واحد يحوّل كل رمز من رموز فوينيتش إلى حرف، بحيث تصير أول كلمة في أكبر عدد ممكن من هذه الصفحات أول حروف اسم نبتتها.</p>
 {table(['الأسماء', 'أكبر عدد من الصفحات يقرؤه مفتاح واحد', 'الصدفة (الأسماء مخلوطة بين الصفحات)', 'p'],
@@ -956,7 +995,10 @@ ch15 = chap(15, 'تجارب جديدة: الشفرة اليدوية، وقواع
 <li><b>البحث بالصور عن أوراق مفقودة:</b> المخطوطة فقدت 14 ورقة. لم نُجرِ هذا البحث بعد، وهو ممكن بالطريقة نفسها التي طابقنا بها أوراق الصيدلة (القسم 12) على صور المجموعات الرقمية في المكتبات.</li>
 </ul>
 <p>لم نجد في هذا البحث وثيقة جديدة، ونذكر المصادر لمن يريد أن يكمل.</p>
-<h3>17. حدود هذا العمل</h3>
+<h3>17. محاولة فكّ بأسماء النباتات المرجّحة</h3>
+<p>بعد أن رجّحنا اسماً لـ{AN2['pages']} رسماً نباتياً (الفصل 10)، صار عندنا أكبر عدد من «المراسي» استُعمل في محاولة فكّ: إن كان النص يذكر اسم النبتة في صفحتها، فمفتاح واحد يحوّل رموز فوينيتش إلى حروف يجب أن يُظهر الاسم في صفحات كثيرة. جمعنا لكل نبتة أسماءها اللاتينية الوسيطة والإيطالية، وسمحنا بأوسع مفتاح ممكن: أي رمز إلى أي حرف، ورمزان أو أكثر إلى حرف واحد، والكلمة تطابق إن كانت بداية الاسم بخمسة حروف أو أكثر، في أي موضع من الصفحة لا في أولها فقط. ثم بنينا المفتاح على نصف الصفحات واختبرناه على النصف الآخر، في {len(AN2['splits'])} تقسيمات مختلفة.</p>
+<p>النتيجة سلبية بوضوح. أفضل مفتاح يُظهر اسم النبتة في {min(x['train_hits'] for x in AN2['splits'])} إلى {max(x['train_hits'] for x in AN2['splits'])} صفحات من {AN2['splits'][0]['train_pages']} في نصف البناء، وهذا ما يعطيه المفتاح نفسه حين نخلط الأسماء بين الصفحات ({min(min(x['train_null']) for x in AN2['splits'])} إلى {max(max(x['train_null']) for x in AN2['splits'])}). وعلى النصف الآخر يقرأ في المتوسط {AN2['mean_test_hits']} صفحة باسمها، والصدفة تعطي {AN2['mean_null']}، وأصغر احتمال في كل التقسيمات {AN2['min_p']:.2f}. فأسماء النباتات اللاتينية والإيطالية لا تظهر في صفحاتها بإبدال حرف بحرف، سواء كان ترجيحنا للأسماء صحيحاً أم لا.</p>
+<h3>18. حدود هذا العمل</h3>
 <p>بعض الاختبارات ينتظر موادّ لم تتوفر للكتاب: قاموس الحل السنهالي المنشور في Zenodo، وأبجديات ابن وحشية في طبعة هامر (1806)، وصور بينيكي الأدق لاختبار الرموز المتشابهة والأصباغ المنتقلة، وصور كتب أعشاب معروفة الأسماء لتجربة مطابقة النبات عليها أولاً. ولكل منها برنامجه في الحزمة، يعمل متى وُضعت المادة في مجلد البيانات. والتشفير باليد يحتاج إنساناً يجرّبه ويسجّل وقته وأخطاءه، وورقة عمله جاهزة. وإعادة الحساب على يد مبرمج مستقل، وإجماع خبراء النبات على صفحات الأطلس، لم يُجريا بعد. ووصف كل ذلك في الملحق هـ.</p>
 ''', further=[
  '<b>زاتيرا (2022):</b> «أبجدية نسخ جديدة تكشف بنية الكلمة و«لغات» متعددة في مخطوطة فوينيتش»، في وقائع مؤتمر مالطا: نموذج الخانات الذي اختبرناه.',
@@ -1168,6 +1210,8 @@ REFS = [('تاريخ المخطوطة ووصفها', [
   "Beck, L. Y. (trans.) (2005). Pedanius Dioscorides of Anazarbus: De materia medica. Hildesheim: Olms-Weidmann.",
   "Università di Padova (n.d.). Brief history of illustrated herbals. https://mostre.cab.unipd.it/illustrazione-botanica/en/6/index.php (accessed 1 December 2026)"]),
  ('الفلك والأبراج (الفصلان 7 و8)', [
+  "Dobri (2025). Pisces (folio 70v) and the New Year on the 1st of March in the Republic of Venice. The Voynich Ninja, 5 January 2025. https://www.voynich.ninja/thread-4448.html",
+  "Mastrangelo, S. (2025). The Voynich zodiac and the labors of the months. Blog, 7 March 2025.",
   "Stolfi, J. Notes on the zodiac pages (Notes/040, data-sections/zod). Universidade Estadual de Campinas. https://www.ic.unicamp.br/~stolfi/voynich/Notes/040/",
   "Al-Biruni (1029). Kitab al-tafhim li-awa'il sina'at al-tanjim. Trans. R. R. Wright, The Book of Instruction in the Elements of the Art of Astrology. London: Luzac, 1934.",
   "Gunzburg, D. (2013). Giotto's Sky: the fresco paintings of the first floor Salone of the Palazzo della Ragione, Padua. Journal for the Study of Religion, Nature and Culture 7(4): 407. https://doi.org/10.1558/jsrnc.v7i4.407",
@@ -1250,7 +1294,7 @@ _L3OK = bool(_L3R) and not any(r['coverage_B'] > max(r['coverage_fake'], r['cove
 abstract = f'''<section class="abstract" dir="ltr"><h2>Abstract</h2>
 <p><b>The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis.</b> Al-Hussain bin Ali Al-Makki. Code and data: github.com/fier13er/voynich-atlas, DOI 10.5281/zenodo.24746123.</p>
 <p>Every page of Beinecke MS 408 faces its analysis, with chapters on history, alphabet, cosmology, zodiac and plants, and a computational study. The tools were first checked on texts with a known answer (in a blind test they named the writing system of {BL['correct']} of {BL['n_blind']} synthetic manuscripts); every result is compared with meaningless Voynich-like text and replicated on independent transcriptions.</p>
-<p>Sections differ in vocabulary even within one Currier language and one scribe; lines act as units, with almost no glyph link across a line break; {100 * T7['slots']['voynich']['coverage']:.0f}% of words follow one order of twelve glyph slots; real abbreviated Latin moves the statistics the opposite way. A cipher operable with paper tables reproduces thirteen measures by design and four it was not built for, but not the section differences, even with a table per section or two plaintext languages. {LAB2['n_hypotheses'] + LAB['n_hypotheses']:,} keys, each frozen on half the manuscript, read no more of the other half than of meaningless text, and none of all {LAB2['n_hypotheses'] + LAB['n_hypotheses'] + len(_L3R) + 3:,} decoding attempts passes a Bonferroni threshold; the homophone solver breaks its simplified control but not the full-scale cipher, so this does not exclude such a cipher, and a challenge ciphertext is published. Preregistered tests find no plant names in the first words of plant pages and no pharmacy labels in the text of the plant pages their drawings match. Paint follows quires, not scribes; the thirty figures of each sign are most likely its degrees, and the initials of their labels change where barrels and dresses stop (p = {ZLL['barrel_signs']['p_two_sided']:.4f}). A reasoned identification is given for {len(_PR) - _pc[0]} of the {len(_PR)} plant drawings. Every negative result states the smallest effect its test could detect.</p>
+<p>Sections differ in vocabulary even within one Currier language and one scribe; lines act as units, with almost no glyph link across a line break; {100 * T7['slots']['voynich']['coverage']:.0f}% of words follow one order of twelve glyph slots; real abbreviated Latin moves the statistics the opposite way. A cipher operable with paper tables reproduces thirteen measures by design and four it was not built for, but not the section differences, even with a table per section or two plaintext languages. {LAB2['n_hypotheses'] + LAB['n_hypotheses']:,} keys, each frozen on half the manuscript, read no more of the other half than of meaningless text, and none of all {LAB2['n_hypotheses'] + LAB['n_hypotheses'] + len(_L3R) + 4:,} decoding attempts passes a Bonferroni threshold; the homophone solver breaks its simplified control but not the full-scale cipher, so this does not exclude such a cipher, and a challenge ciphertext is published. Preregistered tests find no plant names in the first words of plant pages and no pharmacy labels in the text of the plant pages their drawings match. Paint follows quires, not scribes; the thirty figures of each sign are most likely its degrees, and the initials of their labels change where barrels and dresses stop (p = {ZLL['barrel_signs']['p_two_sided']:.4f}). A reasoned identification is given for {len(_PR) - _pc[0]} of the {len(_PR)} plant drawings. Every negative result states the smallest effect its test could detect.</p>
 <p>The most consistent reading is a practical health manual whose lines act like entries. No translation is claimed.</p>
 <p class="kw"><b>Keywords:</b> Voynich manuscript; Beinecke MS 408; computational palaeography; blind testing; preregistration; medieval medicine.</p></section>'''
 results_page = f'''<section class="results"><div class="opener"><h2>ملخص النتائج</h2><div class="orn">✦ ✦ ✦</div></div><ol class="res">

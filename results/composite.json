@@ -1,0 +1,1268 @@
+{
+ "pages": {
+  "f1v": {
+   "s1": 0.875,
+   "s2": 0.9,
+   "gain": 0.025,
+   "single": "Vinca minor",
+   "below": "Tanacetum vulgare",
+   "above": "Vinca minor"
+  },
+  "f2r": {
+   "s1": 1.0,
+   "s2": 1.0,
+   "gain": 0.0,
+   "single": "Matricaria chamomilla",
+   "below": "Viola tricolor",
+   "above": "Matricaria chamomilla"
+  },
+  "f2v": {
+   "s1": 0.9,
+   "s2": 0.9,
+   "gain": 0.0,
+   "single": "Nymphaea",
+   "below": "Veratrum album",
+   "above": "Nymphaea"
+  },
+  "f3r": {
+   "s1": 0.73,
+   "s2": 0.85,
+   "gain": 0.12,
+   "single": "Dryopteris filix-mas",
+   "below": "Hieracium",
+   "above": "Dryopteris filix-mas"
+  },
+  "f3v": {
+   "s1": 0.705,
+   "s2": 0.8,
+   "gain": 0.095,
+   "single": "Geranium robertianum",
+   "below": "Veratrum album",
+   "above": "Geranium robertianum"
+  },
+  "f4r": {
+   "s1": 0.88,
+   "s2": 1.0,
+   "gain": 0.12,
+   "single": "Saponaria officinalis",
+   "below": "Veronica officinalis",
+   "above": "Saponaria officinalis"
+  },
+  "f4v": {
+   "s1": 0.85,
+   "s2": 0.9,
+   "gain": 0.05,
+   "single": "Symphytum officinale",
+   "below": "Paeonia officinalis",
+   "above": "Symphytum officinale"
+  },
+  "f5r": {
+   "s1": 0.85,
+   "s2": 0.9,
+   "gain": 0.05,
+   "single": "Pulmonaria officinalis",
+   "below": "Veratrum album",
+   "above": "Pulmonaria officinalis"
+  },
+  "f5v": {
+   "s1": 0.9,
+   "s2": 0.95,
+   "gain": 0.05,
+   "single": "Malva sylvestris",
+   "below": "Paeonia officinalis",
+   "above": "Malva sylvestris"
+  },
+  "f6r": {
+   "s1": 0.755,
+   "s2": 0.85,
+   "gain": 0.095,
+   "single": "Papaver rhoeas",
+   "below": "Hieracium",
+   "above": "Papaver rhoeas"
+  },
+  "f6v": {
+   "s1": 0.83,
+   "s2": 0.9,
+   "gain": 0.07,
+   "single": "Delphinium staphisagria",
+   "below": "Viola tricolor",
+   "above": "Delphinium staphisagria"
+  },
+  "f7r": {
+   "s1": 0.575,
+   "s2": 0.725,
+   "gain": 0.15,
+   "single": "Polypodium vulgare",
+   "below": "Tragopogon",
+   "above": "Polypodium vulgare"
+  },
+  "f7v": {
+   "s1": 0.75,
+   "s2": 0.8,
+   "gain": 0.05,
+   "single": "Althaea officinalis",
+   "below": "Tragopogon",
+   "above": "Viola odorata"
+  },
+  "f8r": {
+   "s1": 0.645,
+   "s2": 0.67,
+   "gain": 0.025,
+   "single": "Viola tricolor",
+   "below": "Hieracium",
+   "above": "Viola tricolor"
+  },
+  "f8v": {
+   "s1": 0.88,
+   "s2": 0.95,
+   "gain": 0.07,
+   "single": "Symphytum officinale",
+   "below": "Viola tricolor",
+   "above": "Symphytum officinale"
+  },
+  "f9r": {
+   "s1": 0.875,
+   "s2": 0.9,
+   "gain": 0.025,
+   "single": "Fumaria officinalis",
+   "below": "Herniaria glabra",
+   "above": "Fumaria officinalis"
+  },
+  "f9v": {
+   "s1": 0.75,
+   "s2": 0.81,
+   "gain": 0.06,
+   "single": "Geranium robertianum",
+   "below": "Viola tricolor",
+   "above": "Scabiosa / Knautia"
+  },
+  "f10r": {
+   "s1": 0.825,
+   "s2": 0.9,
+   "gain": 0.075,
+   "single": "Centaurea cyanus",
+   "below": "Sagittaria sagittifolia",
+   "above": "Centaurea cyanus"
+  },
+  "f10v": {
+   "s1": 0.825,
+   "s2": 0.9,
+   "gain": 0.075,
+   "single": "Pulmonaria officinalis",
+   "below": "Tanacetum vulgare",
+   "above": "Symphytum officinale"
+  },
+  "f11r": {
+   "s1": 0.85,
+   "s2": 0.9,
+   "gain": 0.05,
+   "single": "Bryophyllum / Sedum telephium",
+   "below": "Vinca minor",
+   "above": "Bryophyllum / Sedum telephium"
+  },
+  "f11v": {
+   "s1": 0.775,
+   "s2": 0.895,
+   "gain": 0.12,
+   "single": "Vinca minor",
+   "below": "Hieracium",
+   "above": "Vinca minor"
+  },
+  "f13r": {
+   "s1": 0.9,
+   "s2": 0.95,
+   "gain": 0.05,
+   "single": "Rheum",
+   "below": "Sagittaria sagittifolia",
+   "above": "Rheum"
+  },
+  "f13v": {
+   "s1": 0.9,
+   "s2": 0.9,
+   "gain": 0.0,
+   "single": "Sedum",
+   "below": "Veronica officinalis",
+   "above": "Sedum"
+  },
+  "f14r": {
+   "s1": 0.95,
+   "s2": 0.95,
+   "gain": 0.0,
+   "single": "Iris",
+   "below": "Veratrum album",
+   "above": "Iris"
+  },
+  "f14v": {
+   "s1": 0.675,
+   "s2": 0.75,
+   "gain": 0.075,
+   "single": "Helleborus niger",
+   "below": "Vinca minor",
+   "above": "Raphanus"
+  },
+  "f15r": {
+   "s1": 0.925,
+   "s2": 0.95,
+   "gain": 0.025,
+   "single": "Nigella sativa",
+   "below": "Tragopogon",
+   "above": "Nigella sativa"
+  },
+  "f15v": {
+   "s1": 0.855,
+   "s2": 0.925,
+   "gain": 0.07,
+   "single": "Menyanthes trifoliata",
+   "below": "Hieracium",
+   "above": "Menyanthes trifoliata"
+  },
+  "f16r": {
+   "s1": 0.75,
+   "s2": 0.85,
+   "gain": 0.1,
+   "single": "Aconitum napellus",
+   "below": "Vinca minor",
+   "above": "Fumaria officinalis"
+  },
+  "f16v": {
+   "s1": 0.51,
+   "s2": 0.6,
+   "gain": 0.09,
+   "single": "Crocus sativus",
+   "below": "Urginea maritima",
+   "above": "Arnica montana"
+  },
+  "f17r": {
+   "s1": 0.775,
+   "s2": 0.8,
+   "gain": 0.025,
+   "single": "Rosmarinus officinalis",
+   "below": "Hieracium",
+   "above": "Rosmarinus officinalis"
+  },
+  "f17v": {
+   "s1": 0.85,
+   "s2": 0.9,
+   "gain": 0.05,
+   "single": "Tamus communis",
+   "below": "Sagittaria sagittifolia",
+   "above": "Tamus communis"
+  },
+  "f18r": {
+   "s1": 0.805,
+   "s2": 0.9,
+   "gain": 0.095,
+   "single": "Calendula officinalis",
+   "below": "Hieracium",
+   "above": "Calendula officinalis"
+  },
+  "f18v": {
+   "s1": 0.763,
+   "s2": 0.85,
+   "gain": 0.087,
+   "single": "Matricaria chamomilla",
+   "below": "Tanacetum vulgare",
+   "above": "Centaurea centaurium"
+  },
+  "f19r": {
+   "s1": 0.775,
+   "s2": 0.8,
+   "gain": 0.025,
+   "single": "Fragaria vesca",
+   "below": "Hieracium",
+   "above": "Mandragora officinarum"
+  },
+  "f19v": {
+   "s1": 0.825,
+   "s2": 0.925,
+   "gain": 0.1,
+   "single": "Iris",
+   "below": "Tragopogon",
+   "above": "Iris"
+  },
+  "f20r": {
+   "s1": 0.8,
+   "s2": 0.95,
+   "gain": 0.15,
+   "single": "Dracunculus vulgaris",
+   "below": "Veronica officinalis",
+   "above": "Dracunculus vulgaris"
+  },
+  "f20v": {
+   "s1": 0.725,
+   "s2": 0.775,
+   "gain": 0.05,
+   "single": "Allium sativum",
+   "below": "Narcissus",
+   "above": "Helichrysum stoechas"
+  },
+  "f21r": {
+   "s1": 1.0,
+   "s2": 1.0,
+   "gain": 0.0,
+   "single": "Sedum",
+   "below": "Veronica officinalis",
+   "above": "Sedum"
+  },
+  "f21v": {
+   "s1": 0.9,
+   "s2": 0.95,
+   "gain": 0.05,
+   "single": "Aquilegia vulgaris",
+   "below": "Paeonia officinalis",
+   "above": "Aquilegia vulgaris"
+  },
+  "f22r": {
+   "s1": 0.7,
+   "s2": 0.81,
+   "gain": 0.11,
+   "single": "Origanum dictamnus",
+   "below": "Veronica officinalis",
+   "above": "Lupinus"
+  },
+  "f22v": {
+   "s1": 0.825,
+   "s2": 0.95,
+   "gain": 0.125,
+   "single": "Borago officinalis",
+   "below": "Veratrum album",
+   "above": "Borago officinalis"
+  },
+  "f23r": {
+   "s1": 0.8,
+   "s2": 0.9,
+   "gain": 0.1,
+   "single": "Aconitum napellus",
+   "below": "Vinca minor",
+   "above": "Aconitum napellus"
+  },
+  "f23v": {
+   "s1": 0.85,
+   "s2": 0.85,
+   "gain": 0.0,
+   "single": "Viola tricolor",
+   "below": "Viola tricolor",
+   "above": "Viola tricolor"
+  },
+  "f24r": {
+   "s1": 0.725,
+   "s2": 0.75,
+   "gain": 0.025,
+   "single": "Matricaria chamomilla",
+   "below": "Veronica officinalis",
+   "above": "Matricaria chamomilla"
+  },
+  "f24v": {
+   "s1": 0.7,
+   "s2": 0.8,
+   "gain": 0.1,
+   "single": "Tamus communis",
+   "below": "Tamus communis",
+   "above": "Sedum"
+  },
+  "f25r": {
+   "s1": 0.875,
+   "s2": 0.9,
+   "gain": 0.025,
+   "single": "Anagallis arvensis",
+   "below": "Hieracium",
+   "above": "Anagallis arvensis"
+  },
+  "f25v": {
+   "s1": 0.88,
+   "s2": 1.0,
+   "gain": 0.12,
+   "single": "Asplenium scolopendrium",
+   "below": "Hieracium",
+   "above": "Asplenium scolopendrium"
+  },
+  "f26r": {
+   "s1": 0.785,
+   "s2": 0.81,
+   "gain": 0.025,
+   "single": "Delphinium staphisagria",
+   "below": "Herniaria glabra",
+   "above": "Delphinium staphisagria"
+  },
+  "f26v": {
+   "s1": 0.9,
+   "s2": 0.9,
+   "gain": 0.0,
+   "single": "Nasturtium officinale",
+   "below": "Veronica officinalis",
+   "above": "Nasturtium officinale"
+  },
+  "f27r": {
+   "s1": 0.825,
+   "s2": 0.9,
+   "gain": 0.075,
+   "single": "Viola tricolor",
+   "below": "Hieracium",
+   "above": "Anchusa"
+  },
+  "f27v": {
+   "s1": 0.8,
+   "s2": 0.85,
+   "gain": 0.05,
+   "single": "Centaurea cyanus",
+   "below": "Paeonia officinalis",
+   "above": "Centaurea cyanus"
+  },
+  "f28r": {
+   "s1": 0.745,
+   "s2": 0.795,
+   "gain": 0.05,
+   "single": "Betonica officinalis",
+   "below": "Sagittaria sagittifolia",
+   "above": "Teucrium chamaedrys"
+  },
+  "f28v": {
+   "s1": 0.755,
+   "s2": 0.855,
+   "gain": 0.1,
+   "single": "Orchis",
+   "below": "Hieracium",
+   "above": "Urginea maritima"
+  },
+  "f29r": {
+   "s1": 0.73,
+   "s2": 0.8,
+   "gain": 0.07,
+   "single": "Polygonum bistorta",
+   "below": "Hieracium",
+   "above": "Polygonum bistorta"
+  },
+  "f29v": {
+   "s1": 0.625,
+   "s2": 0.7,
+   "gain": 0.075,
+   "single": "Aquilegia vulgaris",
+   "below": "Veratrum album",
+   "above": "Verbena officinalis"
+  },
+  "f30r": {
+   "s1": 0.905,
+   "s2": 1.0,
+   "gain": 0.095,
+   "single": "Symphytum officinale",
+   "below": "Veronica officinalis",
+   "above": "Symphytum officinale"
+  },
+  "f30v": {
+   "s1": 0.875,
+   "s2": 0.9,
+   "gain": 0.025,
+   "single": "Sambucus nigra",
+   "below": "Veratrum album",
+   "above": "Sambucus nigra"
+  },
+  "f31r": {
+   "s1": 0.85,
+   "s2": 0.95,
+   "gain": 0.1,
+   "single": "Inula helenium",
+   "below": "Veratrum album",
+   "above": "Inula helenium"
+  },
+  "f31v": {
+   "s1": 0.925,
+   "s2": 0.95,
+   "gain": 0.025,
+   "single": "Matricaria chamomilla",
+   "below": "Veronica officinalis",
+   "above": "Matricaria chamomilla"
+  },
+  "f32r": {
+   "s1": 0.9,
+   "s2": 0.9,
+   "gain": 0.0,
+   "single": "Parietaria officinalis",
+   "below": "Viola tricolor",
+   "above": "Sedum"
+  },
+  "f32v": {
+   "s1": 0.75,
+   "s2": 0.8,
+   "gain": 0.05,
+   "single": "Aconitum napellus",
+   "below": "Tragopogon",
+   "above": "Ranunculus"
+  },
+  "f33r": {
+   "s1": 0.775,
+   "s2": 0.9,
+   "gain": 0.125,
+   "single": "Arctium lappa",
+   "below": "Vinca minor",
+   "above": "Arctium lappa"
+  },
+  "f33v": {
+   "s1": 0.808,
+   "s2": 0.833,
+   "gain": 0.025,
+   "single": "Matricaria chamomilla",
+   "below": "Veronica officinalis",
+   "above": "Matricaria chamomilla"
+  },
+  "f34r": {
+   "s1": 0.83,
+   "s2": 0.9,
+   "gain": 0.07,
+   "single": "Eryngium campestre",
+   "below": "Viola tricolor",
+   "above": "Eryngium campestre"
+  },
+  "f34v": {
+   "s1": 0.71,
+   "s2": 0.81,
+   "gain": 0.1,
+   "single": "Physalis alkekengi",
+   "below": "Tanacetum vulgare",
+   "above": "Capparis spinosa"
+  },
+  "f35r": {
+   "s1": 0.73,
+   "s2": 0.8,
+   "gain": 0.07,
+   "single": "Nymphaea",
+   "below": "Hieracium",
+   "above": "Nymphaea"
+  },
+  "f35v": {
+   "s1": 0.85,
+   "s2": 0.9,
+   "gain": 0.05,
+   "single": "Bryonia dioica",
+   "below": "Vinca minor",
+   "above": "Delphinium staphisagria"
+  },
+  "f36r": {
+   "s1": 0.825,
+   "s2": 0.9,
+   "gain": 0.075,
+   "single": "Potentilla erecta",
+   "below": "Vinca minor",
+   "above": "Ranunculus"
+  },
+  "f36v": {
+   "s1": 0.73,
+   "s2": 0.8,
+   "gain": 0.07,
+   "single": "Artemisia vulgaris",
+   "below": "Viola tricolor",
+   "above": "Lupinus"
+  },
+  "f37r": {
+   "s1": 0.93,
+   "s2": 1.0,
+   "gain": 0.07,
+   "single": "Cynoglossum officinale",
+   "below": "Hieracium",
+   "above": "Cynoglossum officinale"
+  },
+  "f37v": {
+   "s1": 0.665,
+   "s2": 0.76,
+   "gain": 0.095,
+   "single": "Geranium robertianum",
+   "below": "Tragopogon",
+   "above": "Geranium robertianum"
+  },
+  "f38r": {
+   "s1": 0.73,
+   "s2": 0.825,
+   "gain": 0.095,
+   "single": "Helleborus niger",
+   "below": "Hieracium",
+   "above": "Helleborus niger"
+  },
+  "f38v": {
+   "s1": 0.805,
+   "s2": 0.9,
+   "gain": 0.095,
+   "single": "Centaurea cyanus",
+   "below": "Hieracium",
+   "above": "Centaurea cyanus"
+  },
+  "f39r": {
+   "s1": 0.9,
+   "s2": 0.9,
+   "gain": 0.0,
+   "single": "Pulmonaria officinalis",
+   "below": "Vinca minor",
+   "above": "Pulmonaria officinalis"
+  },
+  "f39v": {
+   "s1": 0.775,
+   "s2": 0.8,
+   "gain": 0.025,
+   "single": "Parietaria officinalis",
+   "below": "Hieracium",
+   "above": "Sedum"
+  },
+  "f40r": {
+   "s1": 0.905,
+   "s2": 1.0,
+   "gain": 0.095,
+   "single": "Scabiosa / Knautia",
+   "below": "Hieracium",
+   "above": "Scabiosa / Knautia"
+  },
+  "f40v": {
+   "s1": 0.71,
+   "s2": 0.76,
+   "gain": 0.05,
+   "single": "Tussilago farfara",
+   "below": "Tamus communis",
+   "above": "Tussilago farfara"
+  },
+  "f41r": {
+   "s1": 0.705,
+   "s2": 0.73,
+   "gain": 0.025,
+   "single": "Verbena officinalis",
+   "below": "Tragopogon",
+   "above": "Verbena officinalis"
+  },
+  "f41v": {
+   "s1": 0.825,
+   "s2": 0.9,
+   "gain": 0.075,
+   "single": "Foeniculum vulgare",
+   "below": "Tamus communis",
+   "above": "Foeniculum vulgare"
+  },
+  "f42r": {
+   "s1": 0.775,
+   "s2": 0.9,
+   "gain": 0.125,
+   "single": "Physalis alkekengi",
+   "below": "Veratrum album",
+   "above": "Borago officinalis"
+  },
+  "f42v": {
+   "s1": 0.77,
+   "s2": 0.8,
+   "gain": 0.03,
+   "single": "Anagallis arvensis",
+   "below": "Hieracium",
+   "above": "Paris quadrifolia"
+  },
+  "f43r": {
+   "s1": 0.855,
+   "s2": 0.95,
+   "gain": 0.095,
+   "single": "Calendula officinalis",
+   "below": "Veronica officinalis",
+   "above": "Calendula officinalis"
+  },
+  "f43v": {
+   "s1": 0.75,
+   "s2": 0.85,
+   "gain": 0.1,
+   "single": "Gnaphalium",
+   "below": "Veronica officinalis",
+   "above": "Echium vulgare"
+  },
+  "f44r": {
+   "s1": 0.725,
+   "s2": 0.825,
+   "gain": 0.1,
+   "single": "Narcissus",
+   "below": "Veratrum album",
+   "above": "Narcissus"
+  },
+  "f44v": {
+   "s1": 0.65,
+   "s2": 0.725,
+   "gain": 0.075,
+   "single": "Althaea officinalis",
+   "below": "Tragopogon",
+   "above": "Pulmonaria officinalis"
+  },
+  "f45r": {
+   "s1": 0.775,
+   "s2": 0.8,
+   "gain": 0.025,
+   "single": "Glycyrrhiza glabra",
+   "below": "Vinca minor",
+   "above": "Veratrum album"
+  },
+  "f45v": {
+   "s1": 0.78,
+   "s2": 0.85,
+   "gain": 0.07,
+   "single": "Veronica officinalis",
+   "below": "Vinca minor",
+   "above": "Veronica officinalis"
+  },
+  "f46r": {
+   "s1": 0.775,
+   "s2": 0.9,
+   "gain": 0.125,
+   "single": "Centaurea cyanus",
+   "below": "Vinca minor",
+   "above": "Centaurea cyanus"
+  },
+  "f46v": {
+   "s1": 0.8,
+   "s2": 0.85,
+   "gain": 0.05,
+   "single": "Bellis perennis",
+   "below": "Viola tricolor",
+   "above": "Bellis perennis"
+  },
+  "f47r": {
+   "s1": 0.62,
+   "s2": 0.63,
+   "gain": 0.01,
+   "single": "Althaea officinalis",
+   "below": "Tragopogon",
+   "above": "Ranunculus"
+  },
+  "f47v": {
+   "s1": 0.85,
+   "s2": 0.9,
+   "gain": 0.05,
+   "single": "Mandragora officinarum",
+   "below": "Herniaria glabra",
+   "above": "Pulmonaria officinalis"
+  },
+  "f48r": {
+   "s1": 0.85,
+   "s2": 0.85,
+   "gain": 0.0,
+   "single": "Matricaria chamomilla",
+   "below": "Viola tricolor",
+   "above": "Matricaria chamomilla"
+  },
+  "f48v": {
+   "s1": 0.825,
+   "s2": 0.85,
+   "gain": 0.025,
+   "single": "Ranunculus",
+   "below": "Veronica officinalis",
+   "above": "Ranunculus"
+  },
+  "f49r": {
+   "s1": 0.75,
+   "s2": 0.8,
+   "gain": 0.05,
+   "single": "Convolvulus scammonia",
+   "below": "Tamus communis",
+   "above": "Convolvulus scammonia"
+  },
+  "f49v": {
+   "s1": 0.7,
+   "s2": 0.795,
+   "gain": 0.095,
+   "single": "Nymphaea",
+   "below": "Sagittaria sagittifolia",
+   "above": "Vinca minor"
+  },
+  "f50r": {
+   "s1": 0.83,
+   "s2": 0.9,
+   "gain": 0.07,
+   "single": "Dipsacus",
+   "below": "Hieracium",
+   "above": "Dipsacus"
+  },
+  "f50v": {
+   "s1": 0.88,
+   "s2": 1.0,
+   "gain": 0.12,
+   "single": "Pulmonaria officinalis",
+   "below": "Hieracium",
+   "above": "Pulmonaria officinalis"
+  },
+  "f51r": {
+   "s1": 0.925,
+   "s2": 0.95,
+   "gain": 0.025,
+   "single": "Coriandrum sativum",
+   "below": "Tragopogon",
+   "above": "Coriandrum sativum"
+  },
+  "f51v": {
+   "s1": 0.8,
+   "s2": 0.9,
+   "gain": 0.1,
+   "single": "Echium vulgare",
+   "below": "Veratrum album",
+   "above": "Echium vulgare"
+  },
+  "f52r": {
+   "s1": 0.875,
+   "s2": 1.0,
+   "gain": 0.125,
+   "single": "Anchusa",
+   "below": "Vinca minor",
+   "above": "Anchusa"
+  },
+  "f52v": {
+   "s1": 0.67,
+   "s2": 0.67,
+   "gain": 0.0,
+   "single": "Althaea officinalis",
+   "below": "Tragopogon",
+   "above": "Viola tricolor"
+  },
+  "f53r": {
+   "s1": 0.7,
+   "s2": 0.775,
+   "gain": 0.075,
+   "single": "Centaurea cyanus",
+   "below": "Cuscuta",
+   "above": "Inula helenium"
+  },
+  "f53v": {
+   "s1": 0.88,
+   "s2": 0.95,
+   "gain": 0.07,
+   "single": "Dipsacus",
+   "below": "Hieracium",
+   "above": "Dipsacus"
+  },
+  "f54r": {
+   "s1": 0.805,
+   "s2": 0.9,
+   "gain": 0.095,
+   "single": "Agrimonia eupatoria",
+   "below": "Viola tricolor",
+   "above": "Agrimonia eupatoria"
+  },
+  "f54v": {
+   "s1": 0.925,
+   "s2": 1.0,
+   "gain": 0.075,
+   "single": "Symphytum officinale",
+   "below": "Sagittaria sagittifolia",
+   "above": "Symphytum officinale"
+  },
+  "f55r": {
+   "s1": 0.875,
+   "s2": 0.9,
+   "gain": 0.025,
+   "single": "Ranunculus",
+   "below": "Veronica officinalis",
+   "above": "Ranunculus"
+  },
+  "f55v": {
+   "s1": 0.72,
+   "s2": 0.775,
+   "gain": 0.055,
+   "single": "Salvia officinalis",
+   "below": "Hieracium",
+   "above": "Orchis"
+  },
+  "f56r": {
+   "s1": 0.675,
+   "s2": 0.75,
+   "gain": 0.075,
+   "single": "Borago officinalis",
+   "below": "Cuscuta",
+   "above": "Borago officinalis"
+  },
+  "f56v": {
+   "s1": 0.75,
+   "s2": 0.81,
+   "gain": 0.06,
+   "single": "Anemone coronaria",
+   "below": "Sagittaria sagittifolia",
+   "above": "Scabiosa / Knautia"
+  },
+  "f57r": {
+   "s1": 0.8,
+   "s2": 0.8,
+   "gain": 0.0,
+   "single": "Aquilegia vulgaris",
+   "below": "Tanacetum vulgare",
+   "above": "Ranunculus"
+  },
+  "f65r": {
+   "s1": 0.8,
+   "s2": 0.85,
+   "gain": 0.05,
+   "single": "Coriandrum sativum",
+   "below": "Paeonia officinalis",
+   "above": "Coriandrum sativum"
+  },
+  "f65v": {
+   "s1": 0.78,
+   "s2": 0.9,
+   "gain": 0.12,
+   "single": "Tragopogon",
+   "below": "Veronica officinalis",
+   "above": "Tragopogon"
+  },
+  "f66v": {
+   "s1": 0.775,
+   "s2": 0.8,
+   "gain": 0.025,
+   "single": "Verbena officinalis",
+   "below": "Tragopogon",
+   "above": "Verbena officinalis"
+  },
+  "f87r": {
+   "s1": 0.795,
+   "s2": 0.825,
+   "gain": 0.03,
+   "single": "Gentiana lutea",
+   "below": "Tragopogon",
+   "above": "Sempervivum"
+  },
+  "f87v": {
+   "s1": 0.725,
+   "s2": 0.8,
+   "gain": 0.075,
+   "single": "Foeniculum vulgare",
+   "below": "Herniaria glabra",
+   "above": "Anemone coronaria"
+  },
+  "f90v2": {
+   "s1": 0.71,
+   "s2": 0.75,
+   "gain": 0.04,
+   "single": "Pimpinella anisum",
+   "below": "Verbena officinalis",
+   "above": "Nasturtium officinale"
+  },
+  "f90v1": {
+   "s1": 0.775,
+   "s2": 0.8,
+   "gain": 0.025,
+   "single": "Glycyrrhiza glabra",
+   "below": "Veratrum album",
+   "above": "Glycyrrhiza glabra"
+  },
+  "f93r": {
+   "s1": 0.78,
+   "s2": 0.85,
+   "gain": 0.07,
+   "single": "Arnica montana",
+   "below": "Hieracium",
+   "above": "Calendula officinalis"
+  },
+  "f93v": {
+   "s1": 0.8,
+   "s2": 0.9,
+   "gain": 0.1,
+   "single": "Tamus communis",
+   "below": "Tamus communis",
+   "above": "Cynoglossum officinale"
+  },
+  "f94r": {
+   "s1": 0.675,
+   "s2": 0.7,
+   "gain": 0.025,
+   "single": "Raphanus",
+   "below": "Herniaria glabra",
+   "above": "Rubus"
+  },
+  "f95v2": {
+   "s1": 0.75,
+   "s2": 0.8,
+   "gain": 0.05,
+   "single": "Solanum nigrum",
+   "below": "Viola tricolor",
+   "above": "Sambucus nigra"
+  },
+  "f95v1": {
+   "s1": 0.875,
+   "s2": 0.9,
+   "gain": 0.025,
+   "single": "Artemisia vulgaris",
+   "below": "Vinca minor",
+   "above": "Fumaria officinalis"
+  },
+  "f96r": {
+   "s1": 0.925,
+   "s2": 0.925,
+   "gain": 0.0,
+   "single": "Iris",
+   "below": "Veratrum album",
+   "above": "Iris"
+  },
+  "f96v": {
+   "s1": 1.0,
+   "s2": 1.0,
+   "gain": 0.0,
+   "single": "Tamus communis",
+   "below": "Tamus communis",
+   "above": "Tamus communis"
+  }
+ },
+ "calibration": {
+  "with_true": {
+   "q": 0.45,
+   "null_s1": 0.804,
+   "null_gain_mean": 0.0543,
+   "obs_gain_mean": 0.0613,
+   "p_greater": 0.0255,
+   "share_gain_ge_0.10_null": 0.104,
+   "share_gain_ge_0.10_obs": 0.202
+  },
+  "leave_out": {
+   "q": 0.65,
+   "null_s1": 0.803,
+   "null_gain_mean": 0.0548,
+   "obs_gain_mean": 0.0613,
+   "p_greater": 0.0415,
+   "share_gain_ge_0.10_null": 0.117,
+   "share_gain_ge_0.10_obs": 0.202
+  }
+ },
+ "obs_s1_mean": 0.8,
+ "top": [
+  [
+   "f7r",
+   {
+    "s1": 0.575,
+    "s2": 0.725,
+    "gain": 0.15,
+    "single": "Polypodium vulgare",
+    "below": "Tragopogon",
+    "above": "Polypodium vulgare"
+   }
+  ],
+  [
+   "f20r",
+   {
+    "s1": 0.8,
+    "s2": 0.95,
+    "gain": 0.15,
+    "single": "Dracunculus vulgaris",
+    "below": "Veronica officinalis",
+    "above": "Dracunculus vulgaris"
+   }
+  ],
+  [
+   "f22v",
+   {
+    "s1": 0.825,
+    "s2": 0.95,
+    "gain": 0.125,
+    "single": "Borago officinalis",
+    "below": "Veratrum album",
+    "above": "Borago officinalis"
+   }
+  ],
+  [
+   "f33r",
+   {
+    "s1": 0.775,
+    "s2": 0.9,
+    "gain": 0.125,
+    "single": "Arctium lappa",
+    "below": "Vinca minor",
+    "above": "Arctium lappa"
+   }
+  ],
+  [
+   "f42r",
+   {
+    "s1": 0.775,
+    "s2": 0.9,
+    "gain": 0.125,
+    "single": "Physalis alkekengi",
+    "below": "Veratrum album",
+    "above": "Borago officinalis"
+   }
+  ],
+  [
+   "f46r",
+   {
+    "s1": 0.775,
+    "s2": 0.9,
+    "gain": 0.125,
+    "single": "Centaurea cyanus",
+    "below": "Vinca minor",
+    "above": "Centaurea cyanus"
+   }
+  ],
+  [
+   "f52r",
+   {
+    "s1": 0.875,
+    "s2": 1.0,
+    "gain": 0.125,
+    "single": "Anchusa",
+    "below": "Vinca minor",
+    "above": "Anchusa"
+   }
+  ],
+  [
+   "f3r",
+   {
+    "s1": 0.73,
+    "s2": 0.85,
+    "gain": 0.12,
+    "single": "Dryopteris filix-mas",
+    "below": "Hieracium",
+    "above": "Dryopteris filix-mas"
+   }
+  ],
+  [
+   "f4r",
+   {
+    "s1": 0.88,
+    "s2": 1.0,
+    "gain": 0.12,
+    "single": "Saponaria officinalis",
+    "below": "Veronica officinalis",
+    "above": "Saponaria officinalis"
+   }
+  ],
+  [
+   "f11v",
+   {
+    "s1": 0.775,
+    "s2": 0.895,
+    "gain": 0.12,
+    "single": "Vinca minor",
+    "below": "Hieracium",
+    "above": "Vinca minor"
+   }
+  ],
+  [
+   "f25v",
+   {
+    "s1": 0.88,
+    "s2": 1.0,
+    "gain": 0.12,
+    "single": "Asplenium scolopendrium",
+    "below": "Hieracium",
+    "above": "Asplenium scolopendrium"
+   }
+  ],
+  [
+   "f50v",
+   {
+    "s1": 0.88,
+    "s2": 1.0,
+    "gain": 0.12,
+    "single": "Pulmonaria officinalis",
+    "below": "Hieracium",
+    "above": "Pulmonaria officinalis"
+   }
+  ],
+  [
+   "f65v",
+   {
+    "s1": 0.78,
+    "s2": 0.9,
+    "gain": 0.12,
+    "single": "Tragopogon",
+    "below": "Veronica officinalis",
+    "above": "Tragopogon"
+   }
+  ],
+  [
+   "f22r",
+   {
+    "s1": 0.7,
+    "s2": 0.81,
+    "gain": 0.11,
+    "single": "Origanum dictamnus",
+    "below": "Veronica officinalis",
+    "above": "Lupinus"
+   }
+  ],
+  [
+   "f16r",
+   {
+    "s1": 0.75,
+    "s2": 0.85,
+    "gain": 0.1,
+    "single": "Aconitum napellus",
+    "below": "Vinca minor",
+    "above": "Fumaria officinalis"
+   }
+  ]
+ ],
+ "root_association": {
+  "leaf": {
+   "drawings": [
+    0.279,
+    0.226,
+    0.1135
+   ],
+   "reference": [
+    0.47,
+    0.162,
+    0.0
+   ]
+  },
+  "flower": {
+   "drawings": [
+    0.199,
+    0.177,
+    0.2605
+   ],
+   "reference": [
+    0.251,
+    0.13,
+    0.001
+   ]
+  },
+  "arr": {
+   "drawings": [
+    0.081,
+    0.115,
+    0.852
+   ],
+   "reference": [
+    0.314,
+    0.081,
+    0.0
+   ]
+  }
+ },
+ "top_coherence": {
+  "leaf-flower": [
+   0.217,
+   0.312,
+   0.9735
+  ],
+  "arr-leaf": [
+   0.255,
+   0.204,
+   0.1105
+  ],
+  "margin-leaf": [
+   0.444,
+   0.104,
+   0.0
+  ]
+ },
+ "noise_power": {
+  "0.45": {
+   "leaf": 0.15,
+   "flower": 0.1,
+   "arr": 0.12
+  },
+  "0.65": {
+   "leaf": 0.58,
+   "flower": 0.17,
+   "arr": 0.53
+  }
+ },
+ "top_coherence_reference": {
+  "leaf-flower": [
+   0.329,
+   0.215,
+   0.0045
+  ],
+  "arr-leaf": [
+   0.224,
+   0.13,
+   0.003
+  ],
+  "margin-leaf": [
+   0.472,
+   0.074,
+   0.0
+  ]
+ }
+}

@@ -11,7 +11,7 @@ BL, CH, ZLT = L('blind.json'), L('challenge.json'), L('tests3_zl.json')
 L3C, L3C0, L3P = L('lab3_control.json'), L('lab3_control_p0.json'), L('lab3_diag.json')
 L3 = L('lab3_voynich.json').get('rows', []) + L('lab3_voynich2.json').get('rows', []) + L('lab3_voynich3.json').get('rows', [])
 PMt, PFT, PHL, COL, DGN, ANC, REC = L('plant_match.json'), L('plant_family_test.json'), L('pharma_link.json'), L('colours.json'), L('diagram_numbers.json'), L('anchors.json'), L('plant_recode.json')
-INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json')
+INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json'); CMP = L('composite.json'); ZBA = L('zodiac_bath.json'); AN2 = L('anchors2.json')
 _PP = {}; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plant_prefs.py'), encoding='utf-8').read(), _PP)
 from collections import Counter as _C
 _pc = _C(v['conf'] for v in _PP['PREF'].values()); _rel = _C(v['rel'] for v in _PP['PREF'].values() if v['conf'])
@@ -21,7 +21,7 @@ lt = T4['line_test']['voynich']; LMS = T5['latin_mss_lines']; LMp = LMS['pooled'
 VA = next(r for r in WM['rows'] if r['name'] == 'Voynich A')
 iso = 100 * (1 - WM['isolation_Voynich A']['share_natural_more_isolated'])
 cov = 100 * T7['slots']['voynich']['coverage']
-n_att = LAB.get('n_hypotheses', 0) + LAB2.get('n_hypotheses', 0) + len(L3) + 3
+n_att = LAB.get('n_hypotheses', 0) + LAB2.get('n_hypotheses', 0) + len(L3) + 4
 prereg = open(os.path.join(OUT, 'prereg_sha256.txt')).read().split()[0] if os.path.exists(os.path.join(OUT, 'prereg_sha256.txt')) else ''
 def pct(x, d=0):
     return f'{100 * x:.{d}f}%'
@@ -135,6 +135,20 @@ The initials of the figure labels change at the same point: among labels beginni
 {pct(ZLL['barrel_signs']['ok_share_other'])} on the seven signs after them (permutation p = {ZLL['barrel_signs']['p_two_sided']:.4f}); within a ring the initials neither cluster nor
 alternate (runs {ZLL['runs']['observed']}, null {ZLL['runs']['null_mean']:.0f}). Either drawing and labelling habits changed together, although Taurus II and Gemini lie on one
 foldout sheet, or the labels describe what is drawn; a figure-by-figure test needs better images. The rings are not decans (no page has 10/10/10).</p>
+<p><b>A year beginning in March.</b> The sequence starts with Pisces, labelled mars, as noted on the Voynich Ninja forum in 2025 (Dobri; Mastrangelo):
+only a calendar whose year begins in March starts there. We add that the two missing signs (Capricorn, Aquarius = January, February) are the last
+two months of such a year and the lost folio 74 follows Sagittarius, where they belong; that Padua came under Venice (year from 1 March) in 1405;
+and that the barrel signs are the first three months of that year. Labels of the barrel signs also occur in the text of the bathing section
+more often than labels of the other signs ({pct(ZBA['B']['barrel'])} vs {pct(ZBA['B']['other'])}, p = {ZBA['B']['p_greater']:.3f}; within label initials p = {ZBA['B_within_initials']['p_greater']:.3f}),
+but not in the herbal or recipe text.</p>
+<p><b>Composite plants.</b> Treating a drawing as two plants (root and stem from one, leaves, flowers and fruit from another) raises its match by
+{100 * CMP['calibration']['with_true']['obs_gain_mean']:.1f} points on average, against {100 * CMP['calibration']['with_true']['null_gain_mean']:.1f} for drawings simulated from real plants with noise calibrated to the same single-plant fit
+(p = {CMP['calibration']['with_true']['p_greater']:.3f}; {CMP['calibration']['leave_out']['p_greater']:.3f} with the true genus removed). In real plants root type predicts leaf type, flower type and leaf
+arrangement (p &le; 0.001); in the drawings it predicts none of them, nor does leaf type predict flower type, although calibrated noise alone would
+hide the root-leaf link in 42-85% of simulations.</p>
+<p><b>Anchors from the preferred identifications.</b> With Latin and Italian names for {AN2['pages']} plants, any word on the page, and the widest key
+(glyphs may share letters), the best key fitted on half the pages reads the plant's own name on {min(x['train_hits'] for x in AN2['splits'])}-{max(x['train_hits'] for x in AN2['splits'])} of {AN2['splits'][0]['train_pages']} pages, as it does with
+names shuffled; on held-out pages {AN2['mean_test_hits']} against {AN2['mean_null']} by chance (smallest p over {len(AN2['splits'])} splits {AN2['min_p']:.2f}).</p>
 
 <h2>8. Power of the negative results</h2>
 {table(['Test', 'Observed p', 'Smallest effect detected in 90%'], [['Families share words (literature proposals)', f"{pw['P1_observed_p']:.2f}", pct(pw['P1_families']['smallest_90']) + ' of words'],

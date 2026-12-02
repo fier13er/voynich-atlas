@@ -123,3 +123,10 @@ The challenge plaintext, its salt and the key of the expert atlas are not in thi
 - `code/plant_use_test.py`: do pages whose preferred plants share a medieval use share words? (No; power reported.)
 - `code/zodiac_labels.py`: figures per ring, barrels and dresses per sign (after Stolfi's notes), and the label initials ok-/ot- by sign and ring:
   they change where barrels and dresses stop (permutation p about 0.0001) and do not cluster or alternate within a ring.
+
+## Composite plants, a March year, and anchors from the preferred names (round 8)
+- `code/composite.py`: are the drawings better explained as two plants (root and stem from one, leaves and flowers from another) than real
+  plants drawn with comparable noise? Also: does root type predict leaf type, flower type and arrangement, in the drawings and in real plants?
+- `code/zodiac_bath.py`: do labels of the barrel signs occur in the text of the bathing section more than labels of the other signs?
+- `code/anchors2.py`: one glyph-to-letter key fitted on half of the pages with preferred identifications, tested on the other half against
+  names permuted among pages (Latin and Italian names, any word of the page).
