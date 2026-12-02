@@ -113,7 +113,7 @@ against {pct(PHL['labels']['share_in_random_pages'], 1)} for random pages (p = {
 quires (p = {COL['green_hue_by_quire']['p']:.3f}), as if paint came in batches by quire rather than by scribe.</p>
 <p><b>Numbers.</b> Counts of radial texts, labels and rings in {DGN['diagrams']} diagrams: 12 occurs {DGN['hypotheses']['12']['hits']} times (expected {DGN['hypotheses']['12']['expected']:.1f},
 Bonferroni p = {DGN['hypotheses']['12']['p_bonferroni']:.2f}); 28, 36, 7 and 4 are not supported. Zodiac: {DGN['zodiac_equal_30']} of 10 signs carry exactly 30 figure labels (Gemini 29), and none of the
-31-day months has 31, which fits the 30 degrees of a sign better than the days of a month.</p>
+31-day months has 31, which fits the 30 degrees of a sign better than the days of a month, although a drawing convention or losses to damage cannot be excluded.</p>
 <p><b>Handwriting.</b> Glyph-size features from the images separate Davis's scribes 1 and 2 with whole quires held out (balanced accuracy {pct(T7B['herbal_1v2_lqo']['balanced'])},
 p = {T7B['herbal_1v2_lqo']['p']:.3f}); two quires of one scribe are separated at {pct(T7B['same_scribe_mean'])} on average, so part of what the features see is the quire.
 Paint offsets between facing pages could not be detected at the available resolution (facing {INK.get('facing_mean', 0):.3f} vs nearby {INK.get('near_other_mean', 0):.3f}).</p>
@@ -130,8 +130,9 @@ Commitment: SHA-256(salt + "\\n" + plaintext) = <code class="small">{CH.get('com
 
 <h2>10. Limitations</h2>
 <ul><li>Image resolution (about 6 pixels per millimetre) is too low for glyph-stroke analysis, paint offsets and per-figure counts in the fold-outs.</li>
-<li>Plant traits were coded by one person; the agreement reported is test-retest, not inter-rater.</li>
-<li>Several requested resources were not reachable from the computing environment (the Elu-Sinhala vocabulary on Zenodo, Hammer's 1806 alphabets, high-resolution Beinecke images).</li></ul>
+<li>Plant traits were coded by a single coder (Claude, from images of the drawings); the agreement reported is test-retest, not inter-rater.</li>
+<li>Some tests await material not yet obtained: the Elu-Sinhala vocabulary (Zenodo), Hammer's 1806 alphabets, high-resolution Beinecke images, and images of named herbals to validate the plant matching; the code for each is in the package.</li></ul>
+<h2>Use of AI tools</h2><p>The analysis code was written, the tests were run and the text was drafted by Claude (Anthropic), an AI model, under the direction and review of the author, who takes responsibility for the content. Every number can be regenerated from the published code.</p>
 <h2>Data availability</h2><p>All programs, result files and the preregistration are in the repository above; every number in this text is read from those files.</p>
 </body></html>'''
 open(os.path.join(OUT, 'voynich_preprint.html'), 'w', encoding='utf-8').write(html_)

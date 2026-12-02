@@ -5,6 +5,9 @@
 
 المؤلف / Author: الحسين بن علي المكي (Al-Hussain bin Ali Al-Makki), 2026
 
+استعمال الذكاء الاصطناعي: البرامج والاختبارات ومسودات النص من عمل Claude (Anthropic) بتوجيه المؤلف ومراجعته، والمؤلف مسؤول عن المحتوى. /
+Use of AI tools: the code, the tests and the drafts of the text were produced by Claude (Anthropic) under the author's direction and review; the author takes responsibility for the content.
+
 الاستشهاد / Cite as: Al-Makki, Al-Hussain bin Ali (2026). The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis — reproducibility package (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24746123
 
 ## المحتوى / Contents
