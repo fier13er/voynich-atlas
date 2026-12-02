@@ -143,3 +143,14 @@ The challenge plaintext, its salt and the key of the expert atlas are not in thi
   A word-for-word decoding cannot change how words are spread over sections, so the same test is run on the undecoded EVA words.
   Result: 43 of the top 50 words at p < 0.001 (the paper reports 45 decoded); the -edy family falls 84% in the bathing and recipe
   sections (the paper reports 80%). The clustering belongs to the Voynich vocabulary itself and is not evidence for that reading.
+
+## The Sinhala decipherment's own database re-tested (round 10)
+The V4 release of the Elu-Sinhala proposal (Basra 2026, Zenodo concept DOI 10.5281/zenodo.18598229) contains its full token database
+(`translation/voynich_v20_corpus.db`). The scripts read it from a path you give and change nothing; the database itself is not redistributed here.
+- `code/sinhala_db_tests.py <voynich_v20_corpus.db> <out_dir>`: the tests the project's internal "Team B" calls translation-free, re-run on undecoded
+  EVA (they reproduce exactly, and EVA gives the same or stronger results); how many EVA spellings each Sinhala form merges, and whether the
+  manuscript treats merged spellings as different words (permutation within section, Bonferroni); the f75r line 38 template; paragraph-final words;
+  and gloss coverage of a meaningless Markov imitation (84% glossed; tier A/B 25.4% vs 24.9% for the manuscript).
+- `code/tuned_decoder.py <voynich_v20_corpus.db> <data_dir> <out_dir>`: their repeated-use overlap metric reproduced exactly (1,145 query forms);
+  the Sinhala decoding against European prose of the same size as their pan-Indic control; and a simple context-free decoder tuned on half of a
+  Latin (or Italian) text, scored on the unseen half, on other languages and on the meaningless imitation.

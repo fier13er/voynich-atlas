@@ -1,0 +1,549 @@
+{
+ "their_numbers": {
+  "sarartha_type_pct": 14.24,
+  "sarartha_weighted_pct": 49.77,
+  "astangahrdaya_type_pct": 2.45,
+  "astangahrdaya_weighted_pct": 8.1,
+  "ratio": 5.82,
+  "voynich_long_query_types": 1145,
+  "voynich_long_query_tokens": 21312
+ },
+ "their_decoding_vs_european": {
+  "Latin": {
+   "query_types": 1145,
+   "query_tokens": 21312,
+   "type_pct": 1.3973799126637554,
+   "weighted_pct": 1.928490990990991,
+   "matched_tokens": 411,
+   "top": [
+    "gera",
+    "sara",
+    "tura",
+    "thara",
+    "mala",
+    "cura",
+    "elasa",
+    "cera",
+    "tela",
+    "sana",
+    "ruina",
+    "rama"
+   ]
+  },
+  "Italian": {
+   "query_types": 1145,
+   "query_tokens": 21312,
+   "type_pct": 1.9213973799126638,
+   "weighted_pct": 4.23704954954955,
+   "matched_tokens": 903,
+   "top": [
+    "mula",
+    "mura",
+    "sara",
+    "sala",
+    "pura",
+    "sera",
+    "tesa",
+    "dara",
+    "meta",
+    "mesa",
+    "kana",
+    "lama"
+   ]
+  },
+  "Spanish": {
+   "query_types": 1145,
+   "query_tokens": 21312,
+   "type_pct": 2.445414847161572,
+   "weighted_pct": 3.8710585585585586,
+   "matched_tokens": 825,
+   "top": [
+    "mula",
+    "gera",
+    "sala",
+    "para",
+    "pena",
+    "sera",
+    "dara",
+    "arena",
+    "mesa",
+    "mala",
+    "masa",
+    "cara"
+   ]
+  },
+  "French": {
+   "query_types": 1145,
+   "query_tokens": 21312,
+   "type_pct": 1.1353711790393013,
+   "weighted_pct": 1.102665165165165,
+   "matched_tokens": 235,
+   "top": [
+    "pura",
+    "mena",
+    "para",
+    "sera",
+    "aura",
+    "kana",
+    "rasa",
+    "rama",
+    "saura",
+    "amasa",
+    "egala",
+    "lame"
+   ]
+  },
+  "English": {
+   "query_types": 1145,
+   "query_tokens": 21312,
+   "type_pct": 0.26200873362445415,
+   "weighted_pct": 0.6944444444444444,
+   "matched_tokens": 148,
+   "top": [
+    "gera",
+    "amasa",
+    "lame"
+   ]
+  },
+  "German": {
+   "query_types": 1145,
+   "query_tokens": 21312,
+   "type_pct": 0.5240174672489083,
+   "weighted_pct": 1.1214339339339339,
+   "matched_tokens": 239,
+   "top": [
+    "gera",
+    "pura",
+    "mesa",
+    "kana",
+    "rama",
+    "amasa"
+   ]
+  }
+ },
+ "Latin": {
+  "mapping": {
+   "o": "e",
+   "y": "um",
+   "a": "a",
+   "d": "s",
+   "ch": "v",
+   "e": "i",
+   "k": "r",
+   "l": "",
+   "r": "m",
+   "n": "a",
+   "t": "m",
+   "q": "a",
+   "ee": "u",
+   "sh": "d",
+   "ii": "r",
+   "s": "us",
+   "i": "l",
+   "p": "qu",
+   "m": "re",
+   "cth": "v",
+   "ckh": "or",
+   "f": "o",
+   "cph": "t",
+   "h": "e",
+   "iii": "ri",
+   "c": "la",
+   "g": "is",
+   "cfh": "in",
+   "x": "li",
+   "v": "a",
+   "z": "c"
+  },
+  "decoded_types": 6976,
+  "train": {
+   "query_types": 1972,
+   "query_tokens": 22872,
+   "type_pct": 3.9046653144016226,
+   "weighted_pct": 11.315145155648828,
+   "matched_tokens": 2588,
+   "top": [
+    "sara",
+    "visum",
+    "duum",
+    "aere",
+    "mara",
+    "esum",
+    "virum",
+    "diem",
+    "viam",
+    "mala",
+    "verum",
+    "erue"
+   ]
+  },
+  "held_out_same_language": {
+   "query_types": 1972,
+   "query_tokens": 22872,
+   "type_pct": 3.3975659229208923,
+   "weighted_pct": 11.809199020636585,
+   "matched_tokens": 2701,
+   "top": [
+    "sara",
+    "visum",
+    "emam",
+    "duum",
+    "eram",
+    "aere",
+    "virum",
+    "diem",
+    "viam",
+    "mala",
+    "verum",
+    "erue"
+   ]
+  },
+  "Italian": {
+   "query_types": 1972,
+   "query_tokens": 22872,
+   "type_pct": 1.0649087221095335,
+   "weighted_pct": 5.1722630290311296,
+   "matched_tokens": 1183,
+   "top": [
+    "sara",
+    "sala",
+    "aria",
+    "vera",
+    "mare",
+    "dara",
+    "sera",
+    "amare",
+    "usare",
+    "dare",
+    "aram",
+    "arare"
+   ]
+  },
+  "Spanish": {
+   "query_types": 1972,
+   "query_tokens": 22872,
+   "type_pct": 1.0141987829614605,
+   "weighted_pct": 1.648303602658272,
+   "matched_tokens": 377,
+   "top": [
+    "sala",
+    "vara",
+    "mala",
+    "dara",
+    "sera",
+    "dare",
+    "sere",
+    "aram",
+    "sela",
+    "salma",
+    "sama",
+    "dira"
+   ]
+  },
+  "French": {
+   "query_types": 1972,
+   "query_tokens": 22872,
+   "type_pct": 0.7099391480730223,
+   "weighted_pct": 0.3454004896817069,
+   "matched_tokens": 79,
+   "top": [
+    "emue",
+    "sera",
+    "mere",
+    "sela",
+    "lame",
+    "meme",
+    "dira",
+    "demie",
+    "rues",
+    "mise",
+    "rama",
+    "queue"
+   ]
+  },
+  "English": {
+   "query_types": 1972,
+   "query_tokens": 22872,
+   "type_pct": 0.15212981744421908,
+   "weighted_pct": 0.05683805526407835,
+   "matched_tokens": 13,
+   "top": [
+    "same",
+    "lame",
+    "seem"
+   ]
+  },
+  "German": {
+   "query_types": 1972,
+   "query_tokens": 22872,
+   "type_pct": 0.5578093306288032,
+   "weighted_pct": 0.2229800629590766,
+   "matched_tokens": 51,
+   "top": [
+    "dies",
+    "same",
+    "aram",
+    "erde",
+    "sela",
+    "salma",
+    "sama",
+    "mesa",
+    "rama",
+    "raum",
+    "vier"
+   ]
+  },
+  "ratio_heldout_vs_best_other": 3.1904761904761902,
+  "meaningless_imitation_vs_heldout": {
+   "query_types": 1653,
+   "query_tokens": 20111,
+   "type_pct": 3.0852994555353903,
+   "weighted_pct": 12.659738451593656,
+   "matched_tokens": 2546,
+   "top": [
+    "sara",
+    "visum",
+    "eram",
+    "duum",
+    "emam",
+    "aere",
+    "usum",
+    "mala",
+    "diem",
+    "mare",
+    "quem",
+    "virum"
+   ]
+  },
+  "restart_scores": [
+   64.00000000000001,
+   61.0,
+   77.0
+  ]
+ },
+ "Italian": {
+  "mapping": {
+   "o": "at",
+   "y": "a",
+   "a": "in",
+   "d": "c",
+   "ch": "di",
+   "e": "t",
+   "k": "s",
+   "l": "o",
+   "r": "e",
+   "n": "",
+   "t": "f",
+   "q": "d",
+   "ee": "ar",
+   "sh": "am",
+   "ii": "i",
+   "s": "te",
+   "i": "s",
+   "p": "n",
+   "m": "a",
+   "cth": "",
+   "ckh": "l",
+   "f": "us",
+   "cph": "c",
+   "h": "r",
+   "iii": "an",
+   "c": "es",
+   "g": "o",
+   "cfh": "n",
+   "x": "l",
+   "v": "s",
+   "z": "f"
+  },
+  "decoded_types": 8034,
+  "train": {
+   "query_types": 2298,
+   "query_tokens": 26638,
+   "type_pct": 2.2628372497824194,
+   "weighted_pct": 4.902770478264134,
+   "matched_tokens": 1306,
+   "top": [
+    "dica",
+    "dato",
+    "amara",
+    "amat",
+    "cinse",
+    "amate",
+    "sara",
+    "fine",
+    "asini",
+    "asine",
+    "nato",
+    "lato"
+   ]
+  },
+  "held_out_same_language": {
+   "query_types": 2298,
+   "query_tokens": 26638,
+   "type_pct": 1.7841601392515232,
+   "weighted_pct": 5.2931901794429015,
+   "matched_tokens": 1410,
+   "top": [
+    "dita",
+    "dica",
+    "dato",
+    "amat",
+    "cinse",
+    "sara",
+    "fine",
+    "asini",
+    "fini",
+    "asine",
+    "nato",
+    "lato"
+   ]
+  },
+  "Latin": {
+   "query_types": 2298,
+   "query_tokens": 26638,
+   "type_pct": 0.6962576153176675,
+   "weighted_pct": 1.4565658082438622,
+   "matched_tokens": 388,
+   "top": [
+    "amat",
+    "sine",
+    "sara",
+    "fine",
+    "asini",
+    "date",
+    "data",
+    "sarta",
+    "odia",
+    "arte",
+    "fama",
+    "arca"
+   ]
+  },
+  "Spanish": {
+   "query_types": 2298,
+   "query_tokens": 26638,
+   "type_pct": 0.9138381201044387,
+   "weighted_pct": 2.6090547338388768,
+   "matched_tokens": 695,
+   "top": [
+    "cine",
+    "cino",
+    "date",
+    "sino",
+    "fino",
+    "cara",
+    "atan",
+    "camara",
+    "cama",
+    "asta",
+    "dira",
+    "sama"
+   ]
+  },
+  "French": {
+   "query_types": 2298,
+   "query_tokens": 26638,
+   "type_pct": 0.30461270670147955,
+   "weighted_pct": 0.30032284706059015,
+   "matched_tokens": 80,
+   "top": [
+    "fini",
+    "dite",
+    "dira",
+    "oins",
+    "aine",
+    "tete",
+    "cote"
+   ]
+  },
+  "English": {
+   "query_types": 2298,
+   "query_tokens": 26638,
+   "type_pct": 0.2175805047867711,
+   "weighted_pct": 0.43922216382611307,
+   "matched_tokens": 117,
+   "top": [
+    "sins",
+    "fine",
+    "fins",
+    "nine",
+    "line"
+   ]
+  },
+  "German": {
+   "query_types": 2298,
+   "query_tokens": 26638,
+   "type_pct": 0.30461270670147955,
+   "weighted_pct": 0.37540355882573767,
+   "matched_tokens": 100,
+   "top": [
+    "sate",
+    "eins",
+    "eine",
+    "sina",
+    "amts",
+    "sama",
+    "tate"
+   ]
+  },
+  "ratio_heldout_vs_best_other": 1.9523809523809526,
+  "meaningless_imitation_vs_heldout": {
+   "query_types": 1892,
+   "query_tokens": 23502,
+   "type_pct": 1.7970401691331923,
+   "weighted_pct": 6.824951067994213,
+   "matched_tokens": 1604,
+   "top": [
+    "dita",
+    "dica",
+    "dato",
+    "amat",
+    "sara",
+    "nato",
+    "cinse",
+    "fini",
+    "sino",
+    "fine",
+    "asini",
+    "fara"
+   ]
+  },
+  "restart_scores": [
+   47.0,
+   52.0,
+   47.0
+  ]
+ },
+ "their_decoding_vs_european_size_astangahrdaya": {
+  "Latin": [
+   0.26,
+   0.52,
+   0.87
+  ],
+  "Italian": [
+   0.61,
+   1.15,
+   1.57
+  ],
+  "Spanish": [
+   1.75,
+   1.89,
+   2.01
+  ],
+  "French": [
+   0.35,
+   0.54,
+   0.7
+  ],
+  "English": [
+   0.0,
+   0.09,
+   0.26
+  ],
+  "German": [
+   0.09,
+   0.23,
+   0.35
+  ]
+ }
+}

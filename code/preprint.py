@@ -11,7 +11,7 @@ BL, CH, ZLT = L('blind.json'), L('challenge.json'), L('tests3_zl.json')
 L3C, L3C0, L3P = L('lab3_control.json'), L('lab3_control_p0.json'), L('lab3_diag.json')
 L3 = L('lab3_voynich.json').get('rows', []) + L('lab3_voynich2.json').get('rows', []) + L('lab3_voynich3.json').get('rows', [])
 PMt, PFT, PHL, COL, DGN, ANC, REC = L('plant_match.json'), L('plant_family_test.json'), L('pharma_link.json'), L('colours.json'), L('diagram_numbers.json'), L('anchors.json'), L('plant_recode.json')
-INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json'); CMP = L('composite.json'); ZBA = L('zodiac_bath.json'); AN2 = L('anchors2.json'); SGL = L('singulion.json'); SSC = L('sinhala_section_check.json')
+INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json'); CMP = L('composite.json'); ZBA = L('zodiac_bath.json'); AN2 = L('anchors2.json'); SGL = L('singulion.json'); SSC = L('sinhala_section_check.json'); SDT = L('sinhala_db_tests.json'); TUN = L('tuned_decoder.json')
 _PP = {}; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plant_prefs.py'), encoding='utf-8').read(), _PP)
 from collections import Counter as _C
 _pc = _C(v['conf'] for v in _PP['PREF'].values()); _rel = _C(v['rel'] for v in _PP['PREF'].values() if v['conf'])
@@ -167,6 +167,25 @@ prefer a section (p &lt; 0.001) and that its preparation-state markers fall 80% 
 decoding cannot change how words are distributed over sections, so we ran the same test on the undecoded EVA words: {SSC['top50_p001']} of 50
 (p &lt; 0.001) and {SSC['top50_p05']} of 50 (p &lt; 0.05); the EVA family ending in -edy falls {pct(SSC['edy_family']['share_balneo_recipe'])} in those two sections and
 {pct(SSC['edy_family']['share_herbal'])} in the herbal. The clustering is a property of Voynich vocabulary (Currier's language B), not evidence for any reading.</p>
+
+<p>The author's V4 release includes the full token database (36,633 tokens with EVA, decoding, gloss and evidence tier), which allows tests without the
+Sinhala dictionary. (i) The tests the project's internal adversarial team calls translation-free give the same results on undecoded EVA:
+section classifier {pct(SDT['classifier']['section_7way']['decoded'])} decoded vs {pct(SDT['classifier']['section_7way']['eva'])} EVA; recipe/bath enrichment of the
+"preparation markers" odds ratio {SDT['kalpana']['their_forms']['odds_ratio']:.1f}, while the whole EVA family ending in -edy/-ey gives {SDT['kalpana']['eva_family_edy_ey']['odds_ratio']:.1f}
+({pct(SDT['kalpana']['share_eva_e_family'])} of the markers belong to it); the "same-class chain" odds ratio {SDT['chains']['observed']['odds_ratio']:.2f} becomes
+{SDT['chains']['shuffled_within_line_mean_or']:.2f} when word order is shuffled within each line; and the q-/ch- "allomorph" (odds ratio {SDT['allomorph']['odds_ratio']:.1f}) follows from the
+decoder deleting EVA <i>o</i> after <i>q</i> ({pct(SDT['allomorph']['q_tokens_from_eva_qo'])} of q- forms) while reading it as <i>u</i> after <i>ch</i>.
+(ii) The decoder maps {SDT['merges']['eva_types']:,} EVA spellings onto {SDT['merges']['decoded_types']:,} forms; {pct(SDT['merges']['token_share_in_merged_words'])} of tokens fall in merged forms, and in
+{SDT['merge_tests']['pass_bonferroni']} of {SDT['merge_tests']['groups']} testable merges the spellings differ in neighbours and line position within section
+(Bonferroni-corrected permutation tests), e.g. <i>or</i> is line-initial {pct(SDT['ar_or']['or']['line_initial'])} vs <i>ar</i> {pct(SDT['ar_or']['ar']['line_initial'])}, both read <i>ara</i>.
+The five identical words of the claimed recipe template on f75r line 38 are two alternating spellings in EVA. (iii) A Markov imitation with no meaning
+receives a gloss for {pct(SDT['imitations']['Fake: Markov gibberish']['glossed_share'])} of its tokens and an "externally attested" (tier A/B) gloss for
+{pct(SDT['imitations']['Fake: Markov gibberish']['tier_AB_share'])}, against {pct(SDT['imitations']['manuscript']['tier_AB_share'])} for the manuscript.
+(iv) With the team's own repeated-use overlap metric (reproduced exactly: {TUN['their_decoding_vs_european']['Latin']['query_types']:,} query forms), the Sinhala decoding scores
+{TUN['their_decoding_vs_european_size_astangahrdaya']['Spanish'][1]}% on ordinary Spanish prose of the size of their pan-Indic control (which scored 2.45%). A far simpler context-free
+decoder tuned in minutes on half of a Latin text scores {TUN['Latin']['held_out_same_language']['type_pct']:.1f}% on the unseen half, {TUN['Latin']['ratio_heldout_vs_best_other']:.1f} times the best other language,
+and {TUN['Latin']['meaningless_imitation_vs_heldout']['type_pct']:.1f}% on the meaningless imitation: tuning alone produces a home-corpus advantage, and the metric does not separate
+the manuscript from meaningless text. The project's own files record decoder choices made by counting forms in the Sarartha text that later serves as its main comparison.</p>
 
 <h2>8. Power of the negative results</h2>
 {table(['Test', 'Observed p', 'Smallest effect detected in 90%'], [['Families share words (literature proposals)', f"{pw['P1_observed_p']:.2f}", pct(pw['P1_families']['smallest_90']) + ' of words'],

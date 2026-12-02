@@ -1,0 +1,544 @@
+{
+ "tokens": 36633,
+ "lines": 4345,
+ "classifier": {
+  "section_7way": {
+   "decoded": 0.6098964326812428,
+   "eva": 0.6165707710011508,
+   "majority": 0.32266973532796317
+  },
+  "recipe_bath_vs_other": {
+   "decoded": 0.8501726121979286,
+   "eva": 0.8540851553509782,
+   "majority": 0.5767548906789413
+  }
+ },
+ "kalpana": {
+  "tokens": 4448,
+  "share_eva_e_family": 0.9613309352517986,
+  "eva_sources": {
+   "q-keda": [
+    [
+     "qokeedy",
+     301
+    ],
+    [
+     "qokedy",
+     265
+    ],
+    [
+     "qokchedy",
+     39
+    ],
+    [
+     "qokeed",
+     15
+    ]
+   ],
+   "meda": [
+    [
+     "shedy",
+     424
+    ],
+    [
+     "sheedy",
+     83
+    ],
+    [
+     "shed",
+     18
+    ],
+    [
+     "sheed",
+     6
+    ]
+   ],
+   "teda": [
+    [
+     "otedy",
+     153
+    ],
+    [
+     "oteedy",
+     98
+    ],
+    [
+     "tedy",
+     42
+    ],
+    [
+     "otchedy",
+     32
+    ]
+   ],
+   "leda": [
+    [
+     "lchedy",
+     119
+    ],
+    [
+     "olchedy",
+     37
+    ],
+    [
+     "lcheedy",
+     9
+    ],
+    [
+     "lched",
+     6
+    ]
+   ]
+  },
+  "their_forms": {
+   "register_with": 1412,
+   "other_with": 725,
+   "odds_ratio": 8.113360013864204,
+   "fisher_p": 2.0603941482481962e-222
+  },
+  "eva_family_edy_ey": {
+   "register_with": 1739,
+   "other_with": 1221,
+   "odds_ratio": 18.215327374588377,
+   "fisher_p": 2.0087313194750114e-260
+  }
+ },
+ "chains": {
+  "observed": {
+   "register_with": 481,
+   "other_with": 141,
+   "odds_ratio": 5.925202006474091,
+   "fisher_p": 3.056904262183838e-82
+  },
+  "shuffled_within_line_mean_or": 5.775506583367462,
+  "shuffled_within_line_range": [
+   5.2855932297331085,
+   6.252023265327902
+  ],
+  "note": "the classes count only adjacent class words (other words are skipped), so shuffling keeps the class order statistics except for line composition"
+ },
+ "allomorph": {
+  "q_consonant": 4082,
+  "q_vowel": 1239,
+  "ch_consonant": 435,
+  "ch_vowel": 4338,
+  "odds_ratio": 32.81187925763555,
+  "q_tokens_from_eva_qo": 0.9761323059575268,
+  "eva_glyph_after_qo": [
+   [
+    "k",
+    3057
+   ],
+   [
+    "t",
+    1117
+   ],
+   [
+    "l",
+    248
+   ],
+   [
+    "p",
+    165
+   ],
+   [
+    "c",
+    137
+   ],
+   [
+    "?",
+    127
+   ],
+   [
+    "d",
+    125
+   ],
+   [
+    "e",
+    121
+   ]
+  ],
+  "eva_glyph_after_ch": [
+   [
+    "e",
+    2711
+   ],
+   [
+    "o",
+    1593
+   ],
+   [
+    "a",
+    265
+   ],
+   [
+    "y",
+    176
+   ],
+   [
+    "?",
+    26
+   ],
+   [
+    "i",
+    1
+   ],
+   [
+    "t",
+    1
+   ]
+  ],
+  "if_o_after_q_read_as_after_ch": {
+   "q_vowel_share": 0.9761323059575268
+  }
+ },
+ "merges": {
+  "eva_types": 8406,
+  "decoded_types": 4283,
+  "token_share_in_merged_words": 0.8885673727888185,
+  "largest": [
+   [
+    "ara",
+    49,
+    824
+   ],
+   [
+    "kea",
+    36,
+    461
+   ],
+   [
+    "keda",
+    34,
+    424
+   ],
+   [
+    "ka",
+    33,
+    283
+   ],
+   [
+    "ela",
+    32,
+    620
+   ],
+   [
+    "tea",
+    29,
+    340
+   ],
+   [
+    "teda",
+    28,
+    410
+   ],
+   [
+    "tula",
+    27,
+    268
+   ],
+   [
+    "kuda",
+    27,
+    127
+   ],
+   [
+    "sa",
+    25,
+    108
+   ]
+  ]
+ },
+ "merge_tests": {
+  "groups": 68,
+  "p_lt_0.01": 21,
+  "bonferroni_threshold": 0.0007352941176470588,
+  "pass_bonferroni": 16,
+  "tokens_in_groups_pass_bonferroni": 4871,
+  "tokens_in_groups": 16065,
+  "permutations": "300, then 3000 where p <= 3/301; labels permuted within section; statistic = chi-square of spelling vs previous word, next word (top 40 words) and line position",
+  "examples": [
+   {
+    "decoded": "ara",
+    "spellings": {
+     "ar": 341,
+     "or": 339,
+     "ary": 23
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "ch-eda",
+    "spellings": {
+     "cheedy": 59,
+     "chedy": 495,
+     "ched": 23
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "ela",
+    "spellings": {
+     "ol": 518,
+     "oly": 50
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "ena",
+    "spellings": {
+     "aiin": 446,
+     "oaiin": 25,
+     "ain": 88
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "ga",
+    "spellings": {
+     "dy": 222,
+     "ody": 41,
+     "dam": 86,
+     "dchy": 27
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "teda",
+    "spellings": {
+     "oteedy": 98,
+     "otedy": 153,
+     "tedy": 42,
+     "otchedy": 32,
+     "tchedy": 32
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "tena",
+    "spellings": {
+     "otaiin": 148,
+     "otain": 94,
+     "taiin": 40
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "tara",
+    "spellings": {
+     "tor": 23,
+     "otar": 137,
+     "tar": 43,
+     "otor": 41
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "q-ka",
+    "spellings": {
+     "qoky": 139,
+     "qokchy": 67,
+     "qokam": 25
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "ma",
+    "spellings": {
+     "sho": 119,
+     "shy": 92
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "eta",
+    "spellings": {
+     "otchy": 44,
+     "oty": 108,
+     "otam": 46
+    },
+    "p": 0.0003332222592469177
+   },
+   {
+    "decoded": "ka",
+    "spellings": {
+     "oky": 87,
+     "okchy": 34,
+     "okam": 22,
+     "kchy": 29,
+     "ky": 22
+    },
+    "p": 0.0003332222592469177
+   }
+  ]
+ },
+ "ar_or": {
+  "ar": {
+   "n": 342,
+   "line_initial": 0.008771929824561403,
+   "line_final": 0.06432748538011696,
+   "prev_top": [
+    [
+     "ar",
+     11
+    ],
+    [
+     "okar",
+     11
+    ],
+    [
+     "s",
+     9
+    ]
+   ],
+   "next_top": [
+    [
+     "#",
+     22
+    ],
+    [
+     "al",
+     20
+    ],
+    [
+     "aiin",
+     19
+    ]
+   ],
+   "sections": {
+    "RECIPE": 0.4152046783625731,
+    "HERBAL": 0.1695906432748538,
+    "COSMO": 0.15789473684210525
+   }
+  },
+  "or": {
+   "n": 340,
+   "line_initial": 0.08529411764705883,
+   "line_final": 0.047058823529411764,
+   "prev_top": [
+    [
+     "#",
+     29
+    ],
+    [
+     "daiin",
+     8
+    ],
+    [
+     "ol",
+     7
+    ]
+   ],
+   "next_top": [
+    [
+     "aiin",
+     46
+    ],
+    [
+     "#",
+     16
+    ],
+    [
+     "ol",
+     10
+    ]
+   ],
+   "sections": {
+    "HERBAL": 0.3029411764705882,
+    "PHARMA": 0.24411764705882352,
+    "RECIPE": 0.19411764705882353
+   }
+  }
+ },
+ "f75r_38": [
+  [
+   "qokeedy",
+   "q-keda"
+  ],
+  [
+   "qokeedy",
+   "q-keda"
+  ],
+  [
+   "qokedy",
+   "q-keda"
+  ],
+  [
+   "qokedy",
+   "q-keda"
+  ],
+  [
+   "qokeedy",
+   "q-keda"
+  ],
+  [
+   "ldy",
+   "lada"
+  ]
+ ],
+ "paragraph_end": {
+  "paragraphs": 349,
+  "verb_share_final": 0.16905444126074498,
+  "verb_share_all": 0.13757780444915846,
+  "top_final_words": [
+   [
+    "gena",
+    18,
+    "take/having taken"
+   ],
+   [
+    "ch-ara",
+    9,
+    "upon/chest"
+   ],
+   [
+    "gara",
+    9,
+    "belly/abdomen [Sinhala gara]; swallower; gara-visha (compound poison) "
+   ],
+   [
+    "ga",
+    8,
+    "about/regarding (particle)"
+   ],
+   [
+    "kea",
+    7,
+    "sky/ether/heaven (Sinhala kea = svarga/heaven); VPNS ether-wind (vata-"
+   ],
+   [
+    "tea",
+    6,
+    "THE-root-liquid"
+   ]
+  ]
+ },
+ "imitations": {
+  "manuscript": {
+   "tokens": 36633,
+   "known_types_share": 1.0,
+   "glossed_share": 0.983757813992848,
+   "tier_AB_share": 0.2492834329702727
+  },
+  "Fake: self-citation": {
+   "tokens": 30280,
+   "known_types_share": 0.26605019815059444,
+   "glossed_share": 0.2657859973579921,
+   "tier_AB_share": 0.054461081557446486
+  },
+  "Fake: Markov gibberish": {
+   "tokens": 33808,
+   "known_types_share": 0.8400378608613346,
+   "glossed_share": 0.8396533364884051,
+   "tier_AB_share": 0.25447943162142334
+  }
+ },
+ "tiers": {
+  "A": 0.10960063330876532,
+  "B": 0.13968279966150737,
+  "C": 0.3569732208664319,
+  "D": 0.38115906423170365,
+  "X": 0.012584281931591734
+ },
+ "vowel_final": 0.9774241100677004
+}
