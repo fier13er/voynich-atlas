@@ -34,7 +34,7 @@ h1 {{ font-size: 17pt; line-height: 1.25; margin: 0 0 3mm; }} h2 {{ font-size: 1
 table {{ border-collapse: collapse; margin: 2mm 0 3mm; font-size: 9pt; }} th, td {{ border-bottom: 0.4pt solid #999; padding: 1.2mm 2.2mm; text-align: left; vertical-align: top; }}
 th {{ border-bottom: 0.8pt solid #333; }} .small {{ font-size: 9pt; }} code {{ font-size: 9pt; }} li {{ margin-bottom: 1mm; }}</style></head><body>
 <h1>Testing the Voynich manuscript against known writing systems: controls, blind tests, preregistered decoding and the limits of negative results</h1>
-<div class="auth">Al-Hussain bin Ali Al-Makki &middot; preprint, December 2026 &middot; code and data: github.com/fier13er/voynich-atlas</div>
+<div class="auth">Al-Hussain bin Ali Al-Makki &middot; preprint, December 2026 &middot; code and data: github.com/fier13er/voynich-atlas, DOI 10.5281/zenodo.24746123</div>
 <div class="abs"><b>Abstract.</b> We apply one set of statistical tools to the Voynich manuscript (Beinecke MS 408) and to texts with a known answer.
 The tools name the writing system of {BL['correct']} of {BL['n_blind']} synthetic manuscripts in a blind test (six systems, chance one in six).
 Every result is compared with a meaningless text generated from Voynich statistics, and the main ones are replicated on two independent transcriptions.
