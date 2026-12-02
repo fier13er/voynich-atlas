@@ -251,12 +251,12 @@
  },
  "merge_tests": {
   "groups": 68,
-  "p_lt_0.01": 21,
+  "p_lt_0.01": 22,
   "bonferroni_threshold": 0.0007352941176470588,
-  "pass_bonferroni": 16,
-  "tokens_in_groups_pass_bonferroni": 4871,
+  "pass_bonferroni": 15,
+  "tokens_in_groups_pass_bonferroni": 4790,
   "tokens_in_groups": 16065,
-  "permutations": "300, then 3000 where p <= 3/301; labels permuted within section; statistic = chi-square of spelling vs previous word, next word (top 40 words) and line position",
+  "permutations": "300, then 10000 where p <= 3/301; labels permuted within section; statistic = chi-square of spelling vs previous word, next word (top 40 words) and line position",
   "examples": [
    {
     "decoded": "ara",
@@ -265,7 +265,7 @@
      "or": 339,
      "ary": 23
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "ch-eda",
@@ -274,7 +274,7 @@
      "chedy": 495,
      "ched": 23
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "ela",
@@ -282,7 +282,7 @@
      "ol": 518,
      "oly": 50
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "ena",
@@ -291,7 +291,7 @@
      "oaiin": 25,
      "ain": 88
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "ga",
@@ -301,7 +301,7 @@
      "dam": 86,
      "dchy": 27
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "teda",
@@ -312,7 +312,7 @@
      "otchedy": 32,
      "tchedy": 32
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "tena",
@@ -321,7 +321,7 @@
      "otain": 94,
      "taiin": 40
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "tara",
@@ -331,7 +331,7 @@
      "tar": 43,
      "otor": 41
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "q-ka",
@@ -340,7 +340,7 @@
      "qokchy": 67,
      "qokam": 25
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "ma",
@@ -348,7 +348,7 @@
      "sho": 119,
      "shy": 92
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "eta",
@@ -357,7 +357,7 @@
      "oty": 108,
      "otam": 46
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    },
    {
     "decoded": "ka",
@@ -368,7 +368,7 @@
      "kchy": 29,
      "ky": 22
     },
-    "p": 0.0003332222592469177
+    "p": 9.999000099990002e-05
    }
   ]
  },

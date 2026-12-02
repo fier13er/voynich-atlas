@@ -159,7 +159,7 @@ for d, sp in groups:
     feats = [[cls(x[3]) for x in sel], [cls(x[4]) for x in sel], [x[5] for x in sel]]
     stat = lambda L: sum(chi(L, f) for f in feats)
     o = stat(lab)
-    idx = {s: np.where(sec == s)[0] for s in set(sec)}
+    idx = {s: np.where(sec == s)[0] for s in sorted(set(sec))}
     def perm_p(NP):
         ge = 0
         for _ in range(NP):
@@ -168,14 +168,14 @@ for d, sp in groups:
             ge += stat(L) >= o
         return (ge + 1) / (NP + 1)
     pv = perm_p(300)
-    if pv <= 3 / 301: pv = perm_p(3000)          # refine only where the coarse run hits the floor
+    if pv <= 3 / 301: pv = perm_p(10000)         # refine only where the coarse run hits the floor
     res.append({'decoded': d, 'spellings': {e: d2e[d][e] for e in sp}, 'p': pv})
 bonf = 0.05 / max(1, len(res))
 R['merge_tests'] = {'groups': len(res), 'p_lt_0.01': sum(r['p'] < .01 for r in res), 'bonferroni_threshold': bonf,
                     'pass_bonferroni': sum(r['p'] < bonf for r in res),
                     'tokens_in_groups_pass_bonferroni': sum(sum(r['spellings'].values()) for r in res if r['p'] < bonf),
                     'tokens_in_groups': sum(sum(r['spellings'].values()) for r in res),
-                    'permutations': '300, then 3000 where p <= 3/301; labels permuted within section; statistic = chi-square of spelling vs previous word, next word (top 40 words) and line position',
+                    'permutations': '300, then 10000 where p <= 3/301; labels permuted within section; statistic = chi-square of spelling vs previous word, next word (top 40 words) and line position',
                     'examples': sorted(res, key=lambda r: (r['p'], -sum(r['spellings'].values())))[:12]}
 
 # ---- ar / or, the largest merged pair: how differently the manuscript uses them
