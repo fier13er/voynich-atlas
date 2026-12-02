@@ -1,0 +1,39 @@
+{
+ "steps": 80000,
+ "rows": [
+  {
+   "lang": "Latin",
+   "seed": 0,
+   "coverage_B": 0.033921857119503025,
+   "coverage_fake": 0.02626984786765317,
+   "unknown_B": 0.26878249955173034,
+   "plain_coverage": 0.7661,
+   "sample_B": "c t i i e i a i t e i a c u i e a s u a t c u i r s n m e c a e u m r s u n n t n t i t a e d s t i l r i t r t u t n t i s u n n e a a r c i SORS m e r t e b t n d e t t u i t o e a i t i t d e o q u e t e c t e l d n o i c e e i b i l p a e s u e i o i l e d e l o e c u a s a s i ANNA o c l n d i e ERIT o e",
+   "sample_fake": "i OSEE s e e u a e i s s a t p s e s s t c c u i n t i i u u m u e e a t i t t s u s e i n t e i r t e i m i a s e o i s n ASER t t s s p r e e s a ENIM i e t a e e e i d e t t i e i a c u a i i c o e i i e r t s n t t p r i e r a a u r l t n p t e i a s e e i t p o i t u e i i e i s o a u a r m i t a t e s t",
+   "coverage_B_shuffled": 0.07086807258460029
+  },
+  {
+   "lang": "Italian",
+   "seed": 0,
+   "coverage_B": 0.028662681189091804,
+   "coverage_fake": 0.020476111203595805,
+   "unknown_B": 0.26915250179554706,
+   "plain_coverage": 0.776,
+   "sample_B": "c i n i e i i i a e i i s p i a a t o a c s t i t e i u o SOLA i c h a o n n a s a o o s e l s i c m m n i o i o i o i n t o s i r o i m t o t t r r d l a r e s r l i t i a o i r e a e a c i a c e o n e t e s d e e i n o i l l a u d n u a i e t e e i u n f e u a p o e s e a e i t e o o n i e i u n l c e i t i o o a",
+   "sample_fake": "i o a a o r e a a o a i i m e n p r e s r a c l o a n i e a o e e a b l e i n i a l d s i e c d o a l a s i a e i n a n l a n e a o r i a i i o r e a s s l o p r a e a a e a l i r e c i a e a s c o a a a n o r n e e d a n o i i m e r e r e i e d n i s p d e o e s o o a i u u e i e l e o a o a o u o s s f i a ALUS a",
+   "coverage_B_shuffled": 0.06436819261321759
+  },
+  {
+   "lang": "Occitan",
+   "seed": 0,
+   "coverage_B": 0.05404517453798768,
+   "coverage_fake": 0.03422942060444148,
+   "unknown_B": 0.2697336852207294,
+   "plain_coverage": 0.7614,
+   "sample_B": "d t r e e p a d i a a a s s a e e a e e s s p a m e l g a s t m e i n i a e e i g i e s s e a e e t m r RENE r e i e r t r g l r h a t c e t o t n r r d s d u s n d c EIRA s r o i o s l i n e n i e a e s s d EDEN a n r a i m r d d a a l a e d c r f e c e b n e u a e e u a a h l e a r c d ENTA a m a u n i l",
+   "sample_fake": "r n i e a n e i u c e i a n a l c c e r n i d t r a e t e o r o c u u r i t r e i n d n a s r s a o r i i a t a e a e a e s e a SANT i c t a t e i n s r n i a o e v a EIRA d ESTE e e s d r a a a n n s r a e s i n i e a f EDEN i a a s a i n c s o a a n a a o e a n a e a m s a e e s n i r i l a a i a s i n i",
+   "coverage_B_shuffled": 0.09609856262833676
+  }
+ ],
+ "controls": []
+}

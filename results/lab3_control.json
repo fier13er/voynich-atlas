@@ -1,0 +1,14 @@
+{
+ "steps": 80000,
+ "rows": [],
+ "controls": [
+  {
+   "lang": "Latin (Isidore, enciphered with the chapter 15 cipher)",
+   "coverage_B": 0.04472662568747978,
+   "unknown_share": 0.26048208624917757,
+   "sample": "c e t i n a PETE e i i n t u t s r m l e n CUTE e n e i t i l o f i o o i t e s u i a r t i a a n s e t o i u e t c t i t n e i u e i e t u t i l u i u e u e s s d c m i e i u e r e e e n e m t e a u l i u i s m t i t l q i o a x n i e a a r e h e m l e i t u s i e n b r i o s e r PETE r e i i t i r n c i r e",
+   "truth": ""
+  }
+ ],
+ "latin_plain_coverage": 0.5427
+}

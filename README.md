@@ -64,8 +64,26 @@ See the docstring for the `solution.json` format and `examples/naive_wordrank_la
 a second analysis page and an expanded reading page, so that every image faces its analysis.
 `code/measure_free.py` measures the free space at the foot of each fixed page; build once with `STRIPS=0`, measure, then build normally.
 
-## The derived language (اللغة المستنبطة)
+## Word structure (بنية الكلمة)
 
 `results/voynich_lexicon.csv` lists every word type of the manuscript with its analysis (prefix-root-suffix; a word that breaks the
-slot order is read as two words written together), and the "field" of its root: the section where that root is clearly over-represented.
-This is a description of word structure, not a translation. Chapter 16 tests it: roots, not endings, predict the topic of unseen pages.
+slot order is read as two words written together), and the "field" of its root: the section where that root is clearly over-represented,
+with the observed/expected ratio. This is a description of word structure, not a translation. Chapter 16 tests it with whole quires
+held out and against random word groupings of the same size: roots group words better than chance, suffixes carry no topic, but
+the root does not beat the whole word once a quire is held out.
+
+## Public challenge (التحدي المفتوح)
+
+`results/challenge_ciphertext.txt` was made with the hand cipher of chapter 15 (`code/cipher_build.py`, `code/challenge.py`) from
+1,000 consecutive words of a public-domain Latin text written before 1600 that the book never uses. The header carries
+SHA-256(salt + "\n" + plaintext). Anyone who recovers the plaintext can be checked against it; the answer cannot be changed after publication.
+
+## New tests in this package
+- `code/lab3.py`: search for the homophone table of the hand cipher in Voynich itself (frozen on one half, read on the other half,
+  on meaningless text and on shuffled letters), with positive controls (`lab3_diag.json`, `lab3_control*.json`).
+- `code/blind.py`: blind test of the book's measures on 20 synthetic manuscripts in six writing systems; real abbreviated Latin from
+  CREMMA (https://github.com/HTR-United/CREMMA-Medieval-LAT, extract the ALTO `String CONTENT` lines into `cremma_lines.json`).
+- `code/tests9.py`: power of every negative test ("no effect larger than X").
+- `code/tests10.py`: the hand cipher on measures it was not built for (hapax, Zipf, slots, section differences).
+- `code/tests7b.py`: handwriting with whole quires held out and a same-scribe two-quire control.
+- `code/ink_offset.py`: mirrored paint offsets between facing pages.

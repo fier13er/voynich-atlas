@@ -1,0 +1,16 @@
+{
+ "homophones": 150,
+ "plain_letters": 56840,
+ "train_tokens": 28420,
+ "letters_per_word": 1,
+ "model": "4-gram, Gibbs sweeps, 3 restarts, 120 sweeps",
+ "true_key_score": -2.2361,
+ "solved_score": -2.2143,
+ "token_accuracy": 0.992329345531316,
+ "first_trial": {
+  "model": "trigram, single-change annealing, 600,000 steps",
+  "coverage": 0.158,
+  "plain_coverage": 0.5427
+ },
+ "note": "positive control: Isidore XVII enciphered with 150 Voynich word shapes as homophones (every letter at least one)"
+}

@@ -1,0 +1,550 @@
+{
+ "pages": 189,
+ "facing_pairs": 78,
+ "facing_mean": 0.1305932822437754,
+ "other_mean": 0.09877771499454004,
+ "p": 0.0014992503748125937,
+ "median_relative_rank": 0.4222222222222222,
+ "top1": 1,
+ "top5pct": 13,
+ "n_ranked": 76,
+ "ranks": [
+  {
+   "verso": "f1v",
+   "facing": "f2r",
+   "rank": 3,
+   "of": 90,
+   "best": "f1r"
+  },
+  {
+   "verso": "f2v",
+   "facing": "f3r",
+   "rank": 33,
+   "of": 90,
+   "best": "f2r"
+  },
+  {
+   "verso": "f3v",
+   "facing": "f4r",
+   "rank": 24,
+   "of": 89,
+   "best": "f3r"
+  },
+  {
+   "verso": "f4v",
+   "facing": "f5r",
+   "rank": 16,
+   "of": 90,
+   "best": "f18r"
+  },
+  {
+   "verso": "f5v",
+   "facing": "f6r",
+   "rank": 13,
+   "of": 89,
+   "best": "f5r"
+  },
+  {
+   "verso": "f6v",
+   "facing": "f7r",
+   "rank": 46,
+   "of": 90,
+   "best": "f6r"
+  },
+  {
+   "verso": "f7v",
+   "facing": "f8r",
+   "rank": 4,
+   "of": 90,
+   "best": "f27r"
+  },
+  {
+   "verso": "f8v",
+   "facing": "f9r",
+   "rank": 52,
+   "of": 90,
+   "best": "f8r"
+  },
+  {
+   "verso": "f9v",
+   "facing": "f10r",
+   "rank": 45,
+   "of": 90,
+   "best": "f9r"
+  },
+  {
+   "verso": "f10v",
+   "facing": "f11r",
+   "rank": 63,
+   "of": 90,
+   "best": "f10r"
+  },
+  {
+   "verso": "f13v",
+   "facing": "f14r",
+   "rank": 4,
+   "of": 90,
+   "best": "f18r"
+  },
+  {
+   "verso": "f14v",
+   "facing": "f15r",
+   "rank": 9,
+   "of": 90,
+   "best": "f14r"
+  },
+  {
+   "verso": "f15v",
+   "facing": "f16r",
+   "rank": 75,
+   "of": 90,
+   "best": "f15r"
+  },
+  {
+   "verso": "f16v",
+   "facing": "f17r",
+   "rank": 2,
+   "of": 90,
+   "best": "f16r"
+  },
+  {
+   "verso": "f17v",
+   "facing": "f18r",
+   "rank": 2,
+   "of": 90,
+   "best": "f17r"
+  },
+  {
+   "verso": "f18v",
+   "facing": "f19r",
+   "rank": 32,
+   "of": 90,
+   "best": "f18r"
+  },
+  {
+   "verso": "f19v",
+   "facing": "f20r",
+   "rank": 69,
+   "of": 89,
+   "best": "f19r"
+  },
+  {
+   "verso": "f20v",
+   "facing": "f21r",
+   "rank": 3,
+   "of": 90,
+   "best": "f20r"
+  },
+  {
+   "verso": "f21v",
+   "facing": "f22r",
+   "rank": 60,
+   "of": 90,
+   "best": "f21r"
+  },
+  {
+   "verso": "f22v",
+   "facing": "f23r",
+   "rank": 37,
+   "of": 90,
+   "best": "f22r"
+  },
+  {
+   "verso": "f23v",
+   "facing": "f24r",
+   "rank": 2,
+   "of": 90,
+   "best": "f23r"
+  },
+  {
+   "verso": "f24v",
+   "facing": "f25r",
+   "rank": 3,
+   "of": 90,
+   "best": "f24r"
+  },
+  {
+   "verso": "f25v",
+   "facing": "f26r",
+   "rank": 19,
+   "of": 88,
+   "best": "f25r"
+  },
+  {
+   "verso": "f26v",
+   "facing": "f27r",
+   "rank": 5,
+   "of": 89,
+   "best": "f26r"
+  },
+  {
+   "verso": "f27v",
+   "facing": "f28r",
+   "rank": 2,
+   "of": 89,
+   "best": "f27r"
+  },
+  {
+   "verso": "f28v",
+   "facing": "f29r",
+   "rank": 9,
+   "of": 89,
+   "best": "f28r"
+  },
+  {
+   "verso": "f29v",
+   "facing": "f30r",
+   "rank": 31,
+   "of": 90,
+   "best": "f29r"
+  },
+  {
+   "verso": "f30v",
+   "facing": "f31r",
+   "rank": 15,
+   "of": 89,
+   "best": "f30r"
+  },
+  {
+   "verso": "f31v",
+   "facing": "f32r",
+   "rank": 27,
+   "of": 90,
+   "best": "f14r"
+  },
+  {
+   "verso": "f32v",
+   "facing": "f33r",
+   "rank": 25,
+   "of": 89,
+   "best": "f18r"
+  },
+  {
+   "verso": "f33v",
+   "facing": "f34r",
+   "rank": 54,
+   "of": 90,
+   "best": "f33r"
+  },
+  {
+   "verso": "f34v",
+   "facing": "f35r",
+   "rank": 83,
+   "of": 90,
+   "best": "f34r"
+  },
+  {
+   "verso": "f35v",
+   "facing": "f36r",
+   "rank": 9,
+   "of": 89,
+   "best": "f35r"
+  },
+  {
+   "verso": "f36v",
+   "facing": "f37r",
+   "rank": 31,
+   "of": 90,
+   "best": "f36r"
+  },
+  {
+   "verso": "f37v",
+   "facing": "f38r",
+   "rank": 62,
+   "of": 87,
+   "best": "f37r"
+  },
+  {
+   "verso": "f38v",
+   "facing": "f39r",
+   "rank": 31,
+   "of": 90,
+   "best": "f38r"
+  },
+  {
+   "verso": "f39v",
+   "facing": "f40r",
+   "rank": 35,
+   "of": 89,
+   "best": "f39r"
+  },
+  {
+   "verso": "f40v",
+   "facing": "f41r",
+   "rank": 81,
+   "of": 90,
+   "best": "f40r"
+  },
+  {
+   "verso": "f41v",
+   "facing": "f42r",
+   "rank": 69,
+   "of": 89,
+   "best": "f41r"
+  },
+  {
+   "verso": "f42v",
+   "facing": "f43r",
+   "rank": 67,
+   "of": 89,
+   "best": "f42r"
+  },
+  {
+   "verso": "f43v",
+   "facing": "f44r",
+   "rank": 25,
+   "of": 89,
+   "best": "f38r"
+  },
+  {
+   "verso": "f44v",
+   "facing": "f45r",
+   "rank": 58,
+   "of": 90,
+   "best": "f44r"
+  },
+  {
+   "verso": "f45v",
+   "facing": "f46r",
+   "rank": 7,
+   "of": 90,
+   "best": "f18r"
+  },
+  {
+   "verso": "f46v",
+   "facing": "f47r",
+   "rank": 86,
+   "of": 90,
+   "best": "f18r"
+  },
+  {
+   "verso": "f47v",
+   "facing": "f48r",
+   "rank": 78,
+   "of": 90,
+   "best": "f14r"
+  },
+  {
+   "verso": "f48v",
+   "facing": "f49r",
+   "rank": 76,
+   "of": 90,
+   "best": "f48r"
+  },
+  {
+   "verso": "f49v",
+   "facing": "f50r",
+   "rank": 77,
+   "of": 90,
+   "best": "f49r"
+  },
+  {
+   "verso": "f50v",
+   "facing": "f51r",
+   "rank": 7,
+   "of": 89,
+   "best": "f25r"
+  },
+  {
+   "verso": "f51v",
+   "facing": "f52r",
+   "rank": 2,
+   "of": 89,
+   "best": "f51r"
+  },
+  {
+   "verso": "f52v",
+   "facing": "f53r",
+   "rank": 40,
+   "of": 90,
+   "best": "f52r"
+  },
+  {
+   "verso": "f53v",
+   "facing": "f54r",
+   "rank": 28,
+   "of": 90,
+   "best": "f53r"
+  },
+  {
+   "verso": "f54v",
+   "facing": "f55r",
+   "rank": 39,
+   "of": 90,
+   "best": "f14r"
+  },
+  {
+   "verso": "f55v",
+   "facing": "f56r",
+   "rank": 33,
+   "of": 90,
+   "best": "f55r"
+  },
+  {
+   "verso": "f56v",
+   "facing": "f57r",
+   "rank": 80,
+   "of": 90,
+   "best": "f56r"
+  },
+  {
+   "verso": "f57v",
+   "facing": "f58r",
+   "rank": 47,
+   "of": 90,
+   "best": "f57r"
+  },
+  {
+   "verso": "f65v",
+   "facing": "f66r",
+   "rank": 56,
+   "of": 89,
+   "best": "f65r"
+  },
+  {
+   "verso": "f87v",
+   "facing": "f88r",
+   "rank": 30,
+   "of": 88,
+   "best": "f87r"
+  },
+  {
+   "verso": "f93v",
+   "facing": "f94r",
+   "rank": 44,
+   "of": 90,
+   "best": "f52r"
+  },
+  {
+   "verso": "f99v",
+   "facing": "f100r",
+   "rank": 78,
+   "of": 89,
+   "best": "f36r"
+  },
+  {
+   "verso": "f75v",
+   "facing": "f76r",
+   "rank": 77,
+   "of": 89,
+   "best": "f8r"
+  },
+  {
+   "verso": "f76v",
+   "facing": "f77r",
+   "rank": 54,
+   "of": 90,
+   "best": "f38r"
+  },
+  {
+   "verso": "f77v",
+   "facing": "f78r",
+   "rank": 11,
+   "of": 90,
+   "best": "f31r"
+  },
+  {
+   "verso": "f78v",
+   "facing": "f79r",
+   "rank": 86,
+   "of": 90,
+   "best": "f44r"
+  },
+  {
+   "verso": "f79v",
+   "facing": "f80r",
+   "rank": 3,
+   "of": 89,
+   "best": "f79r"
+  },
+  {
+   "verso": "f80v",
+   "facing": "f81r",
+   "rank": 58,
+   "of": 90,
+   "best": "f79r"
+  },
+  {
+   "verso": "f81v",
+   "facing": "f82r",
+   "rank": 2,
+   "of": 89,
+   "best": "f81r"
+  },
+  {
+   "verso": "f82v",
+   "facing": "f83r",
+   "rank": 58,
+   "of": 90,
+   "best": "f79r"
+  },
+  {
+   "verso": "f83v",
+   "facing": "f84r",
+   "rank": 1,
+   "of": 89,
+   "best": "f84r"
+  },
+  {
+   "verso": "f104v",
+   "facing": "f105r",
+   "rank": 70,
+   "of": 90,
+   "best": "f47r"
+  },
+  {
+   "verso": "f105v",
+   "facing": "f106r",
+   "rank": 50,
+   "of": 90,
+   "best": "f47r"
+  },
+  {
+   "verso": "f106v",
+   "facing": "f107r",
+   "rank": 48,
+   "of": 89,
+   "best": "f47r"
+  },
+  {
+   "verso": "f107v",
+   "facing": "f108r",
+   "rank": 53,
+   "of": 90,
+   "best": "f47r"
+  },
+  {
+   "verso": "f111v",
+   "facing": "f112r",
+   "rank": 61,
+   "of": 90,
+   "best": "f38r"
+  },
+  {
+   "verso": "f112v",
+   "facing": "f113r",
+   "rank": 60,
+   "of": 90,
+   "best": "f47r"
+  },
+  {
+   "verso": "f113v",
+   "facing": "f114r",
+   "rank": 66,
+   "of": 89,
+   "best": "f94r"
+  },
+  {
+   "verso": "f114v",
+   "facing": "f115r",
+   "rank": 65,
+   "of": 90,
+   "best": "f38r"
+  }
+ ],
+ "near_other_mean": 0.12488749111066609,
+ "p_near": 0.2448775612193903,
+ "mirror_gain_facing": 0.05432931425576961,
+ "mirror_gain_near": 0.11034073110020666,
+ "p_mirror": 1.0
+}

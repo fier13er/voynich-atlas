@@ -105,14 +105,14 @@ for w, f, pos in tok_info:
             d = M[k][m]; d['n'] += 1; d['sec'][SEC[f]] += 1; d['lang'][LANG[f]] += 1; d['pos'][pos] += 1; d['words'].add(w)
 SECNAME = {'H': 'النبات', 'B': 'الحمّامات والجسم', 'S': 'الوصفات', 'P': 'الصيدلة', 'Z': 'الأبراج', 'A': 'الفلك', 'C': 'الكون', 'T': 'النص'}
 def field(d):
-    """The section where this morpheme is most over-represented, if clearly so (binomial z > 3)."""
-    bestz, bests = 0, None
+    """The section where this morpheme is most over-represented, if clearly so (binomial z > 3); also observed/expected there."""
+    bestz, bests, beste = 0, None, 1.0
     for s_, c in d['sec'].items():
         p0 = secN[s_] / N; e = d['n'] * p0
         z = (c - e) / math.sqrt(max(e * (1 - p0), 1e-9))
         if z > bestz:
-            bestz, bests = z, s_
-    return (bests, bestz) if bestz > 3 else (None, bestz)
+            bestz, bests, beste = z, s_, c / e if e else 0
+    return (bests, bestz, beste) if bestz > 3 else (None, bestz, beste)
 def lang_pref(d):
     a, b = d['lang']['A'], d['lang']['B']
     if a + b < 8:
@@ -129,8 +129,8 @@ def pos_pref(d):
 lexicon = {}
 for k in 'prs':
     for m, d in M[k].items():
-        fs, z = field(d)
-        lexicon[(k, m)] = {'n': d['n'], 'types': len(d['words']), 'field': fs, 'z': round(z, 1), 'lang': lang_pref(d), 'pos': pos_pref(d)}
+        fs, z, oe = field(d)
+        lexicon[(k, m)] = {'n': d['n'], 'types': len(d['words']), 'field': fs, 'z': round(z, 1), 'oe': round(oe, 2), 'lang': lang_pref(d), 'pos': pos_pref(d)}
 def gloss(k, m):
     if not m:
         return ''
@@ -156,10 +156,11 @@ res = {'cut_points': [A_, B_], 'n_word_types': len(wc), 'n_tokens': len(all_tok)
        'single_word_share': sum(c for w, c in wc.items() if len(pieces(w)) == 1) / len(all_tok),
        'two_piece_share': sum(c for w, c in wc.items() if len(pieces(w)) == 2) / len(all_tok),
        'n_prefixes': len(M['p']), 'n_roots': len(M['r']), 'n_suffixes': len(M['s']),
-       'top': {k: [[m, lexicon[(k, m)]['n'], lexicon[(k, m)]['types'], lexicon[(k, m)]['field'], lexicon[(k, m)]['z'], lexicon[(k, m)]['lang'], lexicon[(k, m)]['pos']]
+       'top': {k: [[m, lexicon[(k, m)]['n'], lexicon[(k, m)]['types'], lexicon[(k, m)]['field'], lexicon[(k, m)]['z'], lexicon[(k, m)]['lang'], lexicon[(k, m)]['pos'], lexicon[(k, m)]['oe']]
                    for m, _ in sorted(((m, d['n']) for m, d in M[k].items()), key=lambda x: -x[1])[:25]] for k in 'prs'},
        'roots_with_field': sum(1 for (k, m), e in lexicon.items() if k == 'r' and e['field']),
-       'root_token_share_with_field': sum(e['n'] for (k, m), e in lexicon.items() if k == 'r' and e['field']) / len(all_tok),
+       'root_token_share_with_field': sum(e['n'] for (k, m), e in lexicon.items() if k == 'r' and e['field']) / sum(e['n'] for (k, m), e in lexicon.items() if k == 'r'),
+       'field_oe_median': sorted(e['oe'] for (k, m), e in lexicon.items() if k == 'r' and e['field'])[len([1 for (k, m), e in lexicon.items() if k == 'r' and e['field']]) // 2],
        'examples': [[w, ' + '.join('-'.join(x for x in t if x) for t in analyse(w)),
                      ' ; '.join(f"{t[0] or '-'} | {t[1]} ({gloss('r', t[1])}) | {t[2] or '-'}" for t in analyse(w))] for w, _ in wc.most_common(40)]}
 print('lexicon', res['n_prefixes'], res['n_roots'], res['n_suffixes'], 'single', round(res['single_word_share'], 3), flush=True)
@@ -241,6 +242,73 @@ for lab, ws in LAT.items():
 lf = {'whole word': lambda w: w, 'root': lambda w: w[:-2] if len(w) > 3 else w, 'suffix': lambda w: w[-2:] if len(w) > 3 else '#', 'prefix': lambda w: w[:2]}
 T2['latin_subjects'] = {k: nb_accuracy(lit, fn, set(LAT))[0] for k, fn in lf.items()}
 T2['latin_baseline'] = 1 / len(LAT)
+QU = {f: ZH.get(f, {}).get('Q', '?') for f in pages}
+def nb_lqo(items_q, feat, labels_ok):
+    """Leave one quire out: train on all other quires, test on the pages of the quire left out; pooled accuracy."""
+    ok = n = 0
+    for q in sorted({q for _, q, _ in items_q}):
+        its = [(lab, qq != q, toks) for lab, qq, toks in items_q]
+        if not any(not tr for _, tr, _ in its):
+            continue
+        a, m = nb_accuracy(its, feat, labels_ok)
+        ok += a * m; n += m
+    return ok / max(1, n)
+fol = [f for f in pages if SEC[f] in ('H', 'B', 'S', 'P') and len([w for l in LINES[f] for w in l]) >= 30]
+itq = [(SEC[f], QU[f], [w for l in LINES[f] for w in l]) for f in fol]
+itqB = [(SEC[f], QU[f], [w for l in LINES[f] for w in l]) for f in fol if LANG[f] == 'B']
+# equal numbers of values: a random grouping of whole words into as many classes as there are roots (or suffixes)
+vocab = sorted({w for _, _, t in itq for w in t})
+nroot = len({analyse(w)[0][1] for w in vocab}); nsuf = len({analyse(w)[0][2] for w in vocab}); npre = len({analyse(w)[0][0] for w in vocab})
+rnd = random.Random(16)
+def hashed(K):
+    mp = {w: rnd.randrange(K) for w in vocab}
+    return lambda w: mp.get(w, 0)
+EQN = 10        # ten different random groupings; their average is reported
+eqs = {'random classes, as many as the roots': [hashed(nroot) for _ in range(EQN)], 'random classes, as many as the suffixes': [hashed(nsuf) for _ in range(EQN)]}
+eq = {k: v[0] for k, v in eqs.items()}
+T2['n_values'] = {'root': nroot, 'suffix': nsuf, 'prefix': npre, 'whole word': len(vocab)}
+allf = dict(feats_v()); allf.update(ctl)
+T2['lqo_sections'] = {k: nb_lqo(itq, fn, {'H', 'B', 'S', 'P'}) for k, fn in allf.items()}
+T2['lqo_language_B_only'] = {k: nb_lqo(itqB, fn, {'H', 'B', 'S'}) for k, fn in allf.items()}
+for k, fns in eqs.items():
+    T2['lqo_sections'][k] = sum(nb_lqo(itq, fn, {'H', 'B', 'S', 'P'}) for fn in fns) / EQN
+    T2['lqo_language_B_only'][k] = sum(nb_lqo(itqB, fn, {'H', 'B', 'S'}) for fn in fns) / EQN
+T2['equal_values_halves'] = {k: sum(nb_accuracy(items, fn, {'H', 'B', 'S', 'P'})[0] for fn in fns) / EQN for k, fns in eqs.items()}
+# majority guess under leave-one-quire-out
+def lqo_base(itq_):
+    ok = n = 0
+    for q in {q for _, q, _ in itq_}:
+        tr = Counter(l for l, qq, _ in itq_ if qq != q)
+        if not tr:
+            continue
+        g = tr.most_common(1)[0][0]
+        for l, qq, _ in itq_:
+            if qq == q:
+                ok += l == g; n += 1
+    return ok / max(1, n)
+T2['lqo_baseline'] = lqo_base(itq); T2['lqo_language_B_baseline'] = lqo_base(itqB)
+T2['n_quires'] = len({q for _, q, _ in itq})
+# information about the section carried by each part, corrected for the number of its values (page labels shuffled)
+def info(feat, its, reps=30):
+    pairs = [(feat(w), lab) for lab, _, toks in its for w in toks]
+    def mi_(ps):
+        c = Counter(ps); a = Counter(x for x, _ in ps); b = Counter(y for _, y in ps); n = len(ps)
+        return sum(k / n * math.log2(k * n / (a[x] * b[y])) for (x, y), k in c.items())
+    obs = mi_(pairs)
+    labs = [lab for lab, _, _ in its]; base = 0
+    for _ in range(reps):
+        sh = labs[:]; rnd.shuffle(sh)
+        base += mi_([(feat(w), l2) for l2, (_, _, toks) in zip(sh, its) for w in toks]) / reps
+    hx = -sum(v / len(pairs) * math.log2(v / len(pairs)) for v in Counter(x for x, _ in pairs).values())
+    return {'raw': obs, 'chance': base, 'corrected': obs - base, 'per_bit_of_feature': (obs - base) / hx if hx else 0, 'H_feature': hx}
+T2['info'] = {k: info(fn, itq) for k, fn in feats_v().items()}
+for k, fns in eqs.items():
+    rs_ = [info(fn, itq, 10) for fn in fns[:5]]
+    T2['info'][k] = {x: sum(r[x] for r in rs_) / len(rs_) for x in rs_[0]}
+T2['info_B'] = {k: info(fn, itqB) for k, fn in feats_v().items()}
+for k, fns in eqs.items():
+    rs_ = [info(fn, itqB, 10) for fn in fns[:5]]
+    T2['info_B'][k] = {x: sum(r[x] for r in rs_) / len(rs_) for x in rs_[0]}
 res['T2'] = T2
 print('T2', json.dumps(T2), flush=True)
 
@@ -259,7 +327,13 @@ for f, ls in LINES.items():
         an = [analyse(w) for w in l]
         for a, b in zip(an, an[1:]):
             sp.append((a[-1][2], b[0][0])); ss.append((a[-1][2], b[-1][2])); rr_.append((a[-1][1], b[0][1]))
-res['T3'] = {'suffix_to_next_prefix': mic(sp), 'suffix_to_next_suffix': mic(ss), 'root_to_next_root': mic(rr_), 'pairs': len(sp)}
+def H_(xs):
+    c = Counter(xs); n = len(xs)
+    return -sum(v / n * math.log2(v / n) for v in c.values())
+def nmi(pairs):
+    return mic(pairs) / min(H_([x for x, _ in pairs]), H_([y for _, y in pairs]))
+res['T3'] = {'suffix_to_next_prefix': mic(sp), 'suffix_to_next_suffix': mic(ss), 'root_to_next_root': mic(rr_), 'pairs': len(sp),
+             'normalised': {'suffix_to_next_prefix': nmi(sp), 'suffix_to_next_suffix': nmi(ss), 'root_to_next_root': nmi(rr_)}}
 print('T3', res['T3'], flush=True)
 # a full page analysed word by word (for the book)
 pg = 'f78r' if 'f78r' in LINES else pages[0]

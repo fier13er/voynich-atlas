@@ -225,3 +225,9 @@ table.gl1 td:nth-child(2) { font-family: monospace; font-size: 8.2pt; }
 .frontis img { max-height: 228mm; max-width: 165mm; box-shadow: 0 1mm 4mm rgba(60, 40, 20, 0.35); border: 0.4mm solid #b08a45; }
 .frontis p { font-size: 9.6pt; color: #6b5a44; margin-top: 5mm; text-align: center; max-width: 140mm; }
 .frontis { height: 236mm; } .frontis img { max-height: 205mm; }
+/* results summary (front matter, two pages) */
+.results { page: plain; break-before: page; padding-top: 6mm; font-size: 10.2pt; line-height: 1.62; }
+.results .opener h2 { font-size: 22pt; margin-bottom: 2mm; }
+.results ol.res { margin: 4mm 0 0; padding-right: 7mm; }
+.results ol.res li { margin-bottom: 2.2mm; text-align: justify; }
+.results .resend { margin-top: 4mm; padding-top: 3mm; border-top: 0.4pt solid #b9a98a; font-weight: 600; }

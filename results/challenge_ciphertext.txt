@@ -1,0 +1,591 @@
+# Voynich-style challenge ciphertext (hand cipher of chapter 15). Paragraphs are separated by blank lines.
+# Plaintext: 1,000 consecutive words of a public-domain Latin text written before 1600, letters only, j->i, v->u.
+# Commitment: SHA-256(salt + "\n" + plaintext words joined by single spaces) = 04afa460cff325e858fa07b7d18b53402a3eb2fd4f32066aa75a6d4e84c13bab
+
+olfeeos ycheod qoeeeey dypchy ypchey qopeedy qokom
+dolshedy oty shcthy qokain orairody dy qoeey olkain oteedy cheol
+dain chekeedy lkchedy chol qokair tchotshey qoklaiin okedy qotchdain sheey qotchdy
+dar chocthey rain cthody ol chey chaiin chees qokaiin o okeedy chchky dar
+
+qokeedain ocphy chaiin chor cthor daiin sheey lolain shcthhy qotchdy chepchom
+ycheey cheey chody chaly chedy qokeedy ld
+okearcheol sheod shedy qotchor okeey ol chckhey lor chey qotal alchey lkair cheos
+lshedy qokedy teeody chedy lkeey ches chody qokal ain chor
+ytchor alold qol ockhedy otar sheol chom
+dary shcfhy qokeor sheedy qokeeo chedy daiin otaiin shckheol qoky qokaiin cheol kchod
+
+peey dchor alches aiin qokeeam tol ko sor opor sheor fain alchor sh cheodaiin cfheody qofchy
+okal otedam qoteedy qokedy chaiin shckhaiin shedy qoeey dair shekain cholkeedy
+ycheey chey oshsodaiin okeey qokaiin ycheey chedy qokomo dar cthal dol dar
+
+qoky qor odor otar olkedy r cho salfeedy ypchey qofchdain
+dar al shol cheody okol daiin otaldal kchody ckheo dy
+
+korary sokchy qoeey qokeey pshodody or
+daiin shedykain sho cthaiin or shol cheooky keody kor chor
+dal alkar sheckhal dair cheeoy chcthy chckhedy y kecheokeo lcheol kolkar
+
+psheeor chey deey opeedy oaiin cholchedy cho cthor qofeedy rarolchl
+ytchdy otchey qokedy choky qofaiin or shedy chol sheoly lchdy
+qoeedy choky shain oteedy shedy qokeey qokeedy or csedy okeeey qkeody cheody kor
+taros ol sheolkeal okaiin otedy okeeom
+
+doiin chkaiin aiil ssheey shedy qokeey fecheofeo cphor qopaiin chetchy
+ycheey okeeo ol oty chaiin chees ol
+ytaiin dy oty qokeeody qoteor oked o dalor otochor chy keesy
+yshey or aiin chor oly
+
+saiiin qo kchedy shedal daid chofy daiin cfhor
+dy lkar shedy
+tchdy dchol qokaiin chokeey qokshey ol
+tchotchor aiin aral lohor chshy cthor eeedy daldy qokain cheor
+otaiin cheey olkeeeary ol
+solkeedy chedy daiin chody qotchy
+
+ycheey sol chor aiin cheofy shol qokedy tchar ofain
+qokey daiin aiin qoky oraiin chor shedy
+tchoarorshy desey qokeedy ckhol al qokeol shain chol daiin sho al chaiim
+teey qofol ol otchedy
+sheody tar sh ctos cheeam
+okaiir cheody otchy shkain otchey larorol
+torshom cheor otaiin okaiin okeey
+dar shedy qokchy tchar ofeeo sar air chokar chor odaiin
+
+dshey s araiin ofedy lched
+toealchs cheeey qokeshdy dain okar daiin okeedy qotain chdy okaiin chfaidararal
+otal sheocthy qoteedy lor chey kcholchdar cthey chkaiin lcheam
+ol choty qokchdy qom
+okchdy otey ochey chy qokl sy sho cthal r qodain
+ykchy ykaiin olchedy qoty chedy cheody qokedy chdedy otcho chkalam
+s ykar ychey okeol odain al airody cthody qokeedy
+ytaiin odaiin daiin
+qokoror alshy shedy dar shedar choty cheey kchy olaiin okcheey cthochy
+sair sheol chey chokar daiin yteodain cheol qokar otaiin checkham
+sor daiin okal sor chey qeokehy qoeekain
+tedy oraiin qokedy oteey oraloly qotam
+or chckhhy shokchy shedy shol lchdal qoteeos ain saiin chedy qokar
+
+ychey qokeed chedy qopoeey olfaiin alfy keeeol choddal oteey
+qotchedar otedain aiin oraiin otoloaiin dar okedy
+dy otytchy qeedeey qokedar oteey dsheol tdol chy qokeey qolchedy
+ykeeody ar okar okeedey chokeeoky shedy darchedy
+
+yolkol chcfhey chedy qofy okain o ckheey saiin qofain olsheod sho da lchey lkam
+sor char ysheor aiin shey qokeeo ody shody lcheo shcthy dar ar
+olkal daiin ykeey she koaiin ol solkedy qotched
+qochol kchor ched qofeedy oraiin qokeeo choiin chcthy sheokeol olkeeam
+chhy shor lkeo lshees chedy qokshe raiin shydal daiin chcthdy cheolkary
+ysheed lshedy qokey cheey qokomo ol qoctaiin dal shey
+sheos ar shey qokchd qoaiin ycheey oraiiin shaiin chor yteedy or
+dcholdy dchy otar olaiin aiin adeeody lchey qokeedy or dyky qokar cthey schesy aiin
+
+dalfar otaiin chofeedy dar ar aiinog sol fcheey lchedy dshor
+cheey tar oky lshedy okar shtal shey
+
+qopedy cheocfhy ykoly s odain ykalokain oar feey fshedy ofain chepchy
+tchar okchal otais chtol qokaiin chekedy qolshey dal sal okain
+ytalchos as chty chody dsheey r chcthy dcheody shol oteod cheal
+otaldy shedy qokain cheeody rcheodal olkeey odain checkhy cheol sy
+
+poaiin or ain chor sheey qokairor chy shekain dol opol qofchdy qofol
+ydaraishy qoky dksheey dshor odar shedy qokedy dein chedy
+lkeeeody qolkain sho raiin qokol otal
+skaiin sheor cthal otain aiin okeey
+
+olfchy ralchl keedy qokeody daiin okshey sos otain cheal chody qopaiin ofeol
+shey ldar qokedy otaiin qokaiin
+qokain ytedy dy qoky qokor aiin ychdy kechodshey chy qokshey chtam
+ytor olkeedy
+
+or chedy qokcho raiin otain okeody qocfheedy shoypy qotar cheofy
+ykory cheo daly qorain chokshchy
+shedy lcheel choldy okedy s okal dol
+ykol cheody shedy qokshey chedy qoky lal ar cthol
+qokeey cheey chody chcthd loldam
+qokchedy cheor odal chor
+
+ykedy okal shedy qokam lam
+ykeeo rary ytees airaldy
+ykeedy tedy otchedy olkeey qoky qokaly qolkeedy
+qokeody oty otchedar cheety oly tol sheey ols oteey qodain okaiin cheody
+dair qokeeey olkain okaldy qotor olkain qoteedam
+
+py okeey shopy dy otar qokoldy chol opy lflcheol cheody qofey opeo
+qotain chefed dyky keeey kedy oiin
+teedal tchedy dair y qokain chotol tam ctha raiin chek
+dal sheey qokaiin cheey choeees chedy saiin otalkchy
+s alchky qockhey ykedaiin chedy orar okoiin
+
+d aiin ches chedar oiiin sheepy lchor cheodeeey
+ytees airaldy qokeoly lchees okeedy qofy qokeeodain qokaiin cheokchet
+dshedy qokair chkey sheor lol or kcheat checkhy
+daiin chey qotoky kaiiin chey otal okchor shey otor she kcheam
+
+shodaiin shor opedy ol otechd qopol qokeey chodaiin opchey shees
+daiin okeedy chr otal dy chol
+dy aiin or chedy qokeal sy okeeeo lkaiin oteey saiin ar aiin qokeedy qokol dy qotchy qokol ol shor otor chos shokar ofain shol
+tsheodar ydain chekeody keedy qeeedy qotchy dchedy raiin otain chckhdy qotchor
+sol otor chedy tarol okoeey daiin qolky qoty okaim
+saiin cthy qotey odor otol chody cheody qotsheod lchdy qokalchdy qotor chtal
+toaiin orar daiin ofaiin okal qotchdy ckcheey
+kar chodaiin qokal shckhy qotal ody qchar yty cckhhy chtaiin odaiin chokeeo
+ysaiin okoldy qokar ches otcheos cheal otoloty dy ykar
+ytshedy shedy chy chkeey chetar sheky salol cheer alol
+ska daiin oteedy ol sheokar alkaiin qoteey ykchedy dor chcthedam
+okal kchey ar ol qotedary taedaiin olchey qokod sh dy
+ysaiin dol okeol shey ykyka chey okshy oteedy qotaiin
+ytchoy okaiin sheekal koaiim
+
+yfar or cheeey ol podar qofaiin ofchol shedy chcfhol sheepy shy qofeedy chl foldy qodal shedy tcheo shey olfeey or
+ytal okeeol oteedy qocthy ol chol oky qokchain
+saraiir chodain daiin or oteol okeedy char otalod aiim
+
+dshy qotedy qofy qopar oky qodaiin chcfhhhy oparyly eedol
+qo okal dain otaiin okary
+tey qoty qotedy daiin chor cthol qokedy tor okain choty
+teeo dar al sheey ytor
+teedy doldaiin cthol chkeey cthl cheed qokeeol daiin oky kaolkar shy
+ds chol ol chey cheey chol
+ykol okary yochedy okedy cthedy
+
+pchedy okeeody qofedy shfain otaly fody shdo dshor chek cheodar
+oroiiin chey qokedy lokaiin ytchaly ol daiin chcthedy raiin qokedy daiin cheolkedam
+sotoiiin ycheedy qokedy qorain otaly okeey or aky oty
+
+ycheealkaiin shedy sheedy ycheedy lcheody tal eeedy qekeey opedy
+dain chey chaiin chtedytar okol dal dsheckhy qokeol chos otor sheor
+qoky qokaiin ol choeey oloro dam qotain otol tey qokeechy lkchey dain
+or aiin shes qotal oteeedy dar sheeoly okeedal chcthy lkeey qoky
+oteedy qokchy olkey qoky okoiin chekaly qotey
+
+tar olfedy qokal shor chor shedy os oteey lfar okedy
+daiin sheeey chlol qoty cheedy chcthy okaiin
+ykedy qodaiin chtodaiin sheod akar okal or
+tchalody shodshey chckhy daiin chom
+daiin ytchor chey ols oteed otoldy dchekcsdy cthal aiin qokol sheedy qokar
+oteedy dal otaiin dy tar daiin or shedam
+qokain chodaiin qolchdy qotedaiin opal qoty qotear cthor cheodain
+
+par daiin or ofain olfady ol faiin ofoiin chey qofeedy
+teeedy chkchol al chcthy lkeey chor sheeam
+y dcheol cholkeedy qotor saiin okeeol daly ol shey lkedy qokchdy cheo
+tcheol chees sheody dar okain oqoor oteey otal chckhhy dair sheeol deey
+dar aly cthhy cthy shedy dchar
+dchy lfar shody roiir daiin ctho solchedy lchedy qokey
+dshedy chedy olain cheey raiin cheeoldy shedain chey kor daiin
+dar lr otol chealy dar chol dain cheesy qokeshe qokar shochol cheo dalar
+
+saiin qetal chey chcthy
+s otedy ly shokar rtain chkaiin chedy ty
+
+ychey lsheedain shef aiin chcfheody qopalchedy daiin daror chodain cfhochy
+ysho lchedam ytolaiir sheokaiin shctham
+tchedy ychedaiin yteol eas shedy qol lkeey cthey qokchy qokedam
+
+pchedy chefedy cphdeecphy feeedal opeeor aiin chedaiin cheocfhy yfaiin olkeeoldy olchedy cphy
+shol keeol chey tedy qokeees qokiir shka
+ycheool lsheody orolkain ctho otedy lkedy qokeol shdydy cheor acheody dar chedar
+soy olkal aiiin chechol dal dolds chckhy s cheda ytor otaras airod chy
+olkeedy sain dain oeedy qokeedy ols akey shydal keeol chcthey chol
+ytchodaiin ychedar cthey dor okeshedy keeody kchdy qokeey loly tshedy chy lsheody qekchdy
+torchy keeaiin ol
+tolchedy okaiin qokedy ol oky dlod qoiiin char
+
+sod sheor yteeoey llory
+
+qofeey fas chotal tedaiin os opcheor opedy qofeeey qokeedy ofaiin dsho
+qoair qokeeo loraiin otoydy chedaiin dair yteedy oiin
+sotodan okeeor otedain ol or shan ckhar shol chey sho lkeedy qokeos otal
+ychor otkchedy otody otchy otchol cheol chear qos daiin qokeol
+ykeedy oloin ory kais or chedy sho l otchedy dar checthy qokeey
+odaiin octhy kor shey otain chey otair shochol daiin
+ykchdy qokain ary yteey qotain odain she
+saiin daiin chey r chey keeey das o aiin ykeeey lsheedy
+ykees amy osal okedy qokey dy chol qokeedy olkeol qoar oaan cheor odal
+qokeey rs akarar alshey dy qokain sheedy ytchdy
+ys daiin ykeos opeey qotal chckhdy lcheol sor araiin chey
+oteedy chol lchdy dary oteedy cheodaiin qokeol chy ky daiin cheky
+ykeey daiin chedky qotal okchd loeey
+s a orair shdy char qotchy cheorol qokeey chy
+dalkeeey dain oar chor saiin
+saiin olkair lodaly cheey ofchoda aiin okaeecheam
+qokain checkhy qodaiin otody or dal r alkeain olkain oteey skeey
+saltar or sheky chedy qoky tcheo shey dar qokam
+sotodan chol shem olkeeycthy qoeechy rain chol cheedy okey shol dam
+sodair okain chdy olkaiin choty tshodeesy qokchey ytar
+ykeeody okal shar shedy qolain chety ytchedy olor
+tshedar okal sheey
+teodaiin okedy qofeedy rol chedor chckhey aiin odeeeey
+ol chor otaiin ckheey olcheedar cheol otar sho raiin chey kody
+ykar ytaiin air olkeedy chor cheor chedy chty
+teody qokchyky qotody ysheey qoko
+
+dal chckhy ofeey lair okain oteeo or cholal chody
+qokal chdy ol korchy shodaiin aiin ckhey qokeey qotal ksho
+dy qokcho lchy okedor chlchd
+
+s darory qofalchey olfair sheey chcfhedy doiiin oteey
+shody dky dain o raraiin chetey kar
+taiin chey qoteedy qokchy raiin okar cthol chckhy cheor ycheod pol chor oly schy
+or chosory qokeedy sodar odal cheeir alkeey or ol
+tchedy shol al leeo cheol qokeedam
+
+ss cheky ldaly dair ypos
+ytasr chety kedy y oteody oty ls dal
+tsheokeedy qotol oekeam qokeedy qolchey chedy qofy tshod olkeol dar
+os otaiin shekeey cheo ltain oral sho ykchey keeor sol daraiin chor
+taiin qokal otaiin sho lshdy otey daiin qokedy
+tor olchdy otal qokoror ytchy dar oteeo
+
+yfain chedy olchedy chopar shedaiiin daiim
+oeesody qofeedy cthey okal ain cthor chct
+dar shey ofaiin chckhy okedy she kar dar choky
+okaiin ckhol ctheodody olshey dshdy qoteedy qokchedy otm
+
+yteoor air ypchedy qofaiir shedy cphor ror chey dam
+qokal olkeeey lchey kaiin she ol laiin chty okeey dal cheeol
+dainaldy qofaiin dar okain cheol aiin or aldar s aicky
+oty kchol s os alol kal s aral
+yokeeol otalaiin teody qom chedy qotor cheor ar
+ykeol otain shtaiin chey chcthy keeos lkeedam qolcheol dar olkain
+
+qotal fshdor qokol lkeey chool for xol feedeedy qokchkeey
+
+tockhy ofaiin chor cheol shaiin daiin qokeey qofaiin odal chaiin chey cheor
+toy okedy qotchy shcthy qokaiin qodair ytaiin shody rol
+raiin ckheeody sotchdaiin sheky okaiin
+oty qokchdy s otydy choiin chey otychey sheol kar chetedy
+tchody qokchy chedy ckhol olkal ch okeeedy shey qotcheam
+
+tar daiin shols ofain cheeor arody
+ydair oteeos okaiin qokedy dar cthor orain ykeol daiin chedy qokeey okeaiin cheedy
+sheoldy okeey dytedy otaiin ykair shey lol chyqo feey qotchy chal
+ykchol oloiir qokedy lchcthy keedy qokeeedy dkeey taiin chry shdy ofain okor chedaly
+
+dy okedor cheody qofain ol chol chefey
+ytodaiin shol oldy ol alalor sheeeky qokeody qotain ol otedy tocheo
+
+yqor daiin sheey ol choky yfeol yfeedy dal cphoo rar
+y cthar chekcheey
+dchoty olchedy qochodaiin okaiin cthar shckhey soiin cholkar sheckhy ldain
+
+qofedydy y ofchd ofair chey shey feeo
+
+feeo ral shokchy qefar olsheedy shcthy qokeedy
+tchy otedy dshoy qokaiin shedy lsheedy
+sair lkedar chor oky dchey
+tar sho rchr char okaly ol chka ykal dairo
+
+daiin chear opleey okeey sheol laiin qol chol dal qokain cher
+keey saly lkeedor chey
+tar qotchy chol chady sho dcheytain chey choty
+tshedy eecfhy qoty dain sheeky kaiin yotedy ched qokshedy
+
+saiin dain chain ypeeody chkedy dolo lol dairl
+tedy qokecho da chodam
+torshor shal lkeeey okaiin char or shedy chcthy cheor chockhy otedam
+taiky oteeey s otchey lkeeo lchear
+qotchor okedy ykedam odam
+tchain odain chdaiin sheody qokchy okchom
+yar sheey kedy lkar dy qokylddy otchod okeeos ykar
+
+fcheol dsechey chedy qodair sheofy ofeey dair qopal olchey qokeear chor
+sheey otain shecthy qoteeody chedy otam
+kan okad lchar ykaiin chal ss
+
+parair chocfhedy dam
+yteol qotal cheeody qokedy lseeey opeor ydaral shey
+ykair chdy dy tocthey qokeey rar shese dary qokedaim okaiin chees cham
+ykeeey okedy y oiiin cthey chkal kol chckhy sheor ol
+ykeeody qokal tchodar ytedy daiin otor oteey okchan chey qkhey cthy
+
+ychocfhy rchefy tedcheo keedy dsho kchy okar arl
+tedy qodaiin qokeeo l tcheor otol kchey qokeeor chky kedy okey dl
+tar oteey ylom
+sy scheol shy chedy odain oteodair cthedy sal sy daiin
+dar ar olcham
+yqokaly daiin oain qolky ckheol cheaiin okaiin sheey deeamshol cheol ol
+qokeey qodaiin sar oiin
+oty shedy chol qokeol okaiin cheockhy olshedy
+schety qotar shd lchdy qoteey or ol
+qokchedy otey oty qotol lchedy lkedy okeey sar aiin qotaiin sheeo ary shar
+tal oraiin okeedaky qokeey dchodaiin olar
+lsoraiin she aiin okaiin chckhy okedam
+s chdar chdy qotchar chedy cheky kaiin ain aim
+qokairor okeedey chey qokain cthodal cheor
+
+daor okain chopar shs okeedy rchey daiin
+s oees al dsho qol daiin sain oisham qokeeo cthar qokar
+olky daldal ldy qotar ykchhdy qoteeey qokeedy daror shdy qokchdy
+or chy chotchody chckhy y kaiin olkain
+dal kaiin aiin teey otaiin chedy okeey
+teedar shteody chedy keedy
+
+chocphey qofeedy qol shedy qofydy qokshey otal chkain opedy okalol qofeey cheey qody ofchy dairol dchaiin qolchey qoaiin sheey dchey chcfhey
+tchedy ldy qoteeody chky daiin
+
+ychees aiin or she dchodaiin dy qodaiin she ol oqotoiiin cphain
+okchey otar otchedey kolor sheor oees olcheees okchey tchedy s
+keey qoteees cheeeal chkear choraiin ochar chkey
+
+tody pofy dytchor shy shor ytodam
+qokol lcheey tchody chol
+taral cheeedaiin olkeedy lodar okar aiin chey qoky qoeeody okeey qokaly qoete okeey lteeal otar chdal otal shckhy
+ytody qotain
+sheody lchedy dain chdy kas opeey shear okeeol shody dain
+tar okaiin cheol daiin sheom olkchokeedy shedaiin
+sa otedy dchd ypol ky olkaiin okain cham
+
+scheos amd rchr aiin opalr dy otchdy qoeol opiiin chol
+ykeey qotedy
+tam qotar chykey kaiin chckhy kshd lchedy lshedy dchar okcho kan oltchey
+ykolody qoor odaiin ochaly qokedy tchedy otol lkar ykeey
+shedy r qol shedy ldaly qokal kodshey qotol chan chody cheos
+daiin
+daly chy qol okeal qokchol kcheeam
+tchaly r dar ocheodaiin ykol daisin olchor sheol sheo
+
+dy opeeen cheefy ypeol chy laldan chedy y qotaiin yraiin
+tchedy chedy qokchy okey otal
+y chls ydain sheey chdo ldy ckho okeeey kaiin shedal
+dy keos olchedy shd daiin ykeeochody saiidy lohor chey
+
+tchedy cheefy qotody qocphol cheody
+oair orsheoldy okeedy qokaiin aldydy dar chtol qotol
+oteeody
+dy chol qokeedy eeey lkeeody ky
+yksho cheol chedy okeodain ckey qoky
+tco cthy sheol eeedy qokain dy chody olcheey ksheodam
+damo kshar cheol dytshedy kar chey qokeedy otcho raiin cheedy cheodl okom
+shey olkair tos al choraiim
+
+lpal dalal chodo fos yfal
+daiin qokeey qoky sheol chor opaiin ochey chedal chekar olsheey ldy
+shod aiiin cthdaoto qotain yty shekain okchhy qokaiin okeol qokchy chotcheytchol otoiin ar dchdam
+ylaiin okeey sheol chetain chor aiin otal okeor chey
+tchor al oteedy chol daiin okshey olteody lshey cheky otol cholal
+kaiin shdy otey qoty
+olkeedy deey ody ar
+
+paiin chaiind cheody shedy chfor ofar shedar chey opol
+sain chor chsy lcheedy qol
+s olotchedy qokeechy ltedy yksho chody lkchedy otal qoky
+taiin daiin aindar chey taiin cheaikhy oraiiin
+
+ykair opeedy shedy shey dary qolfchy chokeey chees qofaiin
+ykeey lcheedy qokl shedy shey qokaiin chees
+daiin chs odar otaiin shey
+s sham
+
+qofey dan qofal sor olor chcfhy lol lor shar okhar s chdy qokeey keodam
+okeol feol chey or ol cha lkain ytchedy
+otchol cholkeeey oteedy shedy choty shee cheetar chol ol okeeey
+qotar cheeal okshy qokeedy qotchol oteey yky korary otain okchar
+okey qocky sheshy otar qol sheedy shey daldalol dkain olkaiin
+qotain otaiin chol s qtchedy dy dar chor or oiir otar
+daly qotcho lain shody kor chey sheedain sheos or daiin cheeodam
+daiin ycheeodain ol chol kard chor qolchey dshedy qokeey qotomody chedy
+
+dy olkeechey dar
+daiin cheor cheoy lchedy kchor cheeor
+qokeey okol okarol sory
+chedol al oteedy ol chdar sheedy dar choky
+shol otar dala qokar
+dal kar shy ol cthy shedy shear
+qotedy qotol olor ollain chod qotals oteey lkaiin qoky sheedy odor
+qopain dshor or shody ol chdy cheo lkaiin
+qoky kain cthoor okaiin d
+qokain ol chol
+ykedy qol chekar sheo
+okeedy qoky chckhy tar okaiin qotody okaiin okeeam
+qotain cheor oko chokaiin okar shecthy otchedy lkedy qotol choky cseeky
+
+par cholkched cho
+teey deedar cheodain ykchdy otchy qotchor chdar cheos aikhy chaly qotar oteey
+ykaiin dair chedy kedarxy qor char cthy otchor yteeey qokedy ldyr
+qokeedy shey olchy oldaiin okeedy qoky qokeey otal l
+dy cthodal aldy keeey
+ykal daiin okal chear okchdal chedaiin otain
+tolain cheorol otchedy chal chor os shedy keeedy
+oleedy ol chalor she keey qotchy cheedam
+otar shedal chckhy qokeedy qokg or chedy kcheol s oly otchy
+qotod qokain cheky okal shecthy sheedy kooiin otchy qoteedy
+yshedy dcheodaiin shedy qockho oteedy teody qoteeddy rol oldar or olor alky
+
+shey cheedy qopeody qofain dcheey qol daiin qokain sholar y qokcheor yfedy
+qotaiin otaiin okedy s chol keeodal sar ychey rorol do kchsy
+oteey roiin olkeey oiiin chedo sholkair shedy sheeky sol qokaiin
+
+dol chol shedy shal folfar ofain chofchy qchor otcheedaiin
+okcheody qoky shekaiin
+oys aiin cheedar ched ycheeor okedam
+ytedy okees otaiiin o cheol olcheky qol keeodal qotain aiin okeody
+ol shee aiinal dar ctheody qokol solchey ol cheedy dlocta
+par oraro ar ykeeody otedy qocthey
+
+podal oain okeedy shshes shain chol daiin olaiin
+ytaiin shey shedy cheo cthodaiin
+qoky olshedy chckhor daiin cheol chedy cthy qokaiin ctheam
+qotain ol chom
+ycheey qokeedy orey qodaiin ckhy sheor chedyl dar ar daiin om
+or aiin chey qotey kchol tshol chedy
+shey qokar chaiin olockhy
+
+opeey qodal chfodal epsees chefody qokain
+cthol okal chdy shor choy otain sholam
+oteeoaly lor olkeedy shodal shokcheey lchedy
+daiin otar aiin chokchy lol or qokedy cholols chokchaiin ol ychol
+yaiir ar ees ody
+sar cheeody chs cheoltain
+
+qotedy dol okeeey qotor oldeey qol qodaiin choar cphol feor chor okaly
+ykal okey qotey s okshdy okaiin chokchy qokar o
+qofain aiin yky qoky qotar sheol shey dain yl lshedy
+tchoar dair cseeky qokain cheoar okeor chedy otaly qotaim
+tcheody okeedy qokal cthy qokeeo rcheey qofeog
+qolkeedy qofeeedy otal oteeody otar otchol kshoy chal cheol aiin or chedy
+otdal dar ched dakan chcthey
+tar ol d akaiin daiin shor chor oeeeody otedy lchey chy
+dcheedy dor al sodal sheor okol cheor cho qokedam
+ytchos chdy qekeeey chal ody qokas chedy qokchod al otedy ol cthcthey
+
+ykeo chedy qotchdy otol eeol chopor oroly raiin ockhor araiin
+
+otchey ofal daiin ckhor aiin ofeol rshedy dcthody qokar
+qol lkaiin choteol cthey olkeey qokeey qotoeey o teol
+toshey ol cho
+feedy okeeor cholor shedy kaiin ol feedy okchy okaiin ykeey
+daiin daldy or sheor daiin chdy qokokil chdy s oqo al s aiir
+saiin sheedy qokeeody s chyky qotedar shedy shey solaiin chedam
+
+saldal chcth cheody qokeam
+tshod checkhy solkedy
+qotched n char oeoar qotal
+ytchdy sshedy chkaiin ochedy lkeedy cthey okar air
+saiin cheor shy chodaiin shckhdy chor otaiin cheedy qetal otar qotam
+tchedy lshedy qokain shedy qokeey r ydor ychair chy
+
+ypcheey lfeedy qofor cheor aldy ol okeor oteey s
+oees aiiin qotain sheolkeey
+sheaiin chedy qokchol chedy sal daiin opaiin
+qokar aldy lshedy qokar sho ar sheody cheo ytol choky daiim
+
+sheey shckhy qokeedy shee r chckhdy sheo dlocpa faiin daiin cheol cheor
+saiin char qokeedy qoky qokaiim dsheckhy qofy
+dokechy oishy olkedam chekedy chaiin okcheol daiin saiin okal ksheol dm
+qokeol ol qofeey daiidy roiry lshedy dal otedy qokaiin chty okedy
+
+shey dy qofchdy chedy ol qofeody
+saiin ysheedy qokain otain chy opy dar chor shckhy
+dain cheesy shdy otol oteody
+qokshdy chedy
+saiin dsheey ytain y tos ar daiin chary okchd daiin
+yches chedy or qoy qorchedy lkeeey otchor
+lol qotor ol chor or oteey olchedy okchor
+
+shy daiin otor foldy opeodl lshedy qokeedy qol raiin ol
+dar okain olkeedy dchey qokal shody qoekaiin shey
+olkeey qoltedy dar oteey
+
+olkeey qcphey qopchedy shfol peey feedy chdy cheody qofeedar aiy ofal
+ssheckhy qokchdy chol sheol qokear dair otan daiin
+ydaiin or aiin okal chcthy checthy otlaiin dor saiin qokey
+daiin chos al shor chol daiin otaiin chckhaiin daiin okeor
+dar al checthy ol qoky olcheear chomqol chol daiin
+ykaiin
+
+ysheor okaiin lpsholy lkchedy okeor chedar opedy dl sheo ol qol shoky qopy ypchy
+daiin oraiin choty qokeey sheey lchey dain ol daiim
+otey sshey chedy qoky chdlcty oty ykor olkedy dain cthols sheedm
+shey ysheees shedy okar olor okaly qokol kchedy
+yekedy keor olaiin chedy chey dalol chor okol qokeor orkchdy dykaiin
+teedy kcheor arody checkhed chedy okechedy chdal dm
+kshody soy qotain sheey qokeeos aiiin
+keol sheo ldy okchdy chedy qokeeey cheody qokair okeal
+saim
+daiin chey chedy okol
+
+peo peeo dy yshoain daiin
+ykeeochody cheor cho loiiin daiin dtshol okaiin shey qokeor sheedy
+chckhaly sheey qotod oko rcheky otal qo d ychey cheol
+
+sor daiin opcheol shecthy shes aree dy fedy kaiin aiin otchey qokedy opeey sal doiin
+dchsy chedy raiin chs ypeey qokeey okar okshy qoiiin qoeeor
+
+qotor okain opeol schey qofeey pshor cphor chdal ety chey sheeo
+qoeeeety okaiin chos otedy sheckhy
+
+pcheos sheear cheedy soiin sal shy ofeedy ralky
+karal lotar y yteey ched qokaiin cho lkeey raiin
+qoeeey tchor olkaiin cheey chokain chal qoeeam
+dcheol chey om ochy
+solor ysheor cheedy qochol
+ykeey qokeedy qotchdar shey qolaiin oral dar chody dor qokeod
+
+dold qopy tolsheol shoo eees sheod choldy talor alkey
+dy olol shedy qoty sheol cheey otar oldy ltaiin chor aiin ychdy
+s aiiin shockhy qoky ol
+tochso cthol chaiin oeedy dlsshom
+
+daiin dary okeey ol sain ofaiin choek lfaiir chy cphor cheodam
+ychedy oteal cholal shaiin olchey shey chedy otcheam okol qokaiin
+
+s aiiin cthy qofaldy dcheeokeody ofedy
+ykchdar otedy s or
+dan ody yteol dar chey otchol qokedy qoteey okalody cheo ckhey
+qotos chol chodaiin shd orchey qokees qokeeor cheeky qokaim
+shedy qockhey sheol sair shedy qoty cheey chdy dol dal chor chodr chedy
+ykaky qotar okchal olky qokeeol sain ol kaiin
+qodeedam qoekol chey s otal chol ytchy okecheey daiin sal oteey
+
+por opchdy chedy opar an ody
+otaiin okeedy dain cheeedaiin
+taiin cthedy qkholdy otaky chol chodaiin ar alol chckhal chol olkeeey qoaiin or ol
+deeal qokaiin ches shey dain ctho dsheoy
+
+yshey qofedy yfeedy qokeedy dain oleesey qofaiin opey qokaiin
+dol ofeody oteol ocho
+ol cheal
+ydm chey cthaiin chol dsheey ykchn chochor alchor oeeady chedy om
+
+qopain chedy qokol checfhy cheal cheol opain shofchy opocfey csedy dol kal
+s air odaiir otol chey lcheo dain charaiin shedy lchedy orair qokeedy otaiin aiin yteedy oteedchey oldy qokoiin chtchy
+dar fain lchedy qokor olkeeody ldy qokor oka ckhy chodaiin aiinog daiin
+
+qokaiir qofeedy chedy qokaiin okalchedy yol cheedy qopchor sheal
+qol chy qokedy keey qokaiin otol oky olshdy chcthody kar
+okcheody dalol okal daiin cho shedy otar chckhy okaiin aiiin al char
+tchor shey cheor ar ol dolchl sham daiin aiin
+shodaiin sheeol qoeey sar cheol losaiin y kaiin
+daiin ytedar okain chcthdy qokaiin chor shor tshy or chol dal dcho dar al
+sair shod otchdy shckhy okod oteos daly pshaly ral okeeo okaiin
+tos otar ytchey otam
+cher aiin chckhdy ol eosaiin okeedy oteol o koiim
+ykeedy chdal chkas chocty shoctham
+sy dchey qoted chedy lchedy
+oteeody chaiin sheo lol cheoldy qotor ol lfchdy ol sheedy cheeo shedy lkaiin
+otar od checkhy fcheals airol shkeedy kam
+dy okchor shey qokor okeeey lkeedy shee keey chtaldy qokaiim
+qokeol chor oltar ochedain qokaiin okchey daiin yteeol
+dal koldy daiin or ofey koldy dshedy daiin qokey dar chedaiin
+yfy qokshey qotedy otchedy okeedy
+tsheeor chey dar shor cholkeedy shtshy okeedy qol chey cthaiim
+chol daiin cheodeeey qokol ral dal cthedy
+saiindam olkeeody qokeedy ldaiin shedy qokcho raral
+teeol chokor okain chey qokeear ar olchedy olshedy
+
+ypeeor oeesm araroy seedy qoepal chs ofeedy qokeedy chdal chckhy
+dain cheeaiin oykshy char tcho okedy qoky ol eair aiin shetey dain chol
+ykcho chctho chol otain chcfhy tolor
+ty otar archeey odaiin shedy qodaiin doiin chairal dain otor shody
+
+feeol cheeteey lpedy kechey dlkal chorol chol shody lpaiin choroiin ypal shar yteodam
+daiin an otaiin otol chckhy okaiin qoeey dy cheol chey shol sain
+
+dd qokal ofar otaiin okain otshealkar cheody ofaiin okal qoeedy cham
+sar aldy tolchory yka qokeedy oky dain olcheedy shedy
+ydaiin dary qokedy tchody chody oteol cheodal shkakeedy qokain chckhaiim
+
+taiin dar cheky lchedy lklcheol yfchn okeal ofal eair oteey qofey
+sheol keedain chcthedy
+qokeey soeeol saiin

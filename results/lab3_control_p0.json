@@ -1,0 +1,14 @@
+{
+ "steps": 80000,
+ "rows": [],
+ "controls": [
+  {
+   "lang": "Latin (Isidore, enciphered with the chapter 15 cipher)",
+   "coverage_B": 0.13615903975993998,
+   "unknown_share": 0.20045585412667946,
+   "sample": "NISI s e t SINE u m e t i s d i t e e s i t u QUOT e s t t r r a i n u l t i n QUAS e n t s e s s c i a e u e n a SUNT u r m i e r e s a t e m n a s t r i o m n m e r e s p i n o e m d e s d i e t a n t u i m d i e n a t e t e a s t ERIT u s QUOS e t t e r i i s ARIDA e s i n IUSSI l a t i",
+   "truth": ""
+  }
+ ],
+ "latin_plain_coverage": 0.5427
+}

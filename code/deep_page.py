@@ -6,7 +6,6 @@ import deep_notes as DN
 HERB_POOL = [
  'كتاب ديسقوريدس «المادة الطبية» (القرن الأول) وصف نحو ستمئة نبتة، وتُرجم إلى العربية في بغداد في القرن التاسع ثم نُقّح في قرطبة في القرن العاشر، فصار أساس كتب الأعشاب في الشرق والغرب.',
  'كتاب «الأعشاب» المنسوب إلى أبوليوس (القرن الرابع) نُسخ مصوّراً ألف سنة، وكان كل رسام ينسخ رسم من قبله لا النبتة نفسها، فابتعدت الرسوم عن أصلها حتى صار كثير منها لا يُعرف. وهذا أحد أسباب صعوبة تحديد نباتات فوينيتش.',
- 'كتاب «سيركا إنستانس» من مدرسة سالرنو (القرن الثاني عشر) رتّب نحو ثلاثمئة دواء مفرد أبجدياً، وذكر لكل دواء طبعه ودرجته ومنافعه، وهو من أقرب الكتب إلى ما يُتوقع في مدخل نبتة.',
  '«أعشاب كرارة» المرسومة في بادوفا نحو 1390 إلى 1404 ترجمة إيطالية لكتاب عربي لابن سرابيون، وفيها رسوم نباتات طبيعية دقيقة. فهي من المكان والزمان نفسيهما تقريباً لرق فوينيتش، وتُظهر أن الرسم الطبيعي كان ممكناً يومها.',
  'في كتب الأعشاب الوسيطة يُرسم الجذر كبيراً في الغالب، لأن الجذر هو الدواء في نباتات كثيرة، ويُرسم الساق والورق والزهر بطريقة تخطيطية تجمع النبتة في صورة واحدة.',
  'مخطط دير القديس غال (القرن التاسع) فيه حديقة أعشاب طبية بأسمائها، وكانت حدائق الأديرة صيدليات حية يزرع فيها الرهبان ما يحتاجونه للعلاج.',
@@ -289,8 +288,7 @@ def deep_page(p, f, I, title_ar, lev=0):
         hyp = hyp[:1]
     if lev >= 4:
         svg = ''
-    pm = (f'<div class="dmap"><h4>خريطة الفقرات</h4>{svg}<p class="cap">طول كل فقرة بعدد كلماتها. وعلى اليسار دورها المتوقع لو كانت الصفحة مدخلاً في كتاب من نوع قسمها، وهو تخمين لا قراءة.</p></div>'
-          if svg and I in ('H', 'P', 'S') else (f'<div class="dmap"><h4>خريطة الفقرات</h4>{svg}</div>' if svg else ''))
+    pm = f'<div class="dmap"><h4>خريطة الفقرات</h4>{svg}</div>' if svg else ''
     strip = ''
     fr = FREE.get(f + '#c', 0)
     pg = F2P.get(f, (None,))[0]
@@ -302,7 +300,7 @@ def deep_page(p, f, I, title_ar, lev=0):
     tw = top_words_chart(f, I) if lev < 1 else ''
     mid = (f'<div class="row2"><div class="c50">{tw}</div><div class="c50">{ctx_html}</div></div>' if tw else ctx_html)
     return (f'<section class="fp pc s{I}" data-f="{E(f)}#c">{corners}{band(f, I, "قراءة موسّعة: " + E(title_ar))}<div class="deep">'
-            f'<h3>ماذا أراد الكاتب هنا؟</h3>{"".join(f"<p>{x}</p>" for x in hyp)}{evidence_html(p, f, I)}{pm}{mid}'
+            f'<h3>ما الذي ترجّحه الأدلة هنا؟</h3>{"".join(f"<p>{x}</p>" for x in hyp)}{evidence_html(p, f, I)}{pm}{mid}'
             + (anatomy(f, I) if lev < 2 else '')
             + (first_line_gloss(f) if lev < 3 else '')
             + (compare_nearest(f, I) if lev < 1 else '')
@@ -351,9 +349,9 @@ def first_line_gloss(f):
     if not first:
         return ''
     rows = ''.join(f'<tr><td>{ev(w)}</td><td dir="ltr">{E(LEXA.get(w, ("", ""))[0])}</td><td>{E(LEXA.get(w, ("", ""))[1]) or "عام"}</td></tr>' for w in first[:9])
-    return (f'<h4>السطر الأول بلغة المخطوطة المستنبطة</h4><table class="dtab gl1"><tr><th>الكلمة</th><th>بادئة - جذر - لاحقة</th><th>حقل الجذر</th></tr>{rows}</table>'
-            '<p class="cap">التحليل والحقول من «اللغة المستنبطة» في الفصل 16: الحقل هو القسم الذي يكثر فيه الجذر، لا معنى مترجم.</p>')
-_STR = {3: ('قوي', 'st3'), 2: ('متوسط', 'st2'), 1: ('ضعيف', 'st1')}
+    return (f'<h4>السطر الأول محللاً ببنية الكلمة</h4><table class="dtab gl1"><tr><th>الكلمة</th><th>بادئة - جذر - لاحقة</th><th>حقل الجذر</th></tr>{rows}</table>'
+            '<p class="cap">التحليل والحقول من بنية الكلمات المستنبطة في الفصل 16: الحقل هو القسم الذي يكثر فيه الجذر، لا معنى مترجم.</p>')
+_STR = {3: ('قوي ومستقل', 'st3'), 2: ('داعم', 'st2'), 1: ('ضعيف', 'st1')}
 def evidence(p, f, I):
     """The reasons behind the page's reading, each with its strength."""
     ev_ = []
@@ -366,7 +364,7 @@ def evidence(p, f, I):
     if n >= 20 and c:
         own = c.get(_FIELD_OF_SEC.get(I, ''), 0) / n
         top, tv = c.most_common(1)[0]
-        st = 3 if own >= 0.25 else 2 if own >= 0.12 else 1
+        st = 2 if own >= 0.12 else 1          # derived from the section itself: it can support, never prove
         ev_.append((st, 'الجذور', f'{100 * own:.0f}% من كلمات الصفحة جذورها من «حقل {_FIELD_OF_SEC.get(I, "")}»، أي من الجذور التي تكثر في هذا القسم'
                     + (f'، وأكثر الحقول فيها «{top}» ({100 * tv / n:.0f}%).' if top != _FIELD_OF_SEC.get(I, '') else '.')))
     ls = _LS.get(f, {})
@@ -395,7 +393,8 @@ def evidence_html(p, f, I, compact=False):
         return f'<div class="sn evs"><h4>على ماذا تقوم القراءة؟</h4><ul>{items}</ul></div>'
     rows = ''.join(f'<tr><td><b>{E(k)}</b></td><td>{t}</td><td><span class="stg {_STR[s][1]}">{_STR[s][0]}</span></td></tr>' for s, k, t in ev_)
     n3 = sum(1 for s, _, _ in ev_ if s == 3); n2 = sum(1 for s, _, _ in ev_ if s == 2)
-    verdict = ('القراءة مبنية على دليلين قويين أو أكثر، فهي الأرجح.' if n3 >= 2 else
-               'القراءة مرجّحة: فيها دليل قوي تسنده أدلة أضعف.' if n3 == 1 else 'القراءة احتمال معقول لا أكثر: أدلتها متوسطة أو ضعيفة.')
+    verdict = ('نوع الصفحة ثابت بدليلين مستقلين عن النص (الرسم واسم الشهر)، وما سواهما يدعمهما.' if n3 >= 2 else
+               'نوع الصفحة ثابت بدليل مستقل عن النص هو الرسم، والأدلة الداعمة مأخوذة من النص نفسه فهي تسنده ولا تثبته وحدها.' if n3 == 1 else
+               'لا دليل مستقلاً عن النص هنا، فالقراءة احتمال لا أكثر.')
     return (f'<h4>لماذا نقول هذا؟ الأدلة وقوتها</h4><table class="dtab evt"><tr><th>الدليل</th><th>ما يقوله</th><th>قوته</th></tr>{rows}</table>'
             f'<p class="evv">{verdict}</p>')
