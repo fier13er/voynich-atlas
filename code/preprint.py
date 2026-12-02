@@ -11,7 +11,7 @@ BL, CH, ZLT = L('blind.json'), L('challenge.json'), L('tests3_zl.json')
 L3C, L3C0, L3P = L('lab3_control.json'), L('lab3_control_p0.json'), L('lab3_diag.json')
 L3 = L('lab3_voynich.json').get('rows', []) + L('lab3_voynich2.json').get('rows', []) + L('lab3_voynich3.json').get('rows', [])
 PMt, PFT, PHL, COL, DGN, ANC, REC = L('plant_match.json'), L('plant_family_test.json'), L('pharma_link.json'), L('colours.json'), L('diagram_numbers.json'), L('anchors.json'), L('plant_recode.json')
-INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json'); CMP = L('composite.json'); ZBA = L('zodiac_bath.json'); AN2 = L('anchors2.json'); SGL = L('singulion.json')
+INK = L('ink_offset.json'); ZLL = L('zodiac_labels.json'); PUT = L('plant_use_test.json'); CMP = L('composite.json'); ZBA = L('zodiac_bath.json'); AN2 = L('anchors2.json'); SGL = L('singulion.json'); SSC = L('sinhala_section_check.json')
 _PP = {}; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plant_prefs.py'), encoding='utf-8').read(), _PP)
 from collections import Counter as _C
 _pc = _C(v['conf'] for v in _PP['PREF'].values()); _rel = _C(v['rel'] for v in _PP['PREF'].values() if v['conf'])
@@ -161,6 +161,12 @@ scribe in {pct(SGL['all']['conjugate']['same_language'])} of {SGL['all']['conjug
 vs {SGL['all']['neighbours']['similarity']:.3f} (p = {SGL['all']['p_conj_greater']:.3f}), and in the herbal section {SGL['H']['conjugate']['similarity']:.3f} vs {SGL['H']['neighbours']['similarity']:.3f} (p = {SGL['H']['p_conj_greater']:.4f}). Against neighbours
 of the same language and scribe the difference vanishes overall (p = {SGL['vs_same_hand_neighbours']['p_conj_greater']:.2f}) and stays weak in the herbal (p = {SGL['vs_same_hand_neighbours_H']['p_conj_greater']:.2f}).
 The bifolium is a unit of scribe and language, as the singulion model expects; consecutive writing of its leaves is not shown.</p>
+
+<p><b>A claimed decipherment re-tested.</b> The Elu-Sinhala proposal (Basra 2026, V7) reports that 45 of the 50 most frequent decoded words
+prefer a section (p &lt; 0.001) and that its preparation-state markers fall 80% in the balneological and recipe sections. A word-for-word
+decoding cannot change how words are distributed over sections, so we ran the same test on the undecoded EVA words: {SSC['top50_p001']} of 50
+(p &lt; 0.001) and {SSC['top50_p05']} of 50 (p &lt; 0.05); the EVA family ending in -edy falls {pct(SSC['edy_family']['share_balneo_recipe'])} in those two sections and
+{pct(SSC['edy_family']['share_herbal'])} in the herbal. The clustering is a property of Voynich vocabulary (Currier's language B), not evidence for any reading.</p>
 
 <h2>8. Power of the negative results</h2>
 {table(['Test', 'Observed p', 'Smallest effect detected in 90%'], [['Families share words (literature proposals)', f"{pw['P1_observed_p']:.2f}", pct(pw['P1_families']['smallest_90']) + ' of words'],

@@ -160,7 +160,7 @@ NBR['lines'] = dict(T4['line_test']['voynich'])     # one measure for the manusc
 def _cnt(n, sing, plur):
     r = n % 100
     return f'{n} ' + (plur if 3 <= r <= 10 else sing)
-ZLL = _load('zodiac_labels.json'); SGL = _load('singulion.json'); PUT = _load('plant_use_test.json'); CMP = _load('composite.json'); ZBA = _load('zodiac_bath.json'); AN2 = _load('anchors2.json')
+ZLL = _load('zodiac_labels.json'); SSC = _load('sinhala_section_check.json'); SGL = _load('singulion.json'); PUT = _load('plant_use_test.json'); CMP = _load('composite.json'); ZBA = _load('zodiac_bath.json'); AN2 = _load('anchors2.json')
 PP = {}
 exec(open(os.path.join(HERE, 'plant_prefs.py'), encoding='utf-8').read(), PP)
 POLD = {}
@@ -707,7 +707,16 @@ ch12 = chap(12, 'ادعاءات الحل في 2025 و2026 تحت المجهر', 
 <li>هل القاموس من لغة ذلك العصر، أم من اللغة الحديثة؟</li>
 <li>هل راجعها مختصون مستقلون ونُشرت في مجلة محكّمة؟</li>
 </ol>
-{note('<b>الخطوة التالية:</b> نشر صاحب الحل السنهالي قاموسه المفكوك كاملاً (4,591 مدخلاً) ملفاً مرفقاً على Zenodo. بهذا القاموس يمكن تطبيق الاختبار أعلاه مباشرة: نحوّل نصنا المزيف بقواعده ونقيس نسبة الكلمات «القابلة للشرح». لم يُجرَ هذا الاختبار في هذا الكتاب: القاموس منشور ملفاً بصيغة TSV في سجل صاحب الحل على موقع Zenodo، ومستودعه على GitHub لم يعد متاحاً للعامة. وفي حزمة البرامج برنامج جاهز (sinhala_test.py) يُجري الاختبار كاملاً بمجرد وضع ملف القاموس في مجلد البيانات: يطبّق المعجم على النصف الذي لم يُبنَ عليه، وعلى النص المزيف، وعلى النص بكلمات مخلوطة، ويقارن. وقد طبّقنا فكرته العامة على نطاق أوسع في الفصل 14: مفاتيح ولغات كثيرة تُجرَّب على النص المزيف وعلى المخطوطة معاً.')}
+<h3>اختبرنا أحد براهين الحل السنهالي</h3>
+<p>نشر كاميلديب سينغ باسرا الإصدار السابع من حله في مايو 2026. ومن أقوى براهينه «التجمع الدلالي»: إن الكلمات المفكوكة تتجمع في الأقسام كما يتوقع كتاب أدوية، فـ45 من أكثر 50 كلمة مفكوكة تفضّل قسماً بعينه تفضيلاً قوياً (p أقل من 0.001)، وعلامات حالة التحضير التي يقرؤها keda وteda وmeda وleda وpeda تقع 80% منها في قسمي الحمّامات والوصفات و10% فقط في قسم النبات.</p>
+<p>لكن فكّاً يقابل كل كلمة بكلمة لا يغيّر توزيع الكلمات على الأقسام، فإن كان التجمع موجوداً في الكلمات المفكوكة فهو موجود قبل الفك. فأعدنا اختباره نفسه على كلمات EVA كما هي، بالأقسام الخمسة نفسها والتوقع المتناسب مع حجمها نفسه:</p>
+{table(['', 'الكلمات المفكوكة (بحسب الحل)', 'كلمات EVA بلا فك (اختبارنا)'], [
+ ['من أكثر 50 كلمة، تفضّل قسماً بعينه (p أقل من 0.001)', '45', str(SSC['top50_p001'])],
+ ['ومنها عند p أقل من 0.05', '47', str(SSC['top50_p05'])],
+ ['علامات «الحالة» (عائلة الكلمات المنتهية بـ edy في EVA): في الحمّامات والوصفات', '80%', f"{100 * SSC['edy_family']['share_balneo_recipe']:.0f}% (والمتوقع بالحجم {100 * SSC['edy_family']['expected_balneo_recipe']:.0f}%)"],
+ ['والعائلة نفسها في قسم النبات', '10%', f"{100 * SSC['edy_family']['share_herbal']:.0f}%"]], 'small')}
+<p>الأرقام شبه متطابقة. فهذا البرهان صفة في مفردات فوينيتش نفسها، تعرفها الأبحاث منذ كاري: كلمات «اللغة B» مثل shedy وqokeedy تكثر في الحمّامات والوصفات (الفصلان 11 و15). ولا يشهد هذا البرهان لأي قراءة بعينها، سنهالية أو غيرها، لأن أي فك آخر يقابل كلمة بكلمة سيحصل على الأرقام نفسها. وصاحب الحل نفسه يذكر أن 11% فقط من قراءاته موجودة في القواميس، وأن 38% منها مستنتجة من السياق.</p>
+{note('<b>ما بقي:</b> الاختبار الأقوى أن يُطبَّق مفكِّكه على نصنا المزيف (الفصل 14) ونقيس كم كلمة «يشرحها». قاموسه الكامل في ملف الإصدار الكبير (184 ميغابايت) على Zenodo، ومستودعه على GitHub غير متاح للعامة. وفي حزمة البرامج برنامج جاهز (sinhala_test.py) يُجري الاختبار بمجرد وضع القاموس في مجلد البيانات، وبرنامج الاختبار السابق (sinhala_section_check.py).')}
 ''', further=[
  '<b>هاور وكوندراك (2016):</b> البحث الذي اقترح «العبرية المخلوطة الحروف»، في مجلة TACL، وفيه طريقة فك الكلمات المخلوطة التي اختبرناها في الفصل 11.',
  '<b>تيم وشينر (2019):</b> فرضية «النسخ والتعديل» في Cryptologia: كيف يمكن لنص بلا معنى أن يشبه فوينيتش في كثير من خصائصه.',
@@ -1253,7 +1262,7 @@ REFS = [('تاريخ المخطوطة ووصفها', [
   "Greshko, M. A. (2025). The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript-like ciphertext. Cryptologia. https://doi.org/10.1080/01611194.2025.2566408",
   "Zandbergen, R. (n.d.). Labels in the Voynich MS. https://voynich.nu/extra/labels.html (accessed 1 December 2026)"]),
  ('ادعاءات 2025 و2026 (الفصل 12)', [
-  "Elu-Sinhala candidate decipherment (2026). Zenodo. https://zenodo.org/records/18609733 and https://zenodo.org/records/20198001",
+  "Basra, K. S. (2026). A candidate decipherment of the Voynich Manuscript: evidence for a spoken Elu-Sinhala pharmaceutical register (V7, 15 May 2026). Zenodo. https://doi.org/10.5281/zenodo.20198001",
   "Syriac pharmaceutical dispensatory (2026). Zenodo. https://zenodo.org/records/19583306",
   "Compendium of Alchemy, OI-2026 Protocol (2026). Zenodo. https://zenodo.org/records/20253105",
   "Voynich f99r: Italian anagrams (2026). Zenodo. https://zenodo.org/records/20109175"]),

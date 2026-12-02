@@ -130,3 +130,16 @@ The challenge plaintext, its salt and the key of the expert atlas are not in thi
 - `code/zodiac_bath.py`: do labels of the barrel signs occur in the text of the bathing section more than labels of the other signs?
 - `code/anchors2.py`: one glyph-to-letter key fitted on half of the pages with preferred identifications, tested on the other half against
   names permuted among pages (Latin and Italian names, any word of the page).
+
+## Leaf order, gradual change, and a published decipherment re-tested (round 9)
+- `code/singulion.py`: Layfield & Davis's single-leaf (singulion) model. Do the two leaves of one bifolium share language, scribe and
+  vocabulary more than leaves that are only neighbours in the present binding? Central bifolia are excluded.
+  Run: `python3 -I code/singulion.py data ZL3b-n.txt out`.
+- `code/zodiac_labels.py` now also compares one sudden change in the label prefix (ot → ok) against a gradual (logistic) drift over the
+  signs, tries every cut point, and checks whether the ring texts change with the labels (`trend_vs_step`, `ring_texts`).
+- `code/plant_use_test.py`: do herbal pages whose preferred plants share a medieval use share vocabulary? (They do not: p = 0.84.)
+  The plant preferences in `code/plant_prefs.py` are those of a single rater and await review by botanists.
+- `code/sinhala_section_check.py`: the Elu-Sinhala proposal (Basra 2026, V7, §4.20) reports that its decoded words cluster by section.
+  A word-for-word decoding cannot change how words are spread over sections, so the same test is run on the undecoded EVA words.
+  Result: 43 of the top 50 words at p < 0.001 (the paper reports 45 decoded); the -edy family falls 84% in the bathing and recipe
+  sections (the paper reports 80%). The clustering belongs to the Voynich vocabulary itself and is not evidence for that reading.
