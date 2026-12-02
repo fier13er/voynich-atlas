@@ -5,9 +5,6 @@
 
 المؤلف / Author: الحسين بن علي المكي (Al-Hussain bin Ali Al-Makki), 2026
 
-استعمال الذكاء الاصطناعي: البرامج والاختبارات ومسودات النص من عمل Claude (Anthropic) بتوجيه المؤلف ومراجعته، والمؤلف مسؤول عن المحتوى. /
-Use of AI tools: the code, the tests and the drafts of the text were produced by Claude (Anthropic) under the author's direction and review; the author takes responsibility for the content.
-
 الاستشهاد / Cite as: Al-Makki, Al-Hussain bin Ali (2026). The Voynich Manuscript: An Illustrated Atlas and Comprehensive Analysis — reproducibility package (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24746123
 
 ## المحتوى / Contents
@@ -110,7 +107,6 @@ The plan, criteria and thresholds were written in `prereg/PREREGISTRATION.md` an
   frozen on half and tested on the other half, against shuffled names.
 - `code/tests11.py`: per-section tables and bilingual plaintext for the hand cipher.
 - `code/handwork.py`, `code/check_hand.py`: a printable worksheet for enciphering a page by hand, to time it and count errors.
-- `code/preprint.py`: the English preprint.
 - `docs/REPRODUCTION_BRIEF.md`: what an independent programmer should re-implement, and the numbers to match.
 - `docs/FORUM_POST_voynich_ninja.md`: the challenge announcement.
 
